@@ -200,14 +200,14 @@
   "firm": "Affinius Capital",
   "id": "affinius-capital",
   "readable": true,
-  "postings_read": 19,
+  "postings_read": 18,
   "matches": 1,
   "sources": [
    {
     "kind": "icims",
     "key": "careers-affiniuscapital.icims.com",
     "ok": true,
-    "count": 19,
+    "count": 18,
     "error": ""
    }
   ],
@@ -525,14 +525,14 @@
   "firm": "Appian",
   "id": "appian",
   "readable": true,
-  "postings_read": 158,
+  "postings_read": 159,
   "matches": 1,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "appian",
     "ok": true,
-    "count": 158,
+    "count": 159,
     "error": ""
    }
   ],
@@ -831,14 +831,14 @@
   "firm": "Baird",
   "id": "baird",
   "readable": true,
-  "postings_read": 92,
+  "postings_read": 91,
   "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|baird|Careers",
     "ok": true,
-    "count": 92,
+    "count": 91,
     "error": ""
    }
   ],
@@ -892,14 +892,14 @@
   "firm": "Bank of America",
   "id": "bank-of-america",
   "readable": true,
-  "postings_read": 48,
+  "postings_read": 58,
   "matches": 2,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 48,
+    "count": 58,
     "error": ""
    }
   ],
@@ -1015,21 +1015,21 @@
   "firm": "BDO Global",
   "id": "bdo-global",
   "readable": true,
-  "postings_read": 260,
-  "matches": 5,
+  "postings_read": 242,
+  "matches": 4,
   "sources": [
    {
     "kind": "oracle",
     "key": "ebqb.fa.us2.oraclecloud.com|CX_1001",
     "ok": true,
-    "count": 130,
+    "count": 121,
     "error": ""
    },
    {
     "kind": "oracle",
     "key": "ebqb.fa.us2.oraclecloud.com|BDOEntryLevelCareers",
     "ok": true,
-    "count": 130,
+    "count": 121,
     "error": ""
    }
   ],
@@ -1037,7 +1037,6 @@
    "Summer Analyst, Investment Banking, BDO Capital Advisors - Summer 2027 (Richmond)",
    "Assurance Intern - Summer 2027 (Norfolk)",
    "Tax Intern, Business Incentives Group - Summer 2027 (San Francisco)",
-   "Tax Intern, State and Local Tax - Summer 2027 (Akron)",
    "Tax Associate, Business Incentives Group - Summer 2027 (San Francisco)"
   ]
  },
@@ -1233,16 +1232,16 @@
  {
   "firm": "Blue Owl Capital",
   "id": "blue-owl-capital",
-  "readable": true,
-  "postings_read": 23,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "blueowl.wd1.myworkdayjobs.com|blueowl|blueowl",
-    "ok": true,
-    "count": 23,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs"
    }
   ],
   "sample_matches": []
@@ -2321,14 +2320,14 @@
   "firm": "CohnReznick",
   "id": "cohnreznick",
   "readable": true,
-  "postings_read": 24,
+  "postings_read": 20,
   "matches": 6,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 24,
+    "count": 20,
     "error": ""
    }
   ],
@@ -2394,8 +2393,8 @@
  {
   "firm": "Cornerstone Research",
   "id": "cornerstone-research",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 9,
   "matches": 0,
   "sources": [
    {
@@ -2408,9 +2407,9 @@
    {
     "kind": "workday",
     "key": "cornerstone.wd501.myworkdayjobs.com|cornerstone|CornerstoneResearch_Careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs"
+    "ok": true,
+    "count": 9,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -2579,21 +2578,19 @@
  {
   "firm": "Dodge & Cox",
   "id": "dodge-cox",
-  "readable": true,
-  "postings_read": 9,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "dodgeandcox.wd5.myworkdayjobs.com|dodgeandcox|Dodgecox",
-    "ok": true,
-    "count": 9,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dodgeandcox.wd5.myworkdayjobs.com/wday/cxs/dodgeandcox/Dodgecox/jobs"
    }
   ],
-  "sample_matches": [
-   "2028 Investment Associate Internship"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "DRW",
@@ -2678,14 +2675,14 @@
   "firm": "Elixirr",
   "id": "elixirr",
   "readable": true,
-  "postings_read": 20,
+  "postings_read": 18,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "elixirr",
     "ok": true,
-    "count": 20,
+    "count": 18,
     "error": ""
    }
   ],
@@ -2801,21 +2798,21 @@
   "firm": "Evercore",
   "id": "evercore",
   "readable": true,
-  "postings_read": 40,
+  "postings_read": 28,
   "matches": 0,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 20,
+    "count": 14,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 20,
+    "count": 14,
     "error": ""
    }
   ],
@@ -2928,14 +2925,14 @@
   "firm": "Fidelity Investments",
   "id": "fidelity",
   "readable": true,
-  "postings_read": 96,
+  "postings_read": 94,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|fmr|FidelityCareers",
     "ok": true,
-    "count": 96,
+    "count": 94,
     "error": ""
    }
   ],
@@ -3161,14 +3158,14 @@
   "firm": "Galaxy",
   "id": "galaxy",
   "readable": true,
-  "postings_read": 52,
+  "postings_read": 51,
   "matches": 6,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "galaxydigitalservices",
     "ok": true,
-    "count": 52,
+    "count": 51,
     "error": ""
    }
   ],
@@ -3431,14 +3428,14 @@
   "firm": "Grant Thornton",
   "id": "grant-thornton",
   "readable": true,
-  "postings_read": 112,
+  "postings_read": 110,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "ehzq.fa.us2.oraclecloud.com|CX_1",
     "ok": true,
-    "count": 112,
+    "count": 110,
     "error": ""
    }
   ],
@@ -4016,7 +4013,7 @@
   "id": "itw",
   "readable": true,
   "postings_read": 45,
-  "matches": 0,
+  "matches": 2,
   "sources": [
    {
     "kind": "site",
@@ -4026,43 +4023,46 @@
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Manufacturing Engineer Intern - Summer 2027",
+   "Software or Computer Engineer Intern - Summer 2027"
+  ]
  },
  {
   "firm": "J.P. Morgan",
   "id": "j-p-morgan",
   "readable": true,
-  "postings_read": 283,
-  "matches": 16,
+  "postings_read": 276,
+  "matches": 15,
   "sources": [
    {
     "kind": "oracle",
     "key": "jpmc.fa.oraclecloud.com|CX_1001",
     "ok": true,
-    "count": 283,
+    "count": 276,
     "error": ""
    }
   ],
   "sample_matches": [
-   "Full Time Associate Banker, Magnolia Ave and Tyler Branch, Riverside, CA",
    "2027 Market Sales Analyst Internship \u2013 Emerging Talent Summer Experience Program",
    "2027 Latin American Debt Capital Markets Analyst Internship \u2013 Emerging Talent Summer Experience Program",
    "2027 Market Risk Management Internship - Emerging Talent Summer Experience Program",
-   "U.S. Private Bank - Client Service Team - 2027 ReEntry Program"
+   "U.S. Private Bank - Client Service Team - 2027 ReEntry Program",
+   "U.S. Private Bank - National Client Team - Multiple Locations - 2027 ReEntry Program"
   ]
  },
  {
   "firm": "Jane Street",
   "id": "jane-street",
   "readable": true,
-  "postings_read": 219,
+  "postings_read": 220,
   "matches": 32,
   "sources": [
    {
     "kind": "janestreet",
     "key": "main.json",
     "ok": true,
-    "count": 219,
+    "count": 220,
     "error": ""
    }
   ],
@@ -4395,8 +4395,8 @@
   "firm": "L.E.K. Consulting",
   "id": "l-e-k-consulting",
   "readable": true,
-  "postings_read": 44,
-  "matches": 3,
+  "postings_read": 42,
+  "matches": 2,
   "sources": [
    {
     "kind": "oleeo",
@@ -4409,7 +4409,7 @@
     "kind": "oleeo",
     "key": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-1/brand-2/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 18,
+    "count": 16,
     "error": ""
    },
    {
@@ -4428,7 +4428,6 @@
    }
   ],
   "sample_matches": [
-   "Paris Office - Life Sciences Specialist (m/f/d) (for PhD and MD applicants only) - March 2027",
    "Munich Office - Life Sciences Specialist (m/f/d) for PhD and MD applicants only - Start October 2027",
    "U.S. Summer Consultant - 2027"
   ]
@@ -4437,21 +4436,21 @@
   "firm": "Lazard",
   "id": "lazard",
   "readable": true,
-  "postings_read": 206,
+  "postings_read": 187,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "icbpjb.fa.ocs.oraclecloud.com|CX_1",
     "ok": true,
-    "count": 40,
+    "count": 38,
     "error": ""
    },
    {
     "kind": "oracle",
     "key": "icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
     "ok": true,
-    "count": 126,
+    "count": 111,
     "error": ""
    },
    {
@@ -4465,7 +4464,7 @@
     "kind": "oracle",
     "key": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
     "ok": true,
-    "count": 40,
+    "count": 38,
     "error": ""
    }
   ],
@@ -5058,14 +5057,14 @@
   "firm": "Moody's",
   "id": "moody-s",
   "readable": true,
-  "postings_read": 1274,
+  "postings_read": 1261,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://careers.moodys.com/en/search-jobs",
     "ok": true,
-    "count": 1274,
+    "count": 1261,
     "error": ""
    }
   ],
@@ -5117,7 +5116,7 @@
   "id": "morgan-stanley",
   "readable": true,
   "postings_read": 50,
-  "matches": 1,
+  "matches": 2,
   "sources": [
    {
     "kind": "oleeo",
@@ -5128,7 +5127,8 @@
    }
   ],
   "sample_matches": [
-   "2027 Step In, Step Up: Empowering Women - Career Pathways Programmme"
+   "2027 Step In, Step Up: Empowering Women - Career Pathways Programmme",
+   "2027 Machine Learning Research Associate Program - PhD (New York)"
   ]
  },
  {
@@ -5594,14 +5594,14 @@
   "firm": "Optiver",
   "id": "optiver",
   "readable": true,
-  "postings_read": 146,
+  "postings_read": 147,
   "matches": 2,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "optiverus",
     "ok": true,
-    "count": 146,
+    "count": 147,
     "error": ""
    }
   ],
@@ -5813,16 +5813,16 @@
  {
   "firm": "Phillips Edison & Company",
   "id": "phillips-edison-company",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 8,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "phillipsedison.wd503.myworkdayjobs.com|phillipsedison|PECO",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://phillipsedison.wd503.myworkdayjobs.com/wday/cxs/phillipsedison/PECO/jobs"
+    "ok": true,
+    "count": 8,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -5940,14 +5940,14 @@
   "firm": "Point72",
   "id": "point72",
   "readable": true,
-  "postings_read": 200,
+  "postings_read": 201,
   "matches": 1,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "point72",
     "ok": true,
-    "count": 200,
+    "count": 201,
     "error": ""
    }
   ],
@@ -6380,14 +6380,14 @@
   "firm": "Rothschild & Co.",
   "id": "rothschild-co",
   "readable": true,
-  "postings_read": 19,
+  "postings_read": 17,
   "matches": 5,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://rothschildandco.tal.net/vx/lang-en-GB/appcentre-1/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 19,
+    "count": 17,
     "error": ""
    }
   ],
@@ -6439,11 +6439,11 @@
    }
   ],
   "sample_matches": [
-   "Business Development Analyst Intern, Flexible Generation, Summer 2027",
-   "Business Development Analyst Intern, Flexible Generation, Summer 2027",
    "Legal Intern, Summer 2027",
-   "Tax Summer Intern, 2027",
-   "GL Accounting Intern, Summer 2027"
+   "Business Development Analyst Intern, Flexible Generation, Summer 2027",
+   "GL Accounting Intern, Summer 2027",
+   "Energy Campus Development Intern, Flexible Generation, Summer 2027",
+   "Business Development Analyst Intern, Flexible Generation, Summer 2027"
   ]
  },
  {
@@ -6561,11 +6561,11 @@
    }
   ],
   "sample_matches": [
-   "Conseiller(\u00e8re) bilingue, Exp\u00e9rience client - janvier 2027 - Tangerine",
-   "Bilingual Client Experience Advisor - Moncton, NB - January 2027 - Tangerine",
    "Summer Student",
    "Summer Student",
-   "Summer Student"
+   "Summer Student",
+   "Customer Care Advisor - Investments - Client Experience Centre - January 2027",
+   "Bilingual (English / French) Customer Care Advisor - Halifax NS, January 2027"
   ]
  },
  {
@@ -6725,7 +6725,7 @@
   ],
   "sample_matches": [
    "2027 Summer Intern Program \u2013 Credit Portfolio Management",
-   "2027 Summer Intern Program \u2013 Credit Portfolio Management Intern New York, NY 3d"
+   "2027 Summer Intern Program \u2013 Credit Portfolio Management Intern New York, NY 5d"
   ]
  },
  {
@@ -6813,16 +6813,16 @@
  {
   "firm": "Sower Investment Partners",
   "id": "sower-investment-partners",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 117,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://sower.com/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://sower.com/"
+    "ok": true,
+    "count": 117,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -7753,14 +7753,14 @@
   "firm": "Virtu Financial",
   "id": "virtu-financial",
   "readable": true,
-  "postings_read": 40,
+  "postings_read": 41,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "virtu",
     "ok": true,
-    "count": 40,
+    "count": 41,
     "error": ""
    }
   ],
@@ -7770,14 +7770,14 @@
   "firm": "Vista Equity Partners",
   "id": "vista-equity-partners",
   "readable": true,
-  "postings_read": 24,
+  "postings_read": 20,
   "matches": 2,
   "sources": [
    {
     "kind": "icims",
     "key": "careers3-vistaequitypartners.icims.com",
     "ok": true,
-    "count": 8,
+    "count": 4,
     "error": ""
    },
    {
@@ -7959,14 +7959,14 @@
   "firm": "Wells Fargo",
   "id": "wells-fargo",
   "readable": true,
-  "postings_read": 130,
+  "postings_read": 107,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
     "ok": true,
-    "count": 130,
+    "count": 107,
     "error": ""
    },
    {
@@ -8524,15 +8524,15 @@
  {
   "firm": "ScottMadden",
   "id": "scottmadden",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 203,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.scottmadden.com/careers/",
     "ok": true,
-    "count": 0,
+    "count": 203,
     "error": ""
    }
   ],
@@ -8838,14 +8838,14 @@
   "firm": "Nebius",
   "id": "nebius",
   "readable": true,
-  "postings_read": 816,
+  "postings_read": 822,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://careers.nebius.com",
     "ok": true,
-    "count": 816,
+    "count": 822,
     "error": ""
    }
   ],
@@ -9042,14 +9042,14 @@
   "firm": "Arevon Energy",
   "id": "arevon",
   "readable": true,
-  "postings_read": 149,
+  "postings_read": 144,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://arevonenergy.com/careers/",
     "ok": true,
-    "count": 149,
+    "count": 144,
     "error": ""
    }
   ],
