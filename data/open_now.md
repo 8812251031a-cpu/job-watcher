@@ -1,4 +1,4 @@
-# Open right now: 259 postings at 73 firms
+# Open right now: 271 postings at 73 firms
 
 Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), plus early-career analyst and associate roles in AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong (postings with no location listed are included), posted in the last 14 days. Postings with no posting date count from the day the watcher first saw them. Insight, off-cycle and other internships and senior roles are left out. Refreshed on every check.
 
@@ -29,8 +29,8 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Portfolio Finance Analyst](https://careers.aqr.com/jobs?gh_jid=8161734&gh_jid=8161734) · posted Nov 19
 
 ## Baird
-- [Internship – Private Wealth Management (Abilene, TX Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1) · posted Nov 24 · summer
-- [Internship – Private Wealth Management (Blue Bell, PA Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/PA-Blue-Bell/Internship---Private-Wealth-Management--Blue-Bell--PA-Summer-2027-_R20261305-1) · posted Nov 16 · summer
+- [Internship – Private Wealth Management (Abilene, TX Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1) · posted Nov 25 · summer
+- [Internship – Private Wealth Management (Blue Bell, PA Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/PA-Blue-Bell/Internship---Private-Wealth-Management--Blue-Bell--PA-Summer-2027-_R20261305-1) · posted Nov 17 · summer
 
 ## Bank of America
 - [Global Payments Solutions Summer Analyst - 2027 - Shanghai](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14381-Global-Payments-Solutions-Summer-Analyst-2027-Shanghai/en-GB) · first seen Nov 28 · summer
@@ -158,10 +158,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Summer Intern, Media Coordinator (DC/MD/VA; NY)](https://careers.icf.com/us/en/job/R2603480) · posted Nov 18 · summer
 - [2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)](https://careers.icf.com/us/en/job/R2603312) · posted Nov 18 · summer
 
-## ITW
-- [Manufacturing Engineer Intern - Summer 2027](https://careers.itw.com/us/en/job/JR11366) · posted Nov 23 · summer
-- [Software or Computer Engineer Intern - Summer 2027](https://careers.itw.com/us/en/job/JR11356) · posted Nov 23 · summer
-
 ## J.P. Morgan
 - [Full Time Associate Banker, Magnolia Ave and Tyler Branch, Riverside, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810102) · posted Nov 27
 - [2027 Market Sales Analyst Internship – Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811687) · posted Nov 27 · summer
@@ -273,6 +269,22 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Our former summer interns](https://www.nbim.no/en/about-us/career/people-culture-and-diversity/meet-our-people/meet-our-former-summer-interns/) · first seen Nov 28 · summer
 - [Summer internship](https://www.nbim.no/en/about-us/career/) · first seen Nov 28 · summer
 
+## NVIDIA
+- [NVIDIA 2027 Internships: Hardware Verification](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Verification_JR2023500) · posted Nov 26 · summer
+- [NVIDIA 2027 Internships: Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489) · posted Nov 26 · summer
+- [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) · posted Nov 26 · summer
+- [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) · posted Nov 26 · summer
+- [NVIDIA 2027 Internships: Hardware Engineering](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Engineering_JR2023508-1) · posted Nov 26 · summer
+- [Financial Analyst Intern, Hardware FP&A - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1) · posted Nov 26 · summer
+- [Finance AI Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) · posted Nov 26 · summer
+- [Enterprise Sales Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Enterprise-Sales-Intern---Summer-2027_JR2029682) · posted Nov 26 · summer
+- [VLSI Timing Methodology Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) · posted Nov 26 · summer
+- [Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1) · posted Nov 26 · summer
+- [Research Intern, World Models and Synthetic Data for Autonomous Driving - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1) · posted Nov 26 · summer
+- [ASIC Design Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2027_JR2026277) · posted Nov 26
+- [Strategic Financial Analyst - AI Compute](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Strategic-Financial-Analyst---AI-Compute_JR2029681-1) · posted Nov 26 · AI/energy infra
+- [Applied Research Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233) · posted Nov 25 · summer
+
 ## Optiver
 - [FutureFocus: Quants (Trading & Research) 2027](https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002) · posted Nov 20
 - [FutureFocus: Tech 2027](https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002) · posted Nov 20
@@ -306,19 +318,19 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Long Term ESG Internship - Global Advisory – Juillet 2027](https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1027-Long-Term-ESG-Internship-Global-Advisory-Juillet-2027/en-GB) · first seen Nov 28 · summer
 
 ## RWE
+- [Legal Intern, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Legal-Intern%2C-Summer-2027-TX-78701/1460772533/) · first seen Nov 28 · summer
+- [Business Development Analyst Intern, Flexible Generation, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Business-Development-Analyst-Intern%2C-Flexible-Generation%2C-Summer-2027-TX-78702/1460810033/) · first seen Nov 28 · summer
 - [GL Accounting Intern, Summer 2027](https://jobs.rwe.com/RWE/job/Chicago-GL-Accounting-Intern%2C-Summer-2027-IL-60654-4704/1460791133/) · first seen Nov 28 · summer
 - [Energy Campus Development Intern, Flexible Generation, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Energy-Campus-Development-Intern%2C-Flexible-Generation%2C-Summer-2027-TX-78702/1460816033/) · first seen Nov 28 · summer
 - [Business Development Analyst Intern, Flexible Generation, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Business-Development-Analyst-Intern%2C-Flexible-Generation%2C-Summer-2027-TX-78701/1460804433/) · first seen Nov 28 · summer
 - [Tax Summer Intern, 2027](https://jobs.rwe.com/RWE/job/Chicago-Tax-Summer-Intern%2C-2027-IL-60654-4704/1460711733/) · first seen Nov 28 · summer
-- [Legal Intern, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Legal-Intern%2C-Summer-2027-TX-78701/1460772533/) · first seen Nov 28 · summer
-- [Business Development Analyst Intern, Flexible Generation, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Business-Development-Analyst-Intern%2C-Flexible-Generation%2C-Summer-2027-TX-78702/1460810033/) · first seen Nov 28 · summer
 
 ## Scotiabank
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608473617/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608419417/) · first seen Nov 28 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608418617/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607510717/) · first seen Nov 28 · summer
+- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608419417/) · first seen Nov 28 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607502017/) · first seen Nov 28 · summer
+- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607510717/) · first seen Nov 28 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608478817/) · first seen Nov 28 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608479217/) · first seen Nov 28 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608479417/) · first seen Nov 28 · summer
@@ -336,7 +348,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Bilingual (English / French) Customer Care Advisor - Halifax NS, January 2027](https://jobs.scotiabank.com/job/Halifax-Bilingual-%28English-French%29-Customer-Care-Advisor-Halifax-NS%2C-January-2027-NS/608198417/) · first seen Nov 19
 
 ## SMBC
-- [2027 Summer Intern Program – Credit Portfolio Management Intern New York, NY 4d](https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A) · first seen Nov 29 · summer
+- [2027 Summer Intern Program – Credit Portfolio Management Intern New York, NY 5d](https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A) · first seen Nov 30 · summer
 - [2027 Summer Intern Program – Credit Portfolio Management](https://smbc.recsolu.com/jobs/EXLDjsqZ2psTSwCXHhAO5A?job_board_id=eaXXV_6DqjCnE-NZ7B8R6A) · first seen Nov 28 · summer
 
 ## Starwood Capital Group
@@ -407,11 +419,11 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Wood Mackenzie
 - [Featured event North American Power & Renewables Forum 2027 April 28-29, 2027, Omni Interlocken Hotel, Denver, CO Find out more](https://www.woodmac.com/events/north-american-power-renewables-forum/) · first seen Nov 22
 
-## Check these yourself: 170 firms the watcher can't read
+## Check these yourself: 172 firms the watcher can't read
 
 Their job sites didn't return postings on this check, so new roles there won't trigger an alert. Visit them directly.
 
-- **Abdiel Capital** · [careers site](https://abdielcapital.com/careers/) · job-site link is broken or moved
+- **Abdiel Capital** · [careers site](https://abdielcapital.com/careers/) · site timed out
 - **Aberdeen Group** · [careers site](https://www.aberdeenplc.com/en-gb/careers/early-careers) · site blocks automated checks
 - **Abrams Bison Investments** · [careers site](https://www.linkedin.com/company/abrams-bison-investments) · no job site in the config
 - **AES** · [careers site](https://www.aes.com/careers) · site blocks automated checks
@@ -523,7 +535,6 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Newmark** · [careers site](https://www.nmrk.com/careers) · site blocks automated checks
 - **Northgate Advisory Group** · no link in the config · no job site in the config
 - **Northwestern Mutual** · [careers site](https://careers.northwesternmutual.com/) · site blocks automated checks
-- **NVIDIA** · [careers site](https://www.nvidia.com/en-us/about-nvidia/careers/) · site blocks automated checks
 - **Oak Hill Advisors** · [careers site](https://careers-oakhilladvisors.icims.com/) · job-site link is broken or moved
 - **Oaktree Capital Management** · [careers site](https://www.oaktreecapital.com/careers) · site blocks automated checks
 - **Oliver Wyman** · [careers site](https://www.oliverwyman.com/uk-ireland/careers/recruiting-events-uk-and-ireland.html) · site blocks automated checks
@@ -534,6 +545,7 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Performance Trust Capital Partners** · [careers site](https://www.performancetrust.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Perkins & Co** · [careers site](https://perkinsaccounting.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PGIM** · [careers site](https://www.pgim.com/gb/en/institutional/about/careers) · site blocks automated checks
+- **Phillips Edison & Company** · [careers site](https://peco-uk.com/pages/careers) · site blocks automated checks
 - **PIMCO** · [careers site](https://www.pimco.co.uk/en-gb/our-firm/careers/students) · site blocks automated checks
 - **Piper Sandler** · [careers site](https://www.pipersandler.com/careers/students) · site blocks automated checks
 - **PJT Partners** · [careers site](https://pjtpartners.com/careers) · site blocks automated checks
@@ -558,8 +570,10 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Sculptor Capital Management** · [careers site](https://www.sculptor.com/careers/internships) · site blocks automated checks
 - **Sensiba** · [careers site](https://sensiba.com/careers/student-opportunities) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Shell** · [careers site](https://www.shell.com/careers/about-careers-at-shell/early-careers.html) · site blocks automated checks
+- **Sixth Street** · [careers site](https://sixthstreet.com/careers) · site blocks automated checks
 - **Solomon Partners** · [careers site](https://solomonpartners.com/careers/students-graduates/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **SouthState Bank** · [careers site](https://careers.southstatebank.com/us/en/home) · site blocks automated checks
+- **Sower Investment Partners** · [careers site](https://sower.com/) · site blocks automated checks
 - **STACK Infrastructure** · [careers site](https://www.stackinfra.com/careers/) · job-site link is broken or moved
 - **State Street** · [careers site](https://careers.statestreet.com/global/en/state-street-early-careers) · site blocks automated checks
 - **Stonepeak** · [careers site](https://stonepeak.com/careers) · job-site link is broken or moved
