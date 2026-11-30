@@ -1,4 +1,4 @@
-# Open right now: 257 postings at 73 firms
+# Open right now: 288 postings at 76 firms
 
 Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), plus early-career analyst and associate roles in AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong (postings with no location listed are included), posted in the last 14 days. Postings with no posting date count from the day the watcher first saw them. Insight, off-cycle and other internships and senior roles are left out. Refreshed on every check.
 
@@ -28,6 +28,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## AQR Capital Management
 - [2027 Portfolio Finance Analyst](https://careers.aqr.com/jobs?gh_jid=8161734&gh_jid=8161734) · posted Nov 19
 
+## ATLAS SP Partners
+- [Summer 2028 ASPire Origination Internship](https://job-boards.greenhouse.io/atlassp/jobs/5303444007) · posted Nov 30 · summer
+
 ## Baird
 - [Internship – Private Wealth Management (Abilene, TX Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1) · posted Nov 24 · summer
 - [Internship – Private Wealth Management (Blue Bell, PA Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/PA-Blue-Bell/Internship---Private-Wealth-Management--Blue-Bell--PA-Summer-2027-_R20261305-1) · posted Nov 16 · summer
@@ -56,6 +59,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 BNY Summer Internship Program – Client Service (Berwyn, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84126) · posted Nov 20 · summer
 
 ## Cantor Fitzgerald
+- [Cantor 2027 US Technology Summer Internship Program – Development](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250649) · posted Nov 30 · summer
 - [Lucera – 2027 Summer Internship](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250629) · posted Nov 28 · summer
 - [BGC’s 2027 US Technology Summer Internship – Development](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630) · posted Nov 25 · summer
 - [BGC’s 2027 US Technology Summer Internship – Infrastructure](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631) · posted Nov 25 · summer
@@ -70,6 +74,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2028 Internship Program: Equity Capital Markets](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250609) · posted Nov 23 · summer
 - [2028 Internship Program: Investment Banking (Industrials) - Chicago](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250614) · posted Nov 23 · summer
 
+## Capstone Partners
+- [Summer 2027 Communications Internship](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Columbus-OH/Summer-2027-Communications-Internship_R0075593) · posted Nov 18 · summer
+
 ## CBRE
 - [Summer Real Estate Internship](https://www.cbre.co.uk/careers/students-and-graduates) · first seen Nov 28 · summer
 - [Energy and Sustainability Graduate](https://www.cbre.co.uk/careers/students-and-graduates) · first seen Nov 22 · AI/energy infra
@@ -80,6 +87,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Research Intern- Summer 2027](https://clevelandresearch.applytojob.com/apply) · first seen Nov 28 · summer
 
 ## CohnReznick
+- [National Tax Trust and Estates 2027 Internship - Boston, Massachusetts](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10319-National-Tax-Trust-and-Estates-2027-Internship-Boston-Massachusetts/en-GB) · first seen Nov 30 · summer
 - [Valuation Advisory Services - VAS Summer 2027 Internship – Chicago, IL, New York, NY & Bethesda, MD](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10214-Valuation-Advisory-Services-VAS-Summer-2027-Internship-Chicago-IL-New-York-NY-Bethesda-MD/en-GB) · first seen Nov 28 · summer
 - [Project Finance Consulting Advisory Services - PFC Summer 2027 Internship – Charlotte, NC](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10216-Project-Finance-Consulting-Advisory-Services-PFC-Summer-2027-Internship-Charlotte-NC/en-GB) · first seen Nov 28 · summer
 - [Restructuring and Dispute Resolution Advisory Services - RDR Summer 2027 Internship – New York, NY](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10218-Restructuring-and-Dispute-Resolution-Advisory-Services-RDR-Summer-2027-Internship-New-York-NY/en-GB) · first seen Nov 28 · summer
@@ -128,11 +136,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Associate Tax Summer 2027 | Oklahoma City](https://forvis.avature.net/campuscareers/JobDetail/Oklahoma-City-Oklahoma-United-States-Associate-Tax-Summer-2027-Oklahoma-City/12571) · first seen Nov 28 · summer
 - [Associate Tax Summer 2027 | Tulsa](https://forvis.avature.net/campuscareers/JobDetail/Tulsa-Oklahoma-United-States-Associate-Tax-Summer-2027-Tulsa/12577) · first seen Nov 28 · summer
 
-## G2 Capital Advisors
-- [Summer Analyst 2027](https://g2cap.bamboohr.com/careers/175) · first seen Nov 28 · summer
-
 ## Galaxy
-- [2027 FP&A Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004) · posted Nov 20 · summer
 - [2027 Finance (Internal Audit) Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) · posted Nov 19 · summer
 - [2027 Finance (Treasury) Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266835004) · posted Nov 19 · summer
 - [2027 Ventures Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266798004) · posted Nov 19 · summer
@@ -152,10 +156,17 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Harrison Street
 - [Summer 2027 Accounting Intern](https://jobs.lever.co/harrisonst/270f8c23-2116-4be7-87d2-1c5d16be42e7) · posted Nov 23 · summer
 
+## Huntington National Bank
+- [Summer 2027 Communications Internship](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Columbus-OH/Summer-2027-Communications-Internship_R0075593) · posted Nov 18 · summer
+
 ## ICF
 - [Economics Specialist (Entry Level, Hybrid, Summer 2027)](https://careers.icf.com/us/en/job/R2603903) · posted Nov 24 · summer
 - [2027 Summer Intern, Media Coordinator (DC/MD/VA; NY)](https://careers.icf.com/us/en/job/R2603480) · posted Nov 18 · summer
 - [2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)](https://careers.icf.com/us/en/job/R2603312) · posted Nov 18 · summer
+
+## Invenergy
+- [Analyst, Renewable Development](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Analyst--Renewable-Development_R11120-1) · posted Nov 30 · AI/energy infra
+- [Analyst, Renewable Development](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergyllc/job/Chicago-IL/Analyst--Renewable-Development_R11120) · posted Nov 30 · AI/energy infra
 
 ## ITW
 - [Manufacturing Engineer Intern - Summer 2027](https://careers.itw.com/us/en/job/JR11366) · posted Nov 23 · summer
@@ -184,21 +195,21 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Data Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8631973002/) · first seen Nov 28 · summer
 - [Formal Methods Research and Development (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8927083002/) · first seen Nov 28 · summer
 - [Fundamental Research Analyst (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8347286002/) · first seen Nov 28 · summer
-- [IT Operations Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8641377002/) · first seen Nov 28 · summer
 - [IT Operations Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8641280002/) · first seen Nov 28 · summer
-- [Linux Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8626260002/) · first seen Nov 28 · summer
+- [IT Operations Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8641377002/) · first seen Nov 28 · summer
 - [Linux Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8625946002/) · first seen Nov 28 · summer
+- [Linux Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8626260002/) · first seen Nov 28 · summer
 - [Machine Learning Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8611307002/) · first seen Nov 28 · summer
-- [Machine Learning Researcher (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8384490002/) · first seen Nov 28 · summer
 - [Machine Learning Researcher (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8596771002/) · first seen Nov 28 · summer
+- [Machine Learning Researcher (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8384490002/) · first seen Nov 28 · summer
 - [Quantitative Researcher (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8623868002/) · first seen Nov 28 · summer
 - [Quantitative Researcher (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8498547002/) · first seen Nov 28 · summer
 - [Quantitative Trader (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8617344002/) · first seen Nov 28 · summer
 - [Quantitative Trader (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8623733002/) · first seen Nov 28 · summer
-- [Sales and Trading (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8630687002/) · first seen Nov 28 · summer
 - [Sales and Trading (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8347385002/) · first seen Nov 28 · summer
-- [Software Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8599644002/) · first seen Nov 28 · summer
+- [Sales and Trading (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8630687002/) · first seen Nov 28 · summer
 - [Software Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8617298002/) · first seen Nov 28 · summer
+- [Software Engineer (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8599644002/) · first seen Nov 28 · summer
 - [Strategy and Product (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8630713002/) · first seen Nov 28 · summer
 - [Strategy and Product (Summer Internship)](https://www.janestreet.com/join-jane-street/position/8621552002/) · first seen Nov 28 · summer
 - [Tools and Compilers Research and Development (Summer Internship)](https://www.janestreet.com/join-jane-street/position/5869205002/) · first seen Nov 28 · summer
@@ -231,9 +242,10 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Intern, Business Development (Summer 2027)](https://k1.com/careers/) · first seen Nov 28 · summer
 
 ## Koch
-- [Associate Intern - Strategy and Business Development (Summer 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Vereinigte-Staaten-Associate-Intern-Strategy-and-Business-Development-Summer-2027/198084) · first seen Nov 30 · summer
-- [Summer 2027 - Technical Analyst Intern](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Vereinigte-Staaten-Summer-2027-Technical-Analyst-Intern/197764) · first seen Nov 30 · summer
-- [Georgia-Pacific EDP Process Control Engineer - Crossett, AR (2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Vereinigte-Staaten-Georgia-Pacific-EDP-Process-Control-Engineer-Crossett-AR-2027/189496) · first seen Nov 19
+- [Summer 2028 Koch Real Estate Investment Analyst Internship](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Summer-2028-Koch-Real-Estate-Investment-Analyst-Internship/193733) · first seen Nov 30 · summer
+- [Associate Intern - Strategy and Business Development (Summer 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Associate-Intern-Strategy-and-Business-Development-Summer-2027/198084) · first seen Nov 28 · summer
+- [Summer 2027 - Technical Analyst Intern](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Summer-2027-Technical-Analyst-Intern/197764) · first seen Nov 28 · summer
+- [Georgia-Pacific EDP Process Control Engineer - Crossett, AR (2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Georgia-Pacific-EDP-Process-Control-Engineer-Crossett-AR-2027/189496) · first seen Nov 18
 
 ## KPMG
 - [Summer 2027](https://www.kpmguscareers.com/job-search/) · first seen Nov 28 · summer
@@ -276,6 +288,31 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [FutureFocus: Tech 2027](https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002) · posted Nov 20
 
 ## Oracle
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351865) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351864) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351861) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351863) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351862) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351869) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351868) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351872) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351870) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351871) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351876) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351877) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351878) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351879) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351880) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351887) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351886) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351888) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351890) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351889) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351899) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351897) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351898) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351895) · posted Nov 30
+- [Research Assistant - PFE 2027](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351896) · posted Nov 30
 - [Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) · posted Nov 20
 
 ## Orion Group
@@ -405,7 +442,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Wood Mackenzie
 - [Featured event North American Power & Renewables Forum 2027 April 28-29, 2027, Omni Interlocken Hotel, Denver, CO Find out more](https://www.woodmac.com/events/north-american-power-renewables-forum/) · first seen Nov 22
 
-## Check these yourself: 169 firms the watcher can't read
+## Check these yourself: 166 firms the watcher can't read
 
 Their job sites didn't return postings on this check, so new roles there won't trigger an alert. Visit them directly.
 
@@ -424,7 +461,6 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Ares Management** · [careers site](https://www.ares.com/careers) · site blocks automated checks
 - **Armanino** · [careers site](https://www.armanino.com/careers/) · site blocks automated checks
 - **Arrowstreet Capital** · [careers site](https://www.arrowstreetcapital.com/student-careers) · site blocks automated checks
-- **ATLAS SP Partners** · [careers site](https://www.atlas-sp.com/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Avangrid** · [careers site](https://www.avangrid.com/careers) · site timed out
 - **Bain & Company** · [careers site](https://www.bain.com/careers/work-with-us/students/) · site blocks automated checks
 - **Bain Capital** · [careers site](https://www.baincapital.com/careers) · site blocks automated checks
@@ -445,10 +481,10 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Campbell Lutyens** · [careers site](https://www.campbell-lutyens.com/careers/graduate-programme/) · site couldn't be reached securely
 - **Capital Group** · [careers site](https://www.capitalgroup.com/corporate/careers.html) · site blocks automated checks
 - **Capital One** · [careers site](https://www.capitalonecareers.com/) · site blocks automated checks
-- **Capstone Partners** · [careers site](https://www.capstonepartners.com/about/careers) · site blocks automated checks
 - **Carr, Riggs & Ingram** · [careers site](https://www.criadv.com/careers) · site blocks automated checks
 - **Cascadia Capital** · [careers site](https://www.cascadiacapital.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Castleton Commodities International** · [careers site](https://www.cci.com/careers/students/) · site blocks automated checks
+- **CF Private Equity** · [careers site](https://www.cfprivateequity.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Chartwell Financial Advisory** · [careers site](https://chartwellfa.com/about/careers/open-positions) · job-site link is broken or moved
 - **Chimera Securities** · [careers site](https://www.chimerasecurities.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **CIBC** · [careers site](https://www.cibc.com/en/about-cibc/careers/students-and-graduates.html) · site blocks automated checks
@@ -464,6 +500,7 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Constellation Energy** · [careers site](https://www.constellationenergy.com/careers.html) · job-site link is broken or moved
 - **Copenhagen Infrastructure Partners** · [careers site](https://cip.com/careers/) · job-site link is broken or moved
 - **Corient** · [careers site](https://corient.com/us/en/careers) · site blocks automated checks
+- **Cornerstone Research** · [careers site](https://www.cornerstone.com/careers/) · site blocks automated checks
 - **Crowe** · [careers site](https://www.crowe.com/uk/careers/early-careers) · site blocks automated checks
 - **Dodge & Cox** · [careers site](https://www.dodgeandcox.com/individual-investor/us/en/careers/overview.html) · site blocks automated checks
 - **Energy Capital Partners** · [careers site](https://www.ecpgp.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -494,12 +531,10 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Harris Williams** · [careers site](https://www.harriswilliams.com/careers) · site blocks automated checks
 - **Houlihan Lokey** · [careers site](https://hl.com/about-us/careers/) · site blocks automated checks
 - **Howden** · [careers site](https://www.howdengroup.com/uk-en/culture-and-careers) · site blocks automated checks
-- **Huntington National Bank** · [careers site](https://www.huntington.com/careers) · site blocks automated checks
 - **Huron** · [careers site](https://www.huronconsultinggroup.com/en/careers) · site blocks automated checks
 - **I Squared Capital** · [careers site](https://isquaredcapital.com/careers/) · job-site link is broken or moved
 - **ING** · [careers site](https://careers.ing.com/en/global/careers.htm) · site blocks automated checks
 - **Insight Partners** · [careers site](https://www.insightpartners.com/join-our-team/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Invenergy** · [careers site](https://invenergy.com/careers) · site blocks automated checks
 - **Invesco** · [careers site](https://careers.invesco.com/emea/) · site blocks automated checks
 - **JLL** · [careers site](https://www.jll.com/en-uk/careers/early-careers) · site blocks automated checks
 - **KeyBank** · [careers site](https://www.key.com/about/careers/students-graduates.html) · site blocks automated checks
@@ -551,12 +586,11 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **RSM US** · [careers site](https://rsmus.com/careers.html) · site blocks automated checks
 - **Santander** · [careers site](https://www.santander.com/en/careers/where-you-want-to-create-an-impact/corporate---investment-banking) · site blocks automated checks
 - **SBF Advisors** · [careers site](https://sbfadvisors.com/careers/) · site couldn't be reached securely
-- **Sculptor Capital Management** · [careers site](https://www.sculptor.com/careers/internships) · site blocks automated checks
 - **Sensiba** · [careers site](https://sensiba.com/careers/student-opportunities) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Shell** · [careers site](https://www.shell.com/careers/about-careers-at-shell/early-careers.html) · site blocks automated checks
-- **Sixth Street** · [careers site](https://sixthstreet.com/careers) · site blocks automated checks
 - **Solomon Partners** · [careers site](https://solomonpartners.com/careers/students-graduates/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **SouthState Bank** · [careers site](https://careers.southstatebank.com/us/en/home) · site blocks automated checks
+- **Sower Investment Partners** · [careers site](https://sower.com/) · site blocks automated checks
 - **STACK Infrastructure** · [careers site](https://www.stackinfra.com/careers/) · job-site link is broken or moved
 - **State Street** · [careers site](https://careers.statestreet.com/global/en/state-street-early-careers) · site blocks automated checks
 - **Stonepeak** · [careers site](https://stonepeak.com/careers) · job-site link is broken or moved
