@@ -703,6 +703,13 @@
   "title": "Assurance Associate - January 2027 (Miami)",
   "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14561"
  },
+ "bdo-global|oracle|14706": {
+  "firm": "BDO Global",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": "2026-12-04",
+  "title": "Assurance Associate - Fall 2027 (Pittsburgh)",
+  "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14706"
+ },
  "bdo-global|oracle|14733": {
   "firm": "BDO Global",
   "first_seen": "2026-11-11 19:22 UTC",
@@ -730,6 +737,13 @@
   "posted": "2026-11-24",
   "title": "Tax Intern, Core Tax Services - Summer 2027 (Orlando)",
   "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14859"
+ },
+ "bdo-global|oracle|14926": {
+  "firm": "BDO Global",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": "2026-12-04",
+  "title": "Tax Intern, Financial Services Tax - Summer 2027 (NYC)",
+  "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14926"
  },
  "belvedere-trading|lever|337314ee-4de5-4b96-a419-1b9287a7df68": {
   "firm": "Belvedere Trading",
@@ -3451,6 +3465,13 @@
   "title": "2028 Global Investment Banking Summer Analyst Program - Los Angeles",
   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812896"
  },
+ "j-p-morgan|oracle|210814448": {
+  "firm": "J.P. Morgan",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": "2026-12-04",
+  "title": "U.S. Private Bank - Lending Professional - New York - 2027 ReEntry Program",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814448"
+ },
  "jane-street|janestreet|5869205002": {
   "firm": "Jane Street",
   "first_seen": "2026-11-28 20:16 UTC",
@@ -4227,6 +4248,13 @@
   "posted": "2026-11-11",
   "title": "Lazard Veterans Analyst Program (LVAP)",
   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6824"
+ },
+ "lazard|oracle|6894": {
+  "firm": "Lazard",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": "2026-12-04",
+  "title": "2027 Data Governance Summer Internship",
+  "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6894"
  },
  "leerink-partners|workday|/job/USA-NC-Charlotte/Associate--Full-time-_R00691": {
   "firm": "Leerink Partners",
@@ -5390,6 +5418,13 @@
   "first_seen": "2026-11-08 21:46 UTC",
   "title": "Career Kickstarter - Trading 2027",
   "url": "https://www.optiver.com/join-us/jobs/8859789002/?gh_jid=8859789002"
+ },
+ "optiver|greenhouse|8948242002": {
+  "firm": "Optiver",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": "2026-12-04",
+  "title": "QuantFocus: Performance Research (2027)",
+  "url": "https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002"
  },
  "oracle|oracle|346357": {
   "firm": "Oracle",
@@ -6753,6 +6788,13 @@
   "title": "2028 Summer Intern Program \u2013 Cash Management Intern Cash Management New York, NY 2d",
   "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
  },
+ "smbc|site|2028 summer intern program \u2013 cash management intern cash management new york, ny 3d": {
+  "firm": "SMBC",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": null,
+  "title": "2028 Summer Intern Program \u2013 Cash Management Intern Cash Management New York, NY 3d",
+  "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
+ },
  "smbc|site|2028 summer intern program \u2013 cash management intern cash management new york, ny new": {
   "firm": "SMBC",
   "first_seen": "2026-12-02 03:18 UTC",
@@ -6765,6 +6807,13 @@
   "first_seen": "2026-12-04 03:36 UTC",
   "posted": null,
   "title": "2028 Summer Intern Program \u2013 Coverage Banking Intern Corporate Solutions Group, Industry Coverage Group, Global Financial Institutions Group New York, NY 2d",
+  "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
+ },
+ "smbc|site|2028 summer intern program \u2013 coverage banking intern corporate solutions group, industry coverage group, global financial institutions group new york, ny 3d": {
+  "firm": "SMBC",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": null,
+  "title": "2028 Summer Intern Program \u2013 Coverage Banking Intern Corporate Solutions Group, Industry Coverage Group, Global Financial Institutions Group New York, NY 3d",
   "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
  },
  "smbc|site|2028 summer intern program \u2013 coverage banking intern corporate solutions group, industry coverage group, global financial institutions group new york, ny new": {
@@ -6781,6 +6830,13 @@
   "title": "2028 Summer Intern Program \u2013 Coverage Banking: Energy (Houston) Intern Industry Coverage Group New York, NY 2d",
   "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
  },
+ "smbc|site|2028 summer intern program \u2013 coverage banking: energy (houston) intern industry coverage group new york, ny 3d": {
+  "firm": "SMBC",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": null,
+  "title": "2028 Summer Intern Program \u2013 Coverage Banking: Energy (Houston) Intern Industry Coverage Group New York, NY 3d",
+  "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
+ },
  "smbc|site|2028 summer intern program \u2013 coverage banking: energy (houston) intern industry coverage group new york, ny new": {
   "firm": "SMBC",
   "first_seen": "2026-12-02 03:18 UTC",
@@ -6795,6 +6851,13 @@
   "title": "2028 Summer Intern Program \u2013 Credit Portfolio Management Intern New York, NY 2d",
   "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
  },
+ "smbc|site|2028 summer intern program \u2013 credit portfolio management intern new york, ny 3d": {
+  "firm": "SMBC",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": null,
+  "title": "2028 Summer Intern Program \u2013 Credit Portfolio Management Intern New York, NY 3d",
+  "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
+ },
  "smbc|site|2028 summer intern program \u2013 credit portfolio management intern new york, ny new": {
   "firm": "SMBC",
   "first_seen": "2026-12-02 03:18 UTC",
@@ -6807,6 +6870,13 @@
   "first_seen": "2026-12-04 03:36 UTC",
   "posted": null,
   "title": "2028 Summer Intern Program \u2013 Lending Management Group Intern Lending Management Group New York, NY 2d",
+  "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
+ },
+ "smbc|site|2028 summer intern program \u2013 lending management group intern lending management group new york, ny 3d": {
+  "firm": "SMBC",
+  "first_seen": "2026-12-04 21:43 UTC",
+  "posted": null,
+  "title": "2028 Summer Intern Program \u2013 Lending Management Group Intern Lending Management Group New York, NY 3d",
   "url": "https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A"
  },
  "smbc|site|2028 summer intern program \u2013 lending management group intern lending management group new york, ny new": {
