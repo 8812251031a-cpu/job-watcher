@@ -1,4 +1,4 @@
-# Open right now: 350 postings at 78 firms
+# Open right now: 342 postings at 79 firms
 
 Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), plus early-career analyst and associate roles in AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong (postings with no location listed are included), posted in the last 14 days. Postings with no posting date count from the day the watcher first saw them. Insight, off-cycle and other internships and senior roles are left out. Refreshed on every check.
 
@@ -22,12 +22,12 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer 2028 ASPire Origination Internship](https://job-boards.greenhouse.io/atlassp/jobs/5303444007) · posted Nov 30 · summer
 
 ## Baird
-- [Internship - Investment Banking Analyst, Defense, Space & Government ( Tysons Corner, VA Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Defense---Government---Tysons-Corner--VA-Summer-2028-_R20261369-1) · posted Dec 5 · summer
-- [Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356) · posted Dec 4 · summer
-- [Internship - Investment Banking Analyst, Real Estate (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1) · posted Dec 4 · summer
-- [Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/WI-Milwaukee/Internship---Investment-Banking-Analyst--Equity-Private-Capital-Advisory--Summer-2028-_R20261359-1) · posted Dec 2 · summer
-- [Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1) · posted Dec 2 · summer
-- [Internship – Private Wealth Management (Abilene, TX Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1) · posted Nov 25 · summer
+- [Internship - Investment Banking Analyst, Defense, Space & Government ( Tysons Corner, VA Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Defense---Government---Tysons-Corner--VA-Summer-2028-_R20261369-1) · posted Dec 4 · summer
+- [Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356) · posted Dec 3 · summer
+- [Internship - Investment Banking Analyst, Real Estate (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1) · posted Dec 3 · summer
+- [Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/WI-Milwaukee/Internship---Investment-Banking-Analyst--Equity-Private-Capital-Advisory--Summer-2028-_R20261359-1) · posted Dec 1 · summer
+- [Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1) · posted Dec 1 · summer
+- [Internship – Private Wealth Management (Abilene, TX Summer 2027)](https://wd1.myworkdaysite.com/en-US/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1) · posted Nov 24 · summer
 
 ## Bank of America
 - [Global Payments Solutions Summer Analyst - 2027 - Shanghai](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14381-Global-Payments-Solutions-Summer-Analyst-2027-Shanghai/en-GB) · first seen Nov 28 · summer
@@ -36,6 +36,11 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer Consultant Program](https://www.bateswhite.com/careers/summer-consultants) · first seen Nov 28 · summer
 - [Summer Consultant Program](https://www.bateswhite.com/careers/overview) · first seen Nov 28 · summer
 - [Summer Consultant Program Learn More](https://www.bateswhite.com/careers/overview) · first seen Nov 28 · summer
+
+## BCG
+- [BCG Summer Internship 2027, Azerbaijan](https://careers.bcg.com/global/en/job/60209) · posted Dec 4 · summer
+- [BCG Summer Internship 2027, Uzbekistan](https://careers.bcg.com/global/en/job/60200) · posted Dec 3 · summer
+- [BCG Summer Internship 2027, Kazakhstan](https://careers.bcg.com/global/en/job/60199) · posted Dec 3 · summer
 
 ## BDO Global
 - [Assurance Associate - Fall 2027 (Pittsburgh)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14706) · posted Dec 4
@@ -70,11 +75,11 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2028 Internship Program: Investment Banking (Industrials) - Chicago](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250614) · posted Nov 23 · summer
 
 ## Capital One
-- [Current Master's - Data Science Internship - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) · posted Dec 1 · summer
+- [Current Master's - Data Science Internship - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) · posted Nov 30 · summer
 
 ## Capstone Partners
-- [2027 Financial Sponsors Group Analyst (Full- Time)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/New-York-NY/XMLNAME-2027-Capital-Markets-Analyst_R0074772) · posted Dec 4
-- [Capstone Partners - Summer Internship 2028](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) · posted Dec 2 · summer
+- [2027 Financial Sponsors Group Analyst (Full- Time)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/New-York-NY/XMLNAME-2027-Capital-Markets-Analyst_R0074772) · posted Dec 3
+- [Capstone Partners - Summer Internship 2028](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) · posted Dec 1 · summer
 
 ## CBRE
 - [Summer Real Estate Internship](https://www.cbre.co.uk/careers/students-and-graduates) · first seen Nov 28 · summer
@@ -98,7 +103,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Transaction Advisory Services - TAS Summer 2027 Internship – New York, NY](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10215-Transaction-Advisory-Services-TAS-Summer-2027-Internship-New-York-NY/en-GB) · first seen Nov 28 · summer
 
 ## Crowe
-- [Audit Intern Summer 2027](https://crowe.wd12.myworkdayjobs.com/en-US/External_Careers/job/Chicago-IL-USA/Audit-Intern-Summer-2027_R-51071) · posted Nov 26 · summer
+- [Audit Intern Summer 2027](https://crowe.wd12.myworkdayjobs.com/en-US/External_Careers/job/Chicago-IL-USA/Audit-Intern-Summer-2027_R-51071) · posted Nov 25 · summer
 
 ## Cushman & Wakefield
 - [North America Outlook 2027](https://www.cushmanwakefield.com/en/insights/north-america-outlook) · first seen Dec 4
@@ -133,8 +138,8 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Risk Consultant Intern - Summer 2027 - Sacramento, California/Bay Area](https://careers-federatedinsurance.icims.com/jobs/5798/risk-consultant-intern---summer-2027---sacramento%2c-california-bay-area/job?in_iframe=1) · first seen Nov 28 · summer
 
 ## Fidelity Investments
-- [April 2027 - Leap Systems Analyst](https://wd1.myworkdaysite.com/en-US/FidelityCareers/job/Westlake-TX/April-2027---Leap-Systems-Analyst_2136143-1) · posted Dec 1
-- [April 2027 - Leap Software Engineer](https://wd1.myworkdaysite.com/en-US/FidelityCareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1) · posted Dec 1
+- [April 2027 - Leap Systems Analyst](https://wd1.myworkdaysite.com/en-US/FidelityCareers/job/Westlake-TX/April-2027---Leap-Systems-Analyst_2136143-1) · posted Nov 30
+- [April 2027 - Leap Software Engineer](https://wd1.myworkdaysite.com/en-US/FidelityCareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1) · posted Nov 30
 
 ## Forvis
 - [Associate Tax Summer 2027 | Salt Lake City](https://forvis.avature.net/campuscareers/JobDetail/Salt-Lake-City-Utah-United-States-Associate-Tax-Summer-2027-Salt-Lake-City/13389) · first seen Dec 4 · summer
@@ -169,8 +174,8 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Investment Analyst/Associate - Sustainable Energy (Land)](https://jobs.lever.co/hasi/e7e2e42f-545e-405d-8695-4d518d22bd04) · posted Dec 2 · AI/energy infra
 
 ## Huntington National Bank
-- [2027 Financial Sponsors Group Analyst (Full- Time)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/New-York-NY/XMLNAME-2027-Capital-Markets-Analyst_R0074772) · posted Dec 4
-- [Capstone Partners - Summer Internship 2028](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) · posted Dec 2 · summer
+- [2027 Financial Sponsors Group Analyst (Full- Time)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/New-York-NY/XMLNAME-2027-Capital-Markets-Analyst_R0074772) · posted Dec 3
+- [Capstone Partners - Summer Internship 2028](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) · posted Dec 1 · summer
 
 ## ICF
 - [2027 Summer Intern, Human Capital and Learning (Remote from DC, MD or VA)](https://careers.icf.com/us/en/job/R2603317) · posted Nov 27 · summer
@@ -180,6 +185,10 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Launchpad Quant Trading Program](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) · posted Dec 1
 - [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) · posted Dec 1
 - [2027 IMC PhD Fellowship](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101) · posted Nov 30
+
+## ITW
+- [Manufacturing Engineer Intern - Summer 2027](https://careers.itw.com/us/en/job/JR11366) · posted Nov 23 · summer
+- [Software or Computer Engineer Intern - Summer 2027](https://careers.itw.com/us/en/job/JR11356) · posted Nov 23 · summer
 
 ## J.P. Morgan
 - [Associate Banker, 20 Hours, Summerville, SC - Nexton Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811961) · posted Dec 5 · summer
@@ -246,10 +255,10 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Intern, Business Development (Summer 2027)](https://k1.com/careers/) · first seen Nov 28 · summer
 
 ## Koch
-- [Georgia-Pacific Pricing Analyst Intern - Atlanta, GA (Summer 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Georgia-United-States-Georgia-Pacific-Pricing-Analyst-Intern-Atlanta-GA-Summer-2027/198657) · first seen Dec 4 · summer
-- [Supply Chain Rotational Program (January 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Atlanta-Georgia-United-States-Supply-Chain-Rotational-Program-January-2027/195371) · first seen Dec 4
-- [Guardian Summer 2027 EHS Intern](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Corsicana-Texas-United-States-Guardian-Summer-2027-EHS-Intern-Corsicana/197937) · first seen Dec 3 · summer
-- [Summer 2028 Koch Real Estate Investment Analyst Internship](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Summer-2028-Koch-Real-Estate-Investment-Analyst-Internship/193733) · first seen Nov 30 · summer
+- [Georgia-Pacific Pricing Analyst Intern - Atlanta, GA (Summer 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Georgia-Georgia-Pacific-Pricing-Analyst-Intern-Atlanta-GA-Summer-2027/198657) · first seen Dec 6 · summer
+- [Supply Chain Rotational Program (January 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Atlanta-Georgia-Supply-Chain-Rotational-Program-January-2027/195371) · first seen Dec 6
+- [Guardian Summer 2027 EHS Intern](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Corsicana-Texas-Guardian-Summer-2027-EHS-Intern-Corsicana/197937) · first seen Dec 6 · summer
+- [Summer 2028 Koch Real Estate Investment Analyst Internship](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Summer-2028-Koch-Real-Estate-Investment-Analyst-Internship/193733) · first seen Dec 6 · summer
 
 ## KPMG
 - [Summer 2027](https://www.kpmguscareers.com/job-search/) · first seen Nov 28 · summer
@@ -343,21 +352,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Perella Weinberg Partners
 - [2028 US Advisory Summer Analyst – NY, CHI, FL, LA, SF](https://pwpcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1123-2028-US-Advisory-Summer-Analyst-NY-CHI-FL-LA-SF/en-GB) · first seen Nov 28 · summer
 
-## Piper Sandler
-- [2027 Summer Internship Program – AI & Data Engineering](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805) · posted Dec 3 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Atlanta, GA](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Atlanta-GA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Atlanta--GA_R-100778) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Minneapolis, MN](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Minneapolis--MN_R-100784) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Chicago, IL](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Chicago--IL_R-100783) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Birmingham, MI](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Boston, MA](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Boston-MA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Boston--MA_R-100781) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Charlotte, NC](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Charlotte-2-NC/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Charlotte--NC_R-100782) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Capital Solutions](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Capital-Solutions_R-100813) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – San Francisco, CA](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/San-Francisco-CA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---San-Francisco--CA_R-100786) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Tysons Corner, VA](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Tysons-Corner-VA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Tysons-Corner--VA_R-100787) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – New York, NY](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---New-York--NY_R-100785) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Private Funds Group](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Private-Funds-Group_R-100811) · posted Dec 2 · summer
-- [Campus Recruiting – 2028 Investment Banking Summer Analyst – Secondary Capital Advisory](https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812) · posted Dec 2 · summer
-
 ## Rothschild & Co.
 - [Leveraged Finance 2027 Summer Analyst Programme](https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1056-Leveraged-Finance-2027-Summer-Analyst-Programme/en-GB) · first seen Nov 28 · summer
 - [Long Term Internship - Global Advisory FIG – Juillet 2027](https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1030-Long-Term-Internship-Global-Advisory-FIG-Juillet-2027/en-GB) · first seen Nov 28 · summer
@@ -403,8 +397,8 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607943417/) · first seen Nov 28 · summer
 
 ## Sculptor Capital Management
-- [Real Estate Intern, Acquisitions– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/en-US/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--Summer-2028_JR1104) · posted Dec 2 · summer
-- [Real Estate Intern, Asset Management– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/en-US/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Asset-Management--Summer-2028_JR1105) · posted Dec 2 · summer
+- [Real Estate Intern, Acquisitions– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/en-US/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--Summer-2028_JR1104) · posted Dec 1 · summer
+- [Real Estate Intern, Asset Management– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/en-US/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Asset-Management--Summer-2028_JR1105) · posted Dec 1 · summer
 
 ## SMBC
 - [2028 Summer Intern Program – Coverage Banking Intern Corporate Solutions Group, Industry Coverage Group, Global Financial Institutions Group New York, NY 4d](https://smbc.recsolu.com/job_boards/eaXXV_6DqjCnE-NZ7B8R6A) · first seen Dec 5 · summer
@@ -472,7 +466,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Quantitative Sustainable Investment Research Analyst](https://careers-tcw.icims.com/jobs/2283/quantitative-sustainable-investment-research-analyst/job?in_iframe=1) · first seen Nov 22 · AI/energy infra
 
 ## Texas Capital Bank
-- [2027 Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/en-US/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) · posted Dec 3 · summer
+- [2027 Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/en-US/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) · posted Dec 2 · summer
 
 ## Voloridge Investment Management
 - [Quantitative Research Intern 2027](https://www.voloridge.com/jobs/voloridgeinvestmentmanagement/4226247009) · first seen Nov 28 · summer
@@ -484,9 +478,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer Analyst (Undergraduate)](https://waterfallam.applytojob.com/apply) · first seen Nov 28 · summer
 
 ## Wells Fargo
-- [2028 Investment Banking Summer Internship – Early Careers](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) · posted Dec 2 · summer
-- [2028 Investment Banking Summer Internship – Early Careers (California)](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) · posted Dec 2 · summer
-- [2028 Investment Banking Summer Internship – Early Careers (Chicago/DC)](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) · posted Dec 2 · summer
+- [2028 Investment Banking Summer Internship – Early Careers](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) · posted Dec 1 · summer
+- [2028 Investment Banking Summer Internship – Early Careers (California)](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) · posted Dec 1 · summer
+- [2028 Investment Banking Summer Internship – Early Careers (Chicago/DC)](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) · posted Dec 1 · summer
 
 ## William Blair
 - [2028 Investment Banking Summer Analyst](https://www.williamblair.com/Careers/job-description?gh_jid=5279333007) · posted Nov 30 · summer
@@ -501,9 +495,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Research Associate - Energy and Power Technologies](https://www.williamblair.com/Careers/job-description?gh_jid=5298594007) · posted Nov 23 · AI/energy infra
 
 ## Withum
-- [Project Management Innovation Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) · posted Dec 3 · summer
-- [Technology Innovation Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) · posted Dec 3 · summer
-- [Valuation Consulting Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) · posted Dec 3 · summer
+- [Project Management Innovation Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) · posted Dec 2 · summer
+- [Technology Innovation Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) · posted Dec 2 · summer
+- [Valuation Consulting Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) · posted Dec 2 · summer
 
 ## Wood Mackenzie
 - [Featured event North American Power & Renewables Forum 2027 April 28-29, 2027, Omni Interlocken Hotel, Denver, CO Find out more](https://www.woodmac.com/events/north-american-power-renewables-forum/) · first seen Nov 22
@@ -626,6 +620,7 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Perkins & Co** · [careers site](https://perkinsaccounting.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PGIM** · [careers site](https://www.pgim.com/gb/en/institutional/about/careers) · site blocks automated checks
 - **PIMCO** · [careers site](https://www.pimco.co.uk/en-gb/our-firm/careers/students) · site blocks automated checks
+- **Piper Sandler** · [careers site](https://www.pipersandler.com/careers/students) · site blocks automated checks
 - **PJT Partners** · [careers site](https://pjtpartners.com/careers) · site blocks automated checks
 - **PMCF Investment Banking** · [careers site](https://pmcf.com/careers/) · site blocks automated checks
 - **PNC** · [careers site](https://careers.pnc.com/global/en/students) · site blocks automated checks
@@ -647,7 +642,6 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Shell** · [careers site](https://www.shell.com/careers/about-careers-at-shell/early-careers.html) · site blocks automated checks
 - **Sixth Street** · [careers site](https://sixthstreet.com/careers) · site blocks automated checks
 - **SouthState Bank** · [careers site](https://careers.southstatebank.com/us/en/home) · site blocks automated checks
-- **Sower Investment Partners** · [careers site](https://sower.com/) · site blocks automated checks
 - **STACK Infrastructure** · [careers site](https://www.stackinfra.com/careers/) · job-site link is broken or moved
 - **State Street** · [careers site](https://careers.statestreet.com/global/en/state-street-early-careers) · site blocks automated checks
 - **Stonepeak** · [careers site](https://stonepeak.com/careers) · job-site link is broken or moved
