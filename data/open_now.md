@@ -1,4 +1,4 @@
-# Open right now: 349 postings at 72 firms
+# Open right now: 320 postings at 75 firms
 
 Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), plus early-career analyst and associate roles in AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong (postings with no location listed are included), posted in the last 14 days. Postings with no posting date count from the day the watcher first saw them. Insight, off-cycle and other internships and senior roles are left out. Refreshed on every check.
 
@@ -31,7 +31,13 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer Consultant Program](https://www.bateswhite.com/careers/overview) · first seen Nov 28 · summer
 - [Summer Consultant Program Learn More](https://www.bateswhite.com/careers/overview) · first seen Nov 28 · summer
 
+## BCG
+- [BCG Summer Internship 2027, Azerbaijan](https://careers.bcg.com/global/en/job/60209) · posted Dec 4 · summer
+- [BCG Summer Internship 2027, Uzbekistan](https://careers.bcg.com/global/en/job/60200) · posted Dec 3 · summer
+- [BCG Summer Internship 2027, Kazakhstan](https://careers.bcg.com/global/en/job/60199) · posted Dec 3 · summer
+
 ## BDO Global
+- [Assurance Associate - Fall 2027 (San Diego)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14963) · posted Dec 8
 - [Assurance Associate - Fall 2027 (San Jose)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/13827) · posted Dec 7
 - [Assurance Associate, Technology Risk Assurance - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14934) · posted Dec 7 · summer
 - [Assurance Associate, Technology Risk Assurance - Summer 2027 (Los Angeles/Orange County)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14936) · posted Dec 7 · summer
@@ -134,6 +140,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Intern Audit Summer 2028 | Chicago](https://forvis.avature.net/campuscareers/JobDetail/Chicago-Illinois-United-States-Intern-Audit-Summer-2028-Chicago/15247) · first seen Dec 2 · summer
 - [Associate Wealth Advisory Summer 2027 | Springfield](https://forvis.avature.net/campuscareers/JobDetail/Associate-Wealth-Advisory-Summer-2027-Springfield/15719) · first seen Dec 1 · summer
 
+## FT Partners
+- [2027 Special Executions Group Summer Analyst](https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8975523002) · posted Dec 7 · summer
+
 ## General Atlantic
 - [2027 Summer Analyst, Class of 2028, Wavebreak](https://job-boards.greenhouse.io/generalatlantic/jobs/6274493004) · posted Nov 30 · summer
 
@@ -225,9 +234,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Intern, Business Development (Summer 2027)](https://k1.com/careers/) · first seen Nov 28 · summer
 
 ## Koch
-- [Georgia-Pacific Pricing Analyst Intern - Atlanta, GA (Summer 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Georgia-Georgia-Pacific-Pricing-Analyst-Intern-Atlanta-GA-Summer-2027/198657) · first seen Dec 6 · summer
-- [Supply Chain Rotational Program (January 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Atlanta-Georgia-Supply-Chain-Rotational-Program-January-2027/195371) · first seen Dec 6
-- [Guardian Summer 2027 EHS Intern](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Corsicana-Texas-Guardian-Summer-2027-EHS-Intern-Corsicana/197937) · first seen Dec 6 · summer
+- [Georgia-Pacific Pricing Analyst Intern - Atlanta, GA (Summer 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Georgia-United-States-Georgia-Pacific-Pricing-Analyst-Intern-Atlanta-GA-Summer-2027/198657) · first seen Dec 4 · summer
+- [Supply Chain Rotational Program (January 2027)](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Atlanta-Georgia-United-States-Supply-Chain-Rotational-Program-January-2027/195371) · first seen Dec 4
+- [Guardian Summer 2027 EHS Intern](https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Corsicana-Texas-United-States-Guardian-Summer-2027-EHS-Intern-Corsicana/197937) · first seen Dec 3 · summer
 
 ## KPMG
 - [Summer 2027](https://www.kpmguscareers.com/job-search/) · first seen Nov 28 · summer
@@ -242,38 +251,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 
 ## Lincoln International
 - [2027 Summer Analyst Intern, Asset-backed Finance](http://www.lincolninternational.com/greenhouse/?gh_jid=8458114) · posted Dec 7 · summer
-
-## M&T Bank
-- [2027 Commercial Credit Internship - CRE, Richmond](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Richmond-VA/XMLNAME-2027-Commercial-Credit-Internship---CRE--Richmond_R92488) · posted Dec 8 · summer
-- [2027 Management Development Program - Digital Strategy Project Management (Buffalo, NY)](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Digital-Strategy-Project-Management--Buffalo--NY-_R89213) · posted Dec 5
-- [2027 Enterprise Operations Development Program- Banking Services](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Enterprise-Operations-Development-Program--Banking-Services_R88100) · posted Dec 4
-- [2027 Corporate Summer Internship Program- Commercial Banking](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Radnor-PA/XMLNAME-2027-Corporate-Summer-Internship-Program--Commercial-Banking_R92190) · posted Dec 4 · summer
-- [2027 Community Branch Management Program - Downtown Baltimore](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Baltimore-MD/XMLNAME-2027-Community-Branch-Management-Program---Downtown-Baltimore_R92615) · posted Dec 4
-- [2027 Community Branch Management Program- Southern CT (Woodbridge, Bridgeport and Norwalk)](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Norwalk-CT/XMLNAME-2027-Community-Branch-Management-Program--Southern-CT--Woodbridge--Bridgeport-and-Norwalk-_R92450) · posted Dec 4
-- [2027 Community Branch Management Program - North Central Maryland](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Pikesville-MD/XMLNAME-2027-Community-Branch-Management-Program---North-Central-Maryland_R92612) · posted Dec 4
-- [2027 Community Branch Management Program - N. Anne Arundel & Howard County](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Ellicott-City-MD/XMLNAME-2027-Community-Branch-Management-Program----N-Anne-Arundel---Howard-County_R92616) · posted Dec 4
-- [Technology Intern - Summer 2027](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - SI, Buffalo](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Commercial-Credit-Internship---SI--Buffalo_R92479) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - CRE, NYC](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/New-York-NY/XMLNAME-2027-Commercial-Credit-Internship---CRE--NYC_R92487) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - CRE, Boston](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Boston-MA/XMLNAME-2027-Commercial-Credit-Internship---CRE--Boston_R92477) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - CRE, NYC](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/New-York-NY/XMLNAME-2027-Commercial-Credit-Internship---CRE--NYC_R92474) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - CRE, Buffalo](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Commercial-Credit-Internship---CRE--Buffalo_R92475) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - CRE, Radnor](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Radnor-PA/XMLNAME-2027-Commercial-Credit-Internship---CRE--Radnor_R92478) · posted Dec 3 · summer
-- [2027 Commercial Credit Internship - SI, Boston](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Boston-MA/XMLNAME-2027-Commercial-Credit-Internship---SI--Boston_R92482) · posted Dec 3 · summer
-- [2027 Technology Development Program - Enterprise Resilience Services](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529) · posted Dec 3
-- [2027 Community Branch Management Program - Greater Massachusetts (Metro West)](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Worcester-MA/XMLNAME-2027-Community-Branch-Management-Program---Greater-Massachusetts--Metro-West-_R92531) · posted Dec 3
-- [2027 Management Development Program - WNY Regional President Office](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---WNY-Regional-President-Office_R89086) · posted Dec 2
-- [2027 Technology Development Program - Software Engineering (Enterprise & Wealth Application Development)](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Wilmington-DE/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Enterprise---Wealth-Application-Development-_R92035) · posted Nov 30
-- [2027 Executive Associate Program - Legal](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Executive-Associate-Program---Legal_R92472) · posted Nov 26
-- [2027 Summer Executive Associate - Risk Management](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-Executive-Associate---Risk-Management_R92469) · posted Nov 26 · summer
-- [2027 Summer Executive Associate Program - Business Banking](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-Executive-Associate-Program---Business-Banking_R92471) · posted Nov 26 · summer
-- [2027 Summer Executive Associate Program - Enterprise Operations](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-Executive-Associate-Program---Enterprise-Operations_R92466) · posted Nov 26 · summer
-- [2027 Summer Executive Associate Program - Community Banking](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Baltimore-MD/XMLNAME-2027-Summer-Executive-Associate-Program---Community-Banking_R92465) · posted Nov 26 · summer
-- [2027 Summer Executive Associate Program - Human Resources](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-Executive-Associate-Program---Human-Resources_R92464) · posted Nov 26 · summer
-- [2027 Summer Executive Associate Program - Consumer Lending & Dealer Services](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-Executive-Associate-Program---Consumer-Lending---Dealer-Services_R92467) · posted Nov 26 · summer
-- [2027 Executive Associate Program - Mortgage](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Executive-Associate-Program---Mortgage_R90850) · posted Nov 24
-- [2027 Management Development Program - Commercial Product Management (Buffalo, NY)](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Commercial-Product-Management--Buffalo--NY-_R90323) · posted Nov 24
-- [2027 Management Development Program - Banking Services - Commercial Lending Operations (Buffalo, NY)](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Banking-Services---Commercial-Lending-Operations--Buffalo--NY-_R90431) · posted Nov 24
 
 ## MarshBerry
 - [Data Analyst Intern - Summer 2027](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) · posted Nov 30 · summer
@@ -307,6 +284,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 
 ## Morgan Stanley
 - [2027 Machine Learning Research Associate Program - PhD (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/20965-2027-Machine-Learning-Research-Associate-Program-PhD-New-York/en-GB) · first seen Nov 29
+
+## NERA
+- [Health and Benefits Summer Intern- Louisville KY- College Program 2027](https://careers.marsh.com/global/en/job/R_372414) · posted Dec 7 · summer
 
 ## Norges Bank
 - [Summer internship](https://www.nbim.no/en/about-us/career/summer-internship/) · first seen Nov 28 · summer
@@ -385,16 +365,10 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608727717/) · first seen Dec 7 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608727917/) · first seen Dec 7 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/606882817/) · first seen Dec 5 · summer
-- [Customer Experience Associate - Richmond Branch, AB (22.5 hours/week) Contract- April 30, 2027](https://jobs.scotiabank.com/job/Calgary-Customer-Experience-Associate-Richmond-Branch%2C-AB-%2822_5-hoursweek%29-Contract-April-30%2C-2027-AB-T3E6K4/608647017/) · first seen Dec 4
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607712417/) · first seen Dec 3 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608505317/) · first seen Dec 1 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608524317/) · first seen Dec 1 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607502017/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607510717/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608478817/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608479217/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608479417/) · first seen Nov 28 · summer
-- [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/608418617/) · first seen Nov 28 · summer
 
 ## Sculptor Capital Management
 - [Real Estate Intern, Acquisitions– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/en-US/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--Summer-2028_JR1104) · posted Dec 2 · summer
@@ -463,6 +437,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Texas Capital Bank
 - [2027 Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/en-US/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) · posted Dec 3 · summer
 
+## Tidal Partners
+- [2028 Summer Analyst](https://tidalpartners.breezy.hr/p/38e815b1f710-2028-summer-analyst) · posted Dec 8 · summer
+
 ## Voloridge Investment Management
 - [Quantitative Research Intern 2027](https://www.voloridge.com/jobs/voloridgeinvestmentmanagement/4226247009) · first seen Nov 28 · summer
 - [Quantitative Trading Intern 2027](https://www.voloridge.com/jobs/voloridgeinvestmentmanagement/4405530009) · first seen Nov 28 · summer
@@ -495,11 +472,11 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Project Management Innovation Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) · posted Dec 3 · summer
 - [Valuation Consulting Summer Internship 2027](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) · posted Dec 3 · summer
 
-## Check these yourself: 156 firms the watcher can't read
+## Check these yourself: 157 firms the watcher can't read
 
 Their job sites didn't return postings on this check, so new roles there won't trigger an alert. Visit them directly.
 
-- **Abdiel Capital** · [careers site](https://abdielcapital.com/careers/) · site timed out
+- **Abdiel Capital** · [careers site](https://abdielcapital.com/careers/) · job-site link is broken or moved
 - **Aberdeen Group** · [careers site](https://www.aberdeenplc.com/en-gb/careers/early-careers) · site blocks automated checks
 - **Abrams Bison Investments** · [careers site](https://www.linkedin.com/company/abrams-bison-investments) · no job site in the config
 - **AES** · [careers site](https://www.aes.com/careers) · site blocks automated checks
@@ -588,6 +565,7 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **KeyBank** · [careers site](https://www.key.com/about/careers/students-graduates.html) · site blocks automated checks
 - **Leerink Partners** · [careers site](https://www.leerink.com/firm/careers/) · site blocks automated checks
 - **Long Ridge** · [careers site](https://long-ridge.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **M&T Bank** · [careers site](https://www.mtb.com/careers) · site blocks automated checks
 - **M31 Capital** · [careers site](https://m31.capital/academy) · job-site link is broken or moved
 - **Macquarie Group** · [careers site](https://www.macquarie.com/de/en/careers/graduates-and-interns.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **McKinsey & Company** · [careers site](https://www.mckinsey.com/careers/students) · site timed out
