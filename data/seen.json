@@ -864,6 +864,13 @@
   "title": "Assurance Associate - Fall 2027 (Houston)",
   "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15011"
  },
+ "bdo-global|oracle|15028": {
+  "firm": "BDO Global",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Assurance Associate, Risk Advisory Services - Summer 2027 (Dallas)",
+  "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15028"
+ },
  "belvedere-trading|lever|337314ee-4de5-4b96-a419-1b9287a7df68": {
   "firm": "Belvedere Trading",
   "first_seen": "2026-11-08 21:46 UTC",
@@ -1411,6 +1418,13 @@
   "posted": "2026-12-07",
   "title": "Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028",
   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1"
+ },
+ "capital-one|workday|/job/McLean-VA/Sr-Associate--Students-and-Grads-Analyst-Program---Talent-Development_R1007531": {
+  "firm": "Capital One",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-12",
+  "title": "Sr. Associate- Students and Grads Analyst Program - Talent Development",
+  "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Associate--Students-and-Grads-Analyst-Program---Talent-Development_R1007531"
  },
  "capital-one|workday|/job/Mexico-City-Mexico/Technology-Development-Program-Associate---Mexico---2027_R1000929": {
   "firm": "Capital One",
@@ -2074,12 +2088,68 @@
   "title": "Government and Public Sector Advisory Summer 2027 Internship \u2013 Austin, Texas",
   "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10328-Government-and-Public-Sector-Advisory-Summer-2027-Internship-Austin-Texas/en-GB"
  },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10383-Marketing-Operations-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Marketing Operations Summer 2027 Internship \u2013 Holmdel, Parsippany, or New York City",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10383-Marketing-Operations-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10384-Marketing-Graphic-Design-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Marketing Graphic Design Summer 2027 Internship \u2013 Holmdel, Parsippany, or New York City",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10384-Marketing-Graphic-Design-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10385-Marketing-Automations-Data-Summer-2027-Internship-Holmdel-NJ/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Marketing Automations & Data Summer 2027 Internship \u2013 Holmdel, NJ",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10385-Marketing-Automations-Data-Summer-2027-Internship-Holmdel-NJ/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10386-Events-Project-Management-Summer-2027-Internship-Parsippany-or-New-York-City/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Events Project Management Summer 2027 Internship \u2013 Parsippany or New York City",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10386-Events-Project-Management-Summer-2027-Internship-Parsippany-or-New-York-City/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10387-Sales-Strategy-Operations-Summer-2027-Internship-New-York-City-NY/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Sales Strategy & Operations Summer 2027 Internship \u2013 New York City, NY",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10387-Sales-Strategy-Operations-Summer-2027-Internship-New-York-City-NY/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10388-People-Data-Systems-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "People Data & Systems Summer 2027 Internship \u2013 Holmdel, Parsippany, or New York City",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10388-People-Data-Systems-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB"
+ },
  "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/8428-Tax-Associate-Dallas-TX-Class-of-2027/en-GB": {
   "firm": "CohnReznick",
   "first_seen": "2026-11-11 18:18 UTC",
   "posted": null,
   "title": "Tax Associate - Dallas, TX - Class of 2027",
   "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/8428-Tax-Associate-Dallas-TX-Class-of-2027/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/9106-Audit-Summer-2027-Internship-Sacramento-CA/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Audit Summer 2027 Internship - Sacramento, CA",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/9106-Audit-Summer-2027-Internship-Sacramento-CA/en-GB"
+ },
+ "cohnreznick|oleeo|https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/9107-Audit-Summer-2027-Internship-Los-Angeles-CA/en-GB": {
+  "firm": "CohnReznick",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Audit Summer 2027 Internship - Los Angeles, CA",
+  "url": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/9107-Audit-Summer-2027-Internship-Los-Angeles-CA/en-GB"
  },
  "columbia-threadneedle-investments|workday|/job/Minneapolis-Minnesota/Equity-Analyst--Energy---Materials_R26_3104-1": {
   "firm": "Columbia Threadneedle Investments",
@@ -2569,6 +2639,13 @@
   "posted": null,
   "title": "Technology Graduate 2027 - Dalian (\u5927\u8fde)",
   "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1435-Technology-Graduate-2027-Dalian-%E5%A4%A7%E8%BF%9E/en-GB"
+ },
+ "fidelity|workday|/job/200-Seaport-Blvd-Boston-MA/Sustainability-Analyst_2139187": {
+  "firm": "Fidelity Investments",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-12",
+  "title": "Sustainability Analyst",
+  "url": "https://wd1.myworkdaysite.com/en-US/FidelityCareers/job/200-Seaport-Blvd-Boston-MA/Sustainability-Analyst_2139187"
  },
  "fidelity|workday|/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1": {
   "firm": "Fidelity Investments",
@@ -4698,6 +4775,20 @@
   "title": "Kaleidoscope: Undergraduate Program - Virtual 2027",
   "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4155-Kaleidoscope-Undergraduate-Program-Virtual-2027/en-GB"
  },
+ "l-e-k-consulting|oleeo|https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4195-U-S-Associate-Consultant-Organization-Performance-Operating-Model-Organizational-Excellence-2026-2027/en-GB": {
+  "firm": "L.E.K. Consulting",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "U.S. Associate Consultant - Organization & Performance, Operating Model & Organizational Excellence 2026/2027",
+  "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4195-U-S-Associate-Consultant-Organization-Performance-Operating-Model-Organizational-Excellence-2026-2027/en-GB"
+ },
+ "l-e-k-consulting|oleeo|https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4197-U-S-Consultant-Organization-Performance-Operating-Model-Organizational-Excellence-2026-2027/en-GB": {
+  "firm": "L.E.K. Consulting",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "U.S. Consultant \u2013 Organization & Performance, Operating Model & Organizational Excellence 2026/2027",
+  "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4197-U-S-Consultant-Organization-Performance-Operating-Model-Organizational-Excellence-2026-2027/en-GB"
+ },
  "lazard|oracle|6606": {
   "firm": "Lazard",
   "first_seen": "2026-12-04 03:36 UTC",
@@ -5479,6 +5570,13 @@
   "posted": "2026-11-20",
   "title": "2028 Investment Banking Summer Analyst - San Francisco",
   "url": "https://mizuho.wd1.myworkdayjobs.com/en-US/mizuho_confidential/job/San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst---San-Francisco_R7499"
+ },
+ "moelis-co|oleeo|https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/389-2027-Analyst-Investment-Banking-Private-Capital-Advisory-GP-led-New-York/en-GB": {
+  "firm": "Moelis & Co",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "2027 Analyst, Investment Banking - Private Capital Advisory GP-led New York",
+  "url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/389-2027-Analyst-Investment-Banking-Private-Capital-Advisory-GP-led-New-York/en-GB"
  },
  "moelis-co|oleeo|https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/398-2027-Investment-Banking-Summer-Associate-Generalist-New-York/en-GB": {
   "firm": "Moelis & Co",
@@ -6532,6 +6630,48 @@
   "title": "Research Assistant - PFE 2027",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352418"
  },
+ "oracle|oracle|352419": {
+  "firm": "Oracle",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Research Assistant - PFE 2027",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352419"
+ },
+ "oracle|oracle|352420": {
+  "firm": "Oracle",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Research Assistant - PFE 2027",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352420"
+ },
+ "oracle|oracle|352427": {
+  "firm": "Oracle",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Research Assistant - PFE 2027",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352427"
+ },
+ "oracle|oracle|352429": {
+  "firm": "Oracle",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Research Assistant - PFE 2027",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352429"
+ },
+ "oracle|oracle|352430": {
+  "firm": "Oracle",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Research Assistant - PFE 2027",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352430"
+ },
+ "oracle|oracle|352437": {
+  "firm": "Oracle",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-11",
+  "title": "Research Assistant - PFE 2027",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352437"
+ },
  "oracle|oracle|352642": {
   "firm": "Oracle",
   "first_seen": "2026-12-04 03:36 UTC",
@@ -7378,6 +7518,13 @@
   "posted": null,
   "title": "Summer Student",
   "url": "https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607943417/"
+ },
+ "scotiabank|site|https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607995517/": {
+  "firm": "Scotiabank",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": null,
+  "title": "Summer Student",
+  "url": "https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607995517/"
  },
  "scotiabank|site|https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607996617/": {
   "firm": "Scotiabank",
@@ -8944,6 +9091,13 @@
   "posted": "2026-12-07",
   "title": "2027 COO Chief Administrative Office Summer Internship - Early Careers",
   "url": "https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-COO-Chief-Administrative-Office-Summer-Internship---Early-Careers_R-556474"
+ },
+ "wells-fargo|workday|/job/IRVING-TX/XMLNAME-2027-Commercial-Banking-Early-Career-Development-Program_R-572756": {
+  "firm": "Wells Fargo",
+  "first_seen": "2026-12-12 03:56 UTC",
+  "posted": "2026-12-12",
+  "title": "2027 Commercial Banking Early Career Development Program",
+  "url": "https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/IRVING-TX/XMLNAME-2027-Commercial-Banking-Early-Career-Development-Program_R-572756"
  },
  "wells-fargo|workday|/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "firm": "Wells Fargo",
