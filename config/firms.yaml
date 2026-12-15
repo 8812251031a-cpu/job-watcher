@@ -3557,3 +3557,10 @@
   region: Hong Kong
   career_sites:
     - https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage
+
+- id: futu
+  name: Futu (moomoo)
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://apply.workable.com/moomoo
+

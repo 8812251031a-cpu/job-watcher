@@ -207,6 +207,9 @@ def _loc_text(j):
 def location_ok(j):
     """Keep postings in the US, mainland China or Hong Kong, plus any whose location is unknown."""
     raw, text = _loc_text(j)
+    if ELSEWHERE.search(text):
+        # "Americas | Sao Paulo" is not a US posting: the region word alone does not make it one.
+        text = re.sub(r"americas", " ", text, flags=re.I)
     if ALLOWED.search(text) or ALLOWED_SHORT.search(text) or ALLOWED_CODES.search(raw):
         return True
     return not ELSEWHERE.search(text)
@@ -315,33 +318,36 @@ def _wd_cluster(host):
 
 
 def wd_post(host, api, body):
-    """One request at a time per Workday cluster, about one a second, slower after every refusal.
-    A run reads as many boards as fit in the time budget; the shuffled firm order means a board left
-    out of one run is read in another, and open_now.md carries its postings over in between."""
+    """One request at a time per Workday cluster with a short gap, a longer gap after each refusal,
+    and a time budget for the run. Three settings were tried on Dec 15, 2026: this one read 38 of
+    142 boards, stopping a cluster for a minute after four refusals read 21, and one request a
+    second with long waits read 10. Workday limits the shared addresses GitHub runs from, so a run
+    never reads every board. The firm order is shuffled so the boards left out change from run to
+    run, and open_now.md carries a board's recent postings over while it cannot be read."""
     cluster = _wd_cluster(host)
     with _wd_guard:
         lock = _wd_locks.setdefault(cluster, threading.Lock())
-        st = _wd_state.setdefault(cluster, {"gap": 1.0, "last": 0.0})
+        st = _wd_state.setdefault(cluster, {"gap": 0.15, "last": 0.0})
     r = None
-    for attempt in range(3):
+    for attempt in range(4):
+        if time.time() - _wd_start > WD_BUDGET_SECONDS:
+            raise RuntimeError("workday time budget used up")
         with lock:
-            if time.time() - _wd_start > WD_BUDGET_SECONDS:
-                raise RuntimeError("workday time budget used up")
             wait = st["gap"] - (time.time() - st["last"])
             if wait > 0:
                 time.sleep(wait)
             r = S.post(api, json=body, headers={"Accept": "application/json"}, timeout=TIMEOUT)
             st["last"] = time.time()
             if r.status_code == 429:
-                st["gap"] = min(st["gap"] * 1.5, 4.0)
+                st["gap"] = min(st["gap"] * 2, 2.0)
                 try:
                     pause = float(r.headers.get("Retry-After") or 0)
                 except ValueError:
                     pause = 0
-                time.sleep(min(pause or 15, 30))
-                st["last"] = time.time()
+                time.sleep(min(pause or 3 * (attempt + 1), 20))
                 continue
-            st["gap"] = max(st["gap"] * 0.95, 0.5)
+            if r.status_code < 400:
+                st["gap"] = max(st["gap"] * 0.97, 0.1)
         if r.status_code >= 500:
             time.sleep(2)
             continue
