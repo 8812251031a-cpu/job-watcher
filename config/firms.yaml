@@ -3529,7 +3529,6 @@
 - id: aiib
   name: Asian Infrastructure Investment Bank
   categories: [AI & Energy Infra, Hong Kong and China]
-  region: China
   homepage: https://www.aiib.org/en/opportunities/career/job-vacancies/internship/index.html
   career_sites:
     - https://jobs.aiib.org/
@@ -3551,3 +3550,10 @@
   categories: [Asset Management, Hong Kong and China]
   career_sites:
     - https://wellington.wd5.myworkdayjobs.com/External
+
+- id: hkex
+  name: Hong Kong Exchanges and Clearing
+  categories: [Hong Kong and China]
+  region: Hong Kong
+  career_sites:
+    - https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage

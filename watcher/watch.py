@@ -302,7 +302,7 @@ def job(title, url, jid=None, loc="", posted=None):
 # that cost 117 of 136 boards, all on the wd1, wd3 and wd5 clusters. Requests are now paced per
 # cluster, slowed further after any 429, retried, and stopped at a time budget. A board keeps
 # whatever its earlier searches returned.
-WD_BUDGET_SECONDS = 330
+WD_BUDGET_SECONDS = 420
 _wd_start = time.time()
 _wd_locks = {}
 _wd_state = {}
@@ -315,37 +315,33 @@ def _wd_cluster(host):
 
 
 def wd_post(host, api, body):
+    """One request at a time per Workday cluster, about one a second, slower after every refusal.
+    A run reads as many boards as fit in the time budget; the shuffled firm order means a board left
+    out of one run is read in another, and open_now.md carries its postings over in between."""
     cluster = _wd_cluster(host)
     with _wd_guard:
         lock = _wd_locks.setdefault(cluster, threading.Lock())
-        st = _wd_state.setdefault(cluster, {"gap": 0.2, "last": 0.0, "strikes": 0, "until": 0.0})
+        st = _wd_state.setdefault(cluster, {"gap": 1.0, "last": 0.0})
     r = None
     for attempt in range(3):
-        if time.time() - _wd_start > WD_BUDGET_SECONDS:
-            raise RuntimeError("workday time budget used up")
         with lock:
-            if time.time() < st["until"]:
-                raise RuntimeError("workday cluster is refusing requests, waiting it out")
+            if time.time() - _wd_start > WD_BUDGET_SECONDS:
+                raise RuntimeError("workday time budget used up")
             wait = st["gap"] - (time.time() - st["last"])
             if wait > 0:
                 time.sleep(wait)
             r = S.post(api, json=body, headers={"Accept": "application/json"}, timeout=TIMEOUT)
             st["last"] = time.time()
             if r.status_code == 429:
-                st["strikes"] += 1
-                st["gap"] = min(st["gap"] * 1.5, 1.5)
-                if st["strikes"] >= 4:
-                    # Four refusals in a row: leave this cluster alone for a minute, so the boards
-                    # waiting behind it fail fast instead of using up the run.
-                    st["until"], st["strikes"] = time.time() + 60, 0
-                    break
+                st["gap"] = min(st["gap"] * 1.5, 4.0)
                 try:
                     pause = float(r.headers.get("Retry-After") or 0)
                 except ValueError:
                     pause = 0
-                time.sleep(min(pause or 4, 12))
+                time.sleep(min(pause or 15, 30))
+                st["last"] = time.time()
                 continue
-            st["strikes"] = 0
+            st["gap"] = max(st["gap"] * 0.95, 0.5)
         if r.status_code >= 500:
             time.sleep(2)
             continue
@@ -360,8 +356,8 @@ def a_workday(key):
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     jobs, seen = [], set()
     # Most useful searches first, since a board that is cut short keeps what it has.
-    for q, pages in (("2027", 2), ("Hong Kong", 1), ("intern", 2), ("off-cycle", 1), ("2028", 1),
-                     ("analyst program", 1), ("summer analyst", 1), ("", 1), ("infrastructure", 1), ("energy", 1)):
+    for q, pages in (("2027", 2), ("Hong Kong", 1), ("intern", 1), ("off-cycle", 1), ("2028", 1),
+                     ("analyst program", 1), ("", 1), ("infrastructure", 1)):
         try:
             for page in range(pages):
                 body = {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q}
@@ -625,11 +621,20 @@ def a_goldman(_key):
     jobs = []
     for term in ("2027", "2028", "summer analyst", "analyst program", "new analyst", "full time analyst",
                  "off-cycle", "seasonal", "Hong Kong"):
-        body = {"operationName": "GetRoles", "query": GS_QUERY, "variables": {"searchQueryInput": {
-            "page": {"pageSize": 40, "pageNumber": 0}, "sort": {"sortStrategy": "POSTED_DATE", "sortOrder": "DESC"},
-            "filters": [], "experiences": ["EARLY_CAREER", "PROFESSIONAL"], "searchTerm": term}}}
-        data = post("https://api-higher.gs.com/gateway/api/v1/graphql", json=body,
-                    headers={"Origin": "https://higher.gs.com", "Referer": "https://higher.gs.com/"}).json()
+        data = {}
+        # Campus roles (role ids ending _GS_CAMPUS) may sit under their own experience value. Ask for
+        # it too, and fall back to the old request if the site rejects the value.
+        for experiences in (["CAMPUS", "EARLY_CAREER", "PROFESSIONAL"], ["EARLY_CAREER", "PROFESSIONAL"]):
+            body = {"operationName": "GetRoles", "query": GS_QUERY, "variables": {"searchQueryInput": {
+                "page": {"pageSize": 40, "pageNumber": 0}, "sort": {"sortStrategy": "POSTED_DATE", "sortOrder": "DESC"},
+                "filters": [], "experiences": experiences, "searchTerm": term}}}
+            try:
+                data = post("https://api-higher.gs.com/gateway/api/v1/graphql", json=body,
+                            headers={"Origin": "https://higher.gs.com", "Referer": "https://higher.gs.com/"}).json()
+            except Exception:
+                data = {}
+            if ((data.get("data") or {}).get("roleSearch") or {}).get("items") is not None and not data.get("errors"):
+                break
         for it in ((data.get("data") or {}).get("roleSearch") or {}).get("items") or []:
             rid = str(it.get("roleId", ""))
             loc = ", ".join(l.get("city") or "" for l in it.get("locations") or [] if l.get("primary"))
