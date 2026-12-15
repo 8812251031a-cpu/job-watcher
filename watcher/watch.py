@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 from urllib.parse import urljoin, urlparse, quote
 
@@ -32,23 +33,45 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 TIMEOUT = 25
 
 # ---------------------------------------------------------------- the filter
-YEAR = re.compile(r"\b2027\b")
-LATER = re.compile(r"\b20(28|29|30)\b")
+YEAR = re.compile(r"(?<!\d)2027(?!\d)|(?<!\d)27届")
+LATER = re.compile(r"(?<!\d)20(28|29|30)(?!\d)")
 FULLTIME = re.compile(r"full[\s\-]?time|new[\s\-]?grad|graduate (program|programme|analyst|scheme)|campus hire|"
                       r"analyst (program|programme|class)|rotational (program|analyst)|entry[\s\-]level analyst", re.I)
 ROLE = re.compile(r"analyst|associate|trader|researcher", re.I)
 # Summer analyst programs for summer 2027 or summer 2028 count (Frank, Nov 28, 2026).
-SUMMER = re.compile(r"summer|\bintern\b|\binterns\b|internship", re.I)
-SUMMER_YEAR = re.compile(r"\b20(27|28)\b")
+SUMMER = re.compile(r"summer|\bintern\b|\binterns\b|internship|实习|暑期|暑假", re.I)
+SUMMER_YEAR = re.compile(r"(?<!\d)20(27|28)(?!\d)")
 SUMMER_OFF = re.compile(r"\b20(2[0-6]|29|3\d)\b|\b(fall|autumn|spring|winter)\b|off[\s\-]?cycle|\bmba\b|\bphd\b|"
                         r"summer associate|\b(january|february|march|april|may)\b|\bjd\b|law school|high school|sophomore|freshman|first[\s\-]?year|insight|discovery|"
                         r"sneak peek|\bconnect\b|futurefocus|shadow|spring week|open day|virtual", re.I)
-# Non-English student schemes and senior roles never count. Insight, co-op, apprenticeship and
-# off-cycle programs are left out too.
-EXCLUDE = re.compile(r"co-?op|apprentic|\bstage\b|off[\s\-]?cycle|insight|"
-                     r"spring week|winter|ausbildung|werkstudent|working student|praktikum|stagiaire|alternance|"
+# Non-English student schemes and senior roles never count. Insight, co-op and apprenticeship
+# programs are left out too. Off-cycle internships have their own rule below.
+EXCLUDE = re.compile(r"co-?op|apprentic|\bstage\b|insight|"
+                     r"spring week|ausbildung|werkstudent|working student|praktikum|stagiaire|alternance|"
                      r"duales|studium|bachelor of science|test req|experienced|lateral|senior|vice president|\bvp\b|"
-                     r"director|manager|principal|\blead\b|head of|managing", re.I)
+                     r"director|manager|principal|\blead\b|head of|managing|总监|经理|资深|高级|主管|负责人", re.I)
+
+# Off-cycle and seasonal internships count (Frank, Dec 14, 2026): off-cycle, winter, spring, fall,
+# month-long and long-term internships, and the Chinese 日常实习 / 寒假实习. Insight weeks, MBA,
+# law, sophomore and first-year programs still stay out, and so do engineering and IT internships.
+INTERN = re.compile(r"\bintern\b|\binterns\b|internship|实习|\bPTA\b|part[\s\-]?time assistant", re.I)
+SUMMER_WORD = re.compile(r"summer|暑期|暑假", re.I)
+OFF_TITLE = re.compile(r"off[\s\-]?cycle|\b(seasonal|winter|spring|fall|autumn)\s+(analyst|associate)", re.I)
+OFFCYCLE = re.compile(r"off[\s\-]?cycle|\b(fall|autumn|spring|winter)\b|\b\d{1,2}[\s\-]?months?\b|\bsix[\s\-]months?\b|"
+                      r"long[\s\-]?term|year[\s\-]?round|seasonal|\b(january|february|march|april|may|june|july|august|"
+                      r"september|october|november|december)\b|\bQ[1-4]\b|\b[12]H\b|\bPTA\b|part[\s\-]?time assistant|"
+                      r"日常|寒假|长期|全职实习", re.I)
+OFF_NEVER = re.compile(r"\b20(1\d|2[0-5]|29|3\d)\b|\bmba\b|\bphd\b|summer associate|\bjd\b|law school|high school|sophomore|"
+                       r"freshman|first[\s\-]?year|insight|discovery|sneak peek|\bconnect\b|futurefocus|shadow|"
+                       r"spring week|open day|virtual|博士|MBA", re.I)
+
+# Hong Kong and mainland China only (Frank, Dec 14, 2026): graduate, trainee and campus schemes that
+# carry no year and no "analyst" in the title, and internships that name no season, which there are
+# usually off-cycle.
+ASIA_GRAD = re.compile(r"management trainee|graduate trainee|management associate|graduate (program|programme|scheme|"
+                       r"development|analyst|associate|hire)|trainee (program|programme)|fresh graduate|"
+                       r"campus (recruit|hire|program)|early careers? (program|programme)|"
+                       r"管培|管理培训生|培训生|应届|校招|校园招聘|留学生|毕业生", re.I)
 
 
 # AI, data center, power and energy-transition roles. These count even without "2027" or a
@@ -66,7 +89,8 @@ THEME_EXCLUDE = re.compile(r"engineer|technician|electrician|mechanic|operator|m
                            r"scientist|architect|designer|developer advocate|software|\bIT\b|cyber|security|"
                            r"network|cloud|help ?desk|service desk|systems analyst|\bSOC\b|attorney|counsel|"
                            r"paralegal|accountant|accounting|audit|\btax\b|payroll|recruit|\bHR\b|human resources|"
-                           r"marketing|nurse|driver|warehouse|automation|^technology\b|\bsr\.?\b|\bIII\b|\bIV\b", re.I)
+                           r"marketing|nurse|driver|warehouse|automation|^technology\b|\bsr\.?\b|\bIII\b|\bIV\b|"
+                           r"工程师|开发|研发|测试|运维|算法|前端|后端|法务|会计|审计|人力|行政|客服|柜员", re.I)
 
 
 def is_theme(title):
@@ -81,16 +105,35 @@ def is_summer(title):
     year counts too; the 14-day posting filter keeps old ones out."""
     t = " ".join(title.split())
     return bool(SUMMER.search(t) and not SUMMER_OFF.search(t) and not EXCLUDE.search(t)
-                and (SUMMER_YEAR.search(t) or re.search(r"summer", t, re.I)))
+                and not re.search(r"off[\s\-]?cycle|\bwinter\b", t, re.I)
+                and (SUMMER_YEAR.search(t) or SUMMER_WORD.search(t)))
+
+
+def is_offcycle(title):
+    """True for an off-cycle or seasonal internship: an internship title that names a season other
+    than summer, a length, a start month or the words off-cycle."""
+    t = " ".join(title.split())
+    return bool((INTERN.search(t) or OFF_TITLE.search(t)) and OFFCYCLE.search(t) and not OFF_NEVER.search(t)
+                and not EXCLUDE.search(t) and not THEME_EXCLUDE.search(t) and not is_summer(t))
+
+
+def is_asia_extra(title):
+    """Extra matches for postings known to be in Hong Kong or mainland China: an internship with no
+    season in the title, and graduate or trainee schemes with no year."""
+    t = " ".join(title.split())
+    if EXCLUDE.search(t) or OFF_NEVER.search(t) or THEME_EXCLUDE.search(t):
+        return False
+    return bool(INTERN.search(t) or ASIA_GRAD.search(t))
 
 
 def is_match(title):
     """True for titles that say 2027, that read like a full-time analyst program, that are
-    early-career AI / data center / energy roles (is_theme), or that are 2027 / 2028 summer
-    analyst programs (is_summer). Senior roles and other internships are left out."""
+    early-career AI / data center / energy roles (is_theme), that are 2027 / 2028 summer
+    analyst programs (is_summer), or that are off-cycle internships (is_offcycle). Senior roles
+    and insight-style programs are left out."""
     t = " ".join(title.split())
-    if SUMMER.search(t):
-        return is_summer(t)
+    if SUMMER.search(t) or INTERN.search(t) or OFF_TITLE.search(t):
+        return is_summer(t) or is_offcycle(t)
     if EXCLUDE.search(t):
         return False
     if YEAR.search(t):
@@ -100,9 +143,26 @@ def is_match(title):
     return bool(FULLTIME.search(t) and ROLE.search(t)) or is_theme(t)
 
 
+def kind_of(title, reg=""):
+    """Label for the list: summer, off-cycle, or nothing for full-time and theme roles."""
+    if is_summer(title):
+        return "summer"
+    if is_offcycle(title) or (reg and INTERN.search(title)):
+        return "off-cycle"
+    return ""
+
+
 # ---------------------------------------------------------------- location filter
 # Keep: United States, mainland China, Hong Kong. A posting with no location
 # information is kept, since we can't tell where it is.
+HK_WORDS = r"hong kong|hongkong|kowloon|香港|九龙"
+CN_WORDS = (r"china|shanghai|beijing|shenzhen|guangzhou|hangzhou|chengdu|suzhou|tianjin|nanjing|wuhan|xi'?an|"
+            r"chongqing|qingdao|xiamen|dalian|ningbo|changsha|hefei|zhuhai|foshan|dongguan|wuxi|zhengzhou|jinan|"
+            r"中国|内地|大陆|上海|北京|深圳|广州|杭州|成都|苏州|天津|南京|武汉|西安|重庆|青岛|厦门|大连|宁波|长沙|合肥|珠海")
+HK_RE = re.compile(HK_WORDS, re.I)
+CN_RE = re.compile(CN_WORDS, re.I)
+HK_SHORT = re.compile(r"\b(HK|HKG|HKSAR)\b")   # case-sensitive
+CN_SHORT = re.compile(r"\b(PRC|SHA|BJS|SZX)\b")  # case-sensitive
 US_STATES = ("Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|"
              "Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|"
              "Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|"
@@ -117,9 +177,8 @@ US_CITIES = ("New York|NYC|San Francisco|Chicago|Boston|Houston|Dallas|Charlotte
              "Little Rock|Des Moines|Hartford|Irvine|Plano|Fort Worth|San Antonio|Tulsa|Broomfield|Akron|Silicon Valley")
 ALLOWED = re.compile(
     rf"united states|americas|\b({US_STATES})\b|\b({US_CITIES})\b|"
-    r"china|shanghai|beijing|shenzhen|guangzhou|hangzhou|chengdu|suzhou|tianjin|nanjing|wuhan|xi'?an|"
-    r"hong kong|kowloon", re.I)
-ALLOWED_SHORT = re.compile(r"\b(US|USA|U\.S\.A?|PRC|HK|HKG|SHA|NYC)\b")  # case-sensitive
+    rf"{CN_WORDS}|{HK_WORDS}", re.I)
+ALLOWED_SHORT = re.compile(r"\b(US|USA|U\.S\.A?|PRC|HK|HKG|HKSAR|SHA|BJS|SZX|NYC)\b")  # case-sensitive
 ALLOWED_CODES = re.compile(rf"(?:,\s*|[\s\-/])({US_CODES})(?=$|[\s\-/,)])")
 ELSEWHERE = re.compile(
     r"london|united kingdom|\bUK\b|england|scotland|edinburgh|glasgow|ireland|dublin|cork|frankfurt|germany|munich|"
@@ -135,14 +194,39 @@ ELSEWHERE = re.compile(
     r"\b[dm]\s?/\s?[fwm]\s?/\s?[dfmw]\b", re.I)
 
 
-def location_ok(j):
-    """Keep postings in the US, mainland China or Hong Kong, plus any whose location is unknown."""
+def _loc_text(j):
     raw_path = re.sub(r"\b[a-z]{2}[-_][A-Z]{2}\b", " ", urlparse(j.get("url") or "").path)  # drop locales like en-US
     raw = " ".join([j.get("title") or "", str(j.get("location") or ""), raw_path])
-    text = raw.replace("-", " ").replace("_", " ")
+    return raw, raw.replace("-", " ").replace("_", " ")
+
+
+def location_ok(j):
+    """Keep postings in the US, mainland China or Hong Kong, plus any whose location is unknown."""
+    raw, text = _loc_text(j)
     if ALLOWED.search(text) or ALLOWED_SHORT.search(text) or ALLOWED_CODES.search(raw):
         return True
     return not ELSEWHERE.search(text)
+
+
+def region(j):
+    """'Hong Kong' or 'China' when the posting says so, else ''. A firm entry may set a default
+    region in the config for boards that list no location (j['region_hint'])."""
+    _, text = _loc_text(j)
+    if HK_RE.search(text) or HK_SHORT.search(text):
+        return "Hong Kong"
+    if CN_RE.search(text) or CN_SHORT.search(text):
+        return "China"
+    if ELSEWHERE.search(text):
+        return ""
+    return j.get("region_hint") or ""
+
+
+def wanted(j):
+    """The title filter, plus the wider Hong Kong and mainland China rule."""
+    t = j.get("title") or ""
+    if not t:
+        return False
+    return is_match(t) or bool(region(j) and is_asia_extra(t))
 
 
 # ---------------------------------------------------------------- http helpers
@@ -205,26 +289,83 @@ def job(title, url, jid=None, loc="", posted=None):
 
 
 # ---------------------------------------------------------------- adapters
+# Workday answers 429 Too Many Requests when one address sends many requests at once. On Dec 14, 2026
+# that cost 117 of 136 boards, all on the wd1, wd3 and wd5 clusters. Requests are now paced per
+# cluster, slowed further after any 429, retried, and stopped at a time budget. A board keeps
+# whatever its earlier searches returned.
+WD_BUDGET_SECONDS = 600
+_wd_start = time.time()
+_wd_locks = {}
+_wd_state = {}
+_wd_guard = threading.Lock()
+
+
+def _wd_cluster(host):
+    m = re.search(r"\.(wd\d+)\.", host)
+    return m.group(1) if m else host
+
+
+def wd_post(host, api, body):
+    cluster = _wd_cluster(host)
+    with _wd_guard:
+        lock = _wd_locks.setdefault(cluster, threading.Lock())
+        st = _wd_state.setdefault(cluster, {"gap": 0.15, "last": 0.0})
+    r = None
+    for attempt in range(4):
+        if time.time() - _wd_start > WD_BUDGET_SECONDS:
+            raise RuntimeError("workday time budget used up")
+        with lock:
+            wait = st["gap"] - (time.time() - st["last"])
+            if wait > 0:
+                time.sleep(wait)
+            r = S.post(api, json=body, headers={"Accept": "application/json"}, timeout=TIMEOUT)
+            st["last"] = time.time()
+            if r.status_code == 429:
+                st["gap"] = min(st["gap"] * 2, 2.0)
+                try:
+                    pause = float(r.headers.get("Retry-After") or 0)
+                except ValueError:
+                    pause = 0
+                time.sleep(min(pause or 3 * (attempt + 1), 20))
+                continue
+            if r.status_code < 400:
+                st["gap"] = max(st["gap"] * 0.97, 0.1)
+        if r.status_code >= 500:
+            time.sleep(2)
+            continue
+        r.raise_for_status()
+        return r.json()
+    r.raise_for_status()
+    return r.json()
+
+
 def a_workday(key):
     host, tenant, site = key.split("|")
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     jobs, seen = [], set()
-    for q, pages in (("2027", 5), ("2028", 3), ("summer analyst", 2), ("full time analyst", 2),
-                     ("analyst program", 1), ("", 1),
-                     ("data center", 1), ("energy analyst", 1), ("infrastructure analyst", 1), ("renewable", 1)):
-        for page in range(pages):
-            body = {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q}
-            data = post(api, json=body, headers={"Accept": "application/json"}).json()
-            posts = data.get("jobPostings", [])
-            for p in posts:
-                path = p.get("externalPath", "")
-                if path in seen:
-                    continue
-                seen.add(path)
-                jobs.append(job(p.get("title"), f"https://{host}/en-US/{site}{path}", path, p.get("locationsText"),
-                                p.get("postedOn")))
-            if len(posts) < 20 or (page + 1) * 20 >= (data.get("total") or 0):
+    # Most useful searches first, since a board that runs out of budget keeps what it has.
+    for q, pages in (("2027", 3), ("Hong Kong", 2), ("intern", 2), ("off-cycle", 1), ("2028", 2), ("China", 1),
+                     ("graduate", 1), ("summer analyst", 1), ("full time analyst", 1), ("analyst program", 1), ("", 1),
+                     ("trainee", 1), ("data center", 1), ("energy analyst", 1), ("infrastructure analyst", 1),
+                     ("renewable", 1)):
+        try:
+            for page in range(pages):
+                body = {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q}
+                data = wd_post(host, api, body)
+                posts = data.get("jobPostings", [])
+                for p in posts:
+                    path = p.get("externalPath", "")
+                    if path in seen:
+                        continue
+                    seen.add(path)
+                    jobs.append(job(p.get("title"), f"https://{host}/en-US/{site}{path}", path, p.get("locationsText"),
+                                    p.get("postedOn")))
+                if len(posts) < 20 or (page + 1) * 20 >= (data.get("total") or 0):
+                    break
+        except Exception:
+            if jobs:
                 break
+            raise
     return jobs
 
 
@@ -241,7 +382,7 @@ def a_oracle(key):
             raise RuntimeError("oracle siteNumber not found")
         num = _oracle_site[key] = m.group(1)
     jobs = []
-    for kw in ("", "2027", "2028", "summer"):
+    for kw in ("", "2027", "2028", "summer", "intern", "off-cycle", "Hong Kong", "China", "graduate"):
         finder = f"findReqs;siteNumber={num},limit=100,sortBy=POSTING_DATES_DESC"
         if kw:
             finder += f",keyword=\"{kw}\""
@@ -353,7 +494,7 @@ def anchors(page, base, href_re=None):
 
 def a_icims(host):
     jobs = []
-    for kw in ("", "2027", "2028", "summer", "analyst"):
+    for kw in ("", "2027", "2028", "summer", "analyst", "intern"):
         url = f"https://{host}/jobs/search?ss=1&in_iframe=1&searchKeyword={quote(kw)}"
         jobs += anchors(get(url).text, url, r"/jobs/\d+/")
     return jobs
@@ -413,7 +554,8 @@ def a_site(url):
     if "phApp" in page or "eagerLoadRefineSearch" in page:
         m = re.match(r"^/([a-z]{2,6})/([a-z]{2})(/|$)", u.path)
         base = f"{u.scheme}://{u.netloc}" + (f"/{m.group(1)}/{m.group(2)}" if m else "")
-        for kw in ("2027", "2028", "summer analyst", "full time analyst", "analyst program"):
+        for kw in ("2027", "2028", "summer analyst", "full time analyst", "analyst program", "intern", "off-cycle",
+                   "Hong Kong", "graduate"):
             try:
                 jobs += phenom_jobs(get(f"{base}/search-results?keywords={quote(kw)}").text, base)
             except Exception:
@@ -422,13 +564,19 @@ def a_site(url):
         if jobs:
             return jobs
     if "jobTitle-link" in page or "/search/?q=" in page:
-        base = f"{u.scheme}://{u.netloc}"
-        for kw in ("2027", "2028", "summer", "analyst"):
-            try:
-                jobs += anchors(get(f"{base}/search/?q={quote(kw)}&sortColumn=referencedate&sortDirection=desc").text,
-                                base, r"/job/")
-            except Exception:
-                pass
+        root = f"{u.scheme}://{u.netloc}"
+        # A SuccessFactors site can hold a student microsite under its first path piece
+        # (apply.careers.hsbc.com/emergingtalent). Search there first, then the main site.
+        first = [x for x in u.path.split("/") if x][:1]
+        bases = [f"{root}/{first[0]}"] if first and f"/{first[0]}/search/" in page else []
+        bases.append(root)
+        for base in bases:
+            for kw in ("2027", "2028", "summer", "analyst", "intern", "graduate", "trainee", "Hong Kong"):
+                try:
+                    jobs += anchors(get(f"{base}/search/?q={quote(kw)}&sortColumn=referencedate&sortDirection=desc").text,
+                                    root, r"/job/")
+                except Exception:
+                    pass
         if jobs:
             return jobs
     jobs = anchors(page, final)
@@ -446,7 +594,8 @@ GS_QUERY = ("query GetRoles($searchQueryInput: RoleSearchQueryInput!) { roleSear
 
 def a_goldman(_key):
     jobs = []
-    for term in ("2027", "2028", "summer analyst", "analyst program", "new analyst", "full time analyst"):
+    for term in ("2027", "2028", "summer analyst", "analyst program", "new analyst", "full time analyst",
+                 "off-cycle", "seasonal", "Hong Kong"):
         body = {"operationName": "GetRoles", "query": GS_QUERY, "variables": {"searchQueryInput": {
             "page": {"pageSize": 40, "pageNumber": 0}, "sort": {"sortStrategy": "POSTED_DATE", "sortOrder": "DESC"},
             "filters": [], "experiences": ["EARLY_CAREER", "PROFESSIONAL"], "searchTerm": term}}}
@@ -489,7 +638,9 @@ def check_firm(firm):
             jobs = fn(src["key"])
             entry["ok"], entry["count"] = True, len(jobs)
             for j in jobs:
-                if j["title"] and is_match(j["title"]) and location_ok(j) and fresh(j.get("posted")):
+                if firm.get("region"):
+                    j["region_hint"] = firm["region"]
+                if j["title"] and wanted(j) and location_ok(j) and fresh(j.get("posted")):
                     j["key"] = f"{firm['id']}|{src['kind']}|{j['id'] if not j['id'].startswith('text:') else j['title'].lower()}"
                     res["matches"].append(j)
         except Exception as e:  # noqa: BLE001
@@ -571,7 +722,8 @@ def load_firms():
             c = classify(homepage)
             sources.append({"kind": c[0], "key": c[1]})
         firms.append({"id": str(e["id"]), "name": str(e.get("name") or e["id"]), "careers_site": homepage,
-                      "categories": e.get("categories") or [], "sources": sources})
+                      "categories": e.get("categories") or [], "sources": sources,
+                      "region": str(e.get("region") or "")})
     return firms
 
 
@@ -594,7 +746,8 @@ def main():
         for m in r["matches"]:
             if m["key"] not in seen:
                 seen[m["key"]] = {"firm": r["name"], "title": m["title"], "url": m["url"], "first_seen": now,
-                                  "posted": m.get("posted")}
+                                  "posted": m.get("posted"), "location": m.get("location") or "",
+                                  "region": region(m), "kind": kind_of(m["title"], region(m))}
                 new.append((r["name"], m))
 
     def age_label(m):
@@ -615,14 +768,18 @@ def main():
     total = sum(len(v) for v in current.values())
     with open(os.path.join(DATA, "open_now.md"), "w") as fh:
         fh.write(f"# Open right now: {total} postings at {len(current)} firms\n\n"
-                 "Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), plus early-career analyst and associate roles in "
+                 "Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), "
+                 "off-cycle and seasonal internships (tagged off-cycle), plus early-career analyst and associate roles in "
                  "AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong "
-                 "(postings with no location listed are included), posted in the last 14 days. Postings with no posting date "
-                 "count from the day the watcher first saw them. Insight, off-cycle and other internships and senior roles are left out. "
-                 "Refreshed on every check.\n\n")
+                 "(postings with no location listed are included), posted in the last 14 days. Postings in Hong Kong and mainland "
+                 "China are tagged with the place, and there graduate, trainee and campus schemes and internships with no season "
+                 "in the title count too. Postings with no posting date count from the day the watcher first saw them. "
+                 "Insight weeks, MBA and first-year programs and senior roles are left out. Refreshed on every check.\n\n")
         for f in sorted(current, key=str.lower):
             fh.write(f"## {f}\n" + "".join(
-                f"- [{m['title']}]({m['url']}) · {age_label(m)}{' · AI/energy infra' if is_theme(m['title']) else ''}{' · summer' if is_summer(m['title']) else ''}\n"
+                f"- [{m['title']}]({m['url']}) · {age_label(m)}{' · AI/energy infra' if is_theme(m['title']) else ''}"
+                f"{(' · ' + kind_of(m['title'], region(m))) if kind_of(m['title'], region(m)) else ''}"
+                f"{(' · ' + region(m)) if region(m) else ''}\n"
                 for m in current[f]) + "\n")
 
     topic = os.environ.get("NTFY_TOPIC", "")

@@ -1438,6 +1438,8 @@
   career_sites:
     - https://hsbcearlycareers.groupgti.com/VacancyPosting/Search
     - https://www.hsbc.com/careers/students-and-graduates/find-a-programme
+    - https://apply.careers.hsbc.com/emergingtalent/
+    - https://apply.careers.hsbc.com/
 
 - id: hudson-river-trading
   name: Hudson River Trading
@@ -2072,6 +2074,7 @@
   homepage: https://optiver.com/working-at-optiver/
   career_sites:
     - https://job-boards.greenhouse.io/optiverus
+    - https://job-boards.greenhouse.io/optiverapac
 
 - id: orion-group
   name: Orion Group
@@ -3457,3 +3460,105 @@
   career_sites:
     - https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/jobs
 
+# ---- Added Dec 14, 2026: Hong Kong and mainland China employers (Frank asked to widen the watcher there).
+# Boards were added from memory of each firm's job system and checked by the health report.
+# Local firms whose job systems the watcher cannot read (CICC, CITIC Securities, Huatai, Hang Seng, BOCHK
+# and others) are covered by the job agent's daily web sweep, not by this file.
+
+- id: okx
+  name: OKX
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://job-boards.greenhouse.io/okx
+
+- id: crypto-com
+  name: Crypto.com
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/crypto
+
+- id: binance
+  name: Binance
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/binance
+
+- id: animoca-brands
+  name: Animoca Brands
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/animocabrands
+
+- id: hashkey
+  name: HashKey Group
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/hashkey
+
+- id: osl
+  name: OSL
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://job-boards.greenhouse.io/osl
+
+- id: airwallex
+  name: Airwallex
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/airwallex
+    - https://jobs.ashbyhq.com/airwallex
+
+- id: amber-group
+  name: Amber Group
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/ambergroup
+
+- id: matrixport
+  name: Matrixport
+  categories: [Digital Assets, Hong Kong and China]
+  career_sites:
+    - https://jobs.lever.co/matrixport
+
+- id: circle
+  name: Circle
+  categories: [Digital Assets]
+  career_sites:
+    - https://job-boards.greenhouse.io/circle
+
+- id: aia
+  name: AIA
+  categories: [Pensions and Insurance, Hong Kong and China]
+  career_sites:
+    - https://aia.wd3.myworkdayjobs.com/external
+
+- id: manulife
+  name: Manulife
+  categories: [Pensions and Insurance, Hong Kong and China]
+  career_sites:
+    - https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs
+
+- id: prudential-plc
+  name: Prudential plc
+  categories: [Pensions and Insurance, Hong Kong and China]
+  career_sites:
+    - https://prudential.wd3.myworkdayjobs.com/prudential
+
+- id: hkex
+  name: Hong Kong Exchanges and Clearing
+  categories: [Hong Kong and China]
+  region: Hong Kong
+  career_sites:
+    - https://hkex.wd3.myworkdayjobs.com/HKEX_Careers
+
+- id: schroders
+  name: Schroders
+  categories: [Asset Management, Hong Kong and China]
+  career_sites:
+    - https://schroders.wd3.myworkdayjobs.com/external
+
+- id: fwd
+  name: FWD Group
+  categories: [Pensions and Insurance, Hong Kong and China]
+  career_sites:
+    - https://fwd.wd3.myworkdayjobs.com/FWD
