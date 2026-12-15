@@ -13,6 +13,7 @@ import datetime as dt
 import html
 import json
 import os
+import random
 import re
 import sys
 import threading
@@ -71,7 +72,7 @@ OFF_NEVER = re.compile(r"\b20(1\d|2[0-5]|29|3\d)\b|\bmba\b|\bphd\b|summer associ
 ASIA_GRAD = re.compile(r"management trainee|graduate trainee|management associate|graduate (program|programme|scheme|"
                        r"development|analyst|associate|hire)|trainee (program|programme)|fresh graduate|"
                        r"campus (recruit|hire|program)|early careers? (program|programme)|"
-                       r"管培|管理培训生|培训生|应届|校招|校园招聘|留学生|毕业生", re.I)
+                       r"\bgraduate\b|\btrainee\b|管培|管理培训生|培训生|应届|校招|校园招聘|留学生|毕业生", re.I)
 
 
 # AI, data center, power and energy-transition roles. These count even without "2027" or a
@@ -134,7 +135,7 @@ def is_match(title):
     t = " ".join(title.split())
     if SUMMER.search(t) or INTERN.search(t) or OFF_TITLE.search(t):
         return is_summer(t) or is_offcycle(t)
-    if EXCLUDE.search(t):
+    if EXCLUDE.search(t) or re.search(r"\bwinter\b", t, re.I):
         return False
     if YEAR.search(t):
         return True
@@ -191,6 +192,9 @@ ELSEWHERE = re.compile(
     r"johannesburg|south africa|taipei|taiwan|macau|macao|manila|philippines|jakarta|indonesia|kuala lumpur|malaysia|"
     r"bangkok|thailand|vietnam|budapest|bucharest|krak(?:ó|o)w|northampton|leeds|\bEMEA\b|\bLDN\b|\bAMS\b|"
     r"\bSGP\b|cayman|bermuda|jersey channel|guernsey|\bessen\b|dortmund|cologne|k(?:ö|oe|o)ln|"
+    r"morocco|casablanca|egypt|cairo|nigeria|lagos|kenya|nairobi|turkey|istanbul|romania|czech|hungary|greece|"
+    r"colombia|chile|peru|argentina|costa rica|pakistan|bangladesh|sri lanka|colombo|ho chi minh|hanoi|"
+    r"birmingham,? (uk|england)|manchester|bristol|belfast|wroclaw|sofia|bulgaria|"
     r"\b[dm]\s?/\s?[fwm]\s?/\s?[dfmw]\b", re.I)
 
 
@@ -270,6 +274,11 @@ def to_date(v):
         m = re.search(r"/Date\((\d+)", t)
         if m:
             return dt.datetime.fromtimestamp(int(m.group(1)) / 1000, dt.timezone.utc).date()
+        for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%d %B %Y", "%a %b %d, %Y"):
+            try:
+                return dt.datetime.strptime(t, fmt).date()
+            except ValueError:
+                pass
     except (ValueError, OverflowError, OSError):
         return None
     return None
@@ -293,7 +302,7 @@ def job(title, url, jid=None, loc="", posted=None):
 # that cost 117 of 136 boards, all on the wd1, wd3 and wd5 clusters. Requests are now paced per
 # cluster, slowed further after any 429, retried, and stopped at a time budget. A board keeps
 # whatever its earlier searches returned.
-WD_BUDGET_SECONDS = 600
+WD_BUDGET_SECONDS = 330
 _wd_start = time.time()
 _wd_locks = {}
 _wd_state = {}
@@ -309,27 +318,34 @@ def wd_post(host, api, body):
     cluster = _wd_cluster(host)
     with _wd_guard:
         lock = _wd_locks.setdefault(cluster, threading.Lock())
-        st = _wd_state.setdefault(cluster, {"gap": 0.15, "last": 0.0})
+        st = _wd_state.setdefault(cluster, {"gap": 0.2, "last": 0.0, "strikes": 0, "until": 0.0})
     r = None
-    for attempt in range(4):
+    for attempt in range(3):
         if time.time() - _wd_start > WD_BUDGET_SECONDS:
             raise RuntimeError("workday time budget used up")
         with lock:
+            if time.time() < st["until"]:
+                raise RuntimeError("workday cluster is refusing requests, waiting it out")
             wait = st["gap"] - (time.time() - st["last"])
             if wait > 0:
                 time.sleep(wait)
             r = S.post(api, json=body, headers={"Accept": "application/json"}, timeout=TIMEOUT)
             st["last"] = time.time()
             if r.status_code == 429:
-                st["gap"] = min(st["gap"] * 2, 2.0)
+                st["strikes"] += 1
+                st["gap"] = min(st["gap"] * 1.5, 1.5)
+                if st["strikes"] >= 4:
+                    # Four refusals in a row: leave this cluster alone for a minute, so the boards
+                    # waiting behind it fail fast instead of using up the run.
+                    st["until"], st["strikes"] = time.time() + 60, 0
+                    break
                 try:
                     pause = float(r.headers.get("Retry-After") or 0)
                 except ValueError:
                     pause = 0
-                time.sleep(min(pause or 3 * (attempt + 1), 20))
+                time.sleep(min(pause or 4, 12))
                 continue
-            if r.status_code < 400:
-                st["gap"] = max(st["gap"] * 0.97, 0.1)
+            st["strikes"] = 0
         if r.status_code >= 500:
             time.sleep(2)
             continue
@@ -343,11 +359,9 @@ def a_workday(key):
     host, tenant, site = key.split("|")
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     jobs, seen = [], set()
-    # Most useful searches first, since a board that runs out of budget keeps what it has.
-    for q, pages in (("2027", 3), ("Hong Kong", 2), ("intern", 2), ("off-cycle", 1), ("2028", 2), ("China", 1),
-                     ("graduate", 1), ("summer analyst", 1), ("full time analyst", 1), ("analyst program", 1), ("", 1),
-                     ("trainee", 1), ("data center", 1), ("energy analyst", 1), ("infrastructure analyst", 1),
-                     ("renewable", 1)):
+    # Most useful searches first, since a board that is cut short keeps what it has.
+    for q, pages in (("2027", 2), ("Hong Kong", 1), ("intern", 2), ("off-cycle", 1), ("2028", 1),
+                     ("analyst program", 1), ("summer analyst", 1), ("", 1), ("infrastructure", 1), ("energy", 1)):
         try:
             for page in range(pages):
                 body = {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q}
@@ -526,6 +540,21 @@ def a_oleeo(url):
     return jobs
 
 
+def sf_rows(page, root):
+    """SuccessFactors search results: title link plus the row's location and date."""
+    soup = BeautifulSoup(page, "html.parser")
+    out = []
+    for a in soup.select("a.jobTitle-link"):
+        row = a.find_parent("tr")
+        loc = row.select_one(".jobLocation") if row else None
+        date = row.select_one(".jobDate") if row else None
+        t = a.get_text(" ", strip=True)
+        if t and a.get("href"):
+            out.append(job(t, urljoin(root, a["href"]), None, loc.get_text(" ", strip=True) if loc else "",
+                           date.get_text(" ", strip=True) if date else None))
+    return out
+
+
 def phenom_jobs(page, base):
     """Phenom career sites embed search results as JSON under eagerLoadRefineSearch."""
     k = '"eagerLoadRefineSearch":'
@@ -573,8 +602,8 @@ def a_site(url):
         for base in bases:
             for kw in ("2027", "2028", "summer", "analyst", "intern", "graduate", "trainee", "Hong Kong"):
                 try:
-                    jobs += anchors(get(f"{base}/search/?q={quote(kw)}&sortColumn=referencedate&sortDirection=desc").text,
-                                    root, r"/job/")
+                    text = get(f"{base}/search/?q={quote(kw)}&sortColumn=referencedate&sortDirection=desc").text
+                    jobs += sf_rows(text, root) or anchors(text, root, r"/job/")
                 except Exception:
                     pass
         if jobs:
@@ -737,8 +766,12 @@ def main():
     first_run = not os.path.exists(seen_path)
     seen = {} if first_run else json.load(open(seen_path))
     t0 = time.time()
+    # A different order each run, so that when Workday cuts a run short the same boards are not
+    # always the ones left out.
+    random.shuffle(firms)
     with cf.ThreadPoolExecutor(max_workers=16) as ex:
         results = list(ex.map(check_firm, firms))
+    results.sort(key=lambda r: r["name"].lower())
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     new = []
@@ -749,6 +782,7 @@ def main():
                                   "posted": m.get("posted"), "location": m.get("location") or "",
                                   "region": region(m), "kind": kind_of(m["title"], region(m))}
                 new.append((r["name"], m))
+            seen[m["key"]]["last_seen"] = now
 
     def age_label(m):
         if m.get("posted"):
@@ -760,9 +794,27 @@ def main():
             return fresh(m["posted"])
         return fresh(seen[m["key"]]["first_seen"][:10])
 
+    def carried(r):
+        """Postings matched in the last 4 days on a board that could not be read this run. Without
+        them the list would lose a firm's postings every time its job site refuses a check."""
+        failed = {x["kind"] for x in r["sources"] if not x["ok"]}
+        if not failed:
+            return []
+        have = {m["key"] for m in r["matches"]}
+        out = []
+        for k, v in seen.items():
+            parts = k.split("|", 2)
+            if len(parts) < 3 or parts[0] != r["id"] or parts[1] not in failed or k in have:
+                continue
+            last = (v.get("last_seen") or v.get("first_seen") or "")[:10]
+            if last and (TODAY - dt.date.fromisoformat(last)).days <= 4:
+                out.append({"key": k, "title": v["title"], "url": v["url"], "posted": v.get("posted"),
+                            "location": v.get("location") or ""})
+        return out
+
     current = {}
     for r in results:
-        keep = [m for m in r["matches"] if still_fresh(m)]
+        keep = [m for m in r["matches"] + carried(r) if still_fresh(m)]
         if keep:
             current[r["name"]] = sorted(keep, key=lambda m: m.get("posted") or seen[m["key"]]["first_seen"][:10], reverse=True)
     total = sum(len(v) for v in current.values())

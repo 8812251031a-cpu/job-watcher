@@ -964,6 +964,7 @@
     - https://db.recsolu.com/external/requisitions/JIkU4EX_XpVcHMakTXQZng
     - https://careers.db.com/students-graduates/Search-Programmes/
     - https://careers.db.com/students-graduates/
+    - https://db.wd3.myworkdayjobs.com/DBWebsite
 
 - id: djj
   name: DJJ
@@ -2074,7 +2075,6 @@
   homepage: https://optiver.com/working-at-optiver/
   career_sites:
     - https://job-boards.greenhouse.io/optiverus
-    - https://job-boards.greenhouse.io/optiverapac
 
 - id: orion-group
   name: Orion Group
@@ -3489,23 +3489,10 @@
   career_sites:
     - https://jobs.lever.co/animocabrands
 
-- id: hashkey
-  name: HashKey Group
-  categories: [Digital Assets, Hong Kong and China]
-  career_sites:
-    - https://jobs.lever.co/hashkey
-
-- id: osl
-  name: OSL
-  categories: [Digital Assets, Hong Kong and China]
-  career_sites:
-    - https://job-boards.greenhouse.io/osl
-
 - id: airwallex
   name: Airwallex
   categories: [Digital Assets, Hong Kong and China]
   career_sites:
-    - https://jobs.lever.co/airwallex
     - https://jobs.ashbyhq.com/airwallex
 
 - id: amber-group
@@ -3513,18 +3500,6 @@
   categories: [Digital Assets, Hong Kong and China]
   career_sites:
     - https://jobs.lever.co/ambergroup
-
-- id: matrixport
-  name: Matrixport
-  categories: [Digital Assets, Hong Kong and China]
-  career_sites:
-    - https://jobs.lever.co/matrixport
-
-- id: circle
-  name: Circle
-  categories: [Digital Assets]
-  career_sites:
-    - https://job-boards.greenhouse.io/circle
 
 - id: aia
   name: AIA
@@ -3544,21 +3519,35 @@
   career_sites:
     - https://prudential.wd3.myworkdayjobs.com/prudential
 
-- id: hkex
-  name: Hong Kong Exchanges and Clearing
+- id: huatai-international
+  name: Huatai International
   categories: [Hong Kong and China]
   region: Hong Kong
   career_sites:
-    - https://hkex.wd3.myworkdayjobs.com/HKEX_Careers
+    - https://htsc.wd102.myworkdayjobs.com/Huatai_Careers
 
-- id: schroders
-  name: Schroders
+- id: aiib
+  name: Asian Infrastructure Investment Bank
+  categories: [AI & Energy Infra, Hong Kong and China]
+  region: China
+  homepage: https://www.aiib.org/en/opportunities/career/job-vacancies/internship/index.html
+  career_sites:
+    - https://jobs.aiib.org/
+
+- id: exoduspoint
+  name: ExodusPoint Capital
+  categories: [Buy-Side, Hong Kong and China]
+  career_sites:
+    - https://job-boards.greenhouse.io/exoduspoint
+
+- id: schonfeld
+  name: Schonfeld
+  categories: [Buy-Side, Hong Kong and China]
+  career_sites:
+    - https://job-boards.greenhouse.io/schonfeld
+
+- id: wellington-management
+  name: Wellington Management
   categories: [Asset Management, Hong Kong and China]
   career_sites:
-    - https://schroders.wd3.myworkdayjobs.com/external
-
-- id: fwd
-  name: FWD Group
-  categories: [Pensions and Insurance, Hong Kong and China]
-  career_sites:
-    - https://fwd.wd3.myworkdayjobs.com/FWD
+    - https://wellington.wd5.myworkdayjobs.com/External
