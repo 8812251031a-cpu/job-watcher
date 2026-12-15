@@ -47,7 +47,7 @@ SUMMER_OFF = re.compile(r"\b20(2[0-6]|29|3\d)\b|\b(fall|autumn|spring|winter)\b|
                         r"sneak peek|\bconnect\b|futurefocus|shadow|spring week|open day|virtual", re.I)
 # Non-English student schemes and senior roles never count. Insight, co-op and apprenticeship
 # programs are left out too. Off-cycle internships have their own rule below.
-EXCLUDE = re.compile(r"co-?op|apprentic|\bstage\b|insight|"
+EXCLUDE = re.compile(r"co-?op|apprentic|\bstage\b|insight|\bmba\b|"
                      r"spring week|ausbildung|werkstudent|working student|praktikum|stagiaire|alternance|"
                      r"duales|studium|bachelor of science|test req|experienced|lateral|senior|vice president|\bvp\b|"
                      r"director|manager|principal|\blead\b|head of|managing|总监|经理|资深|高级|主管|负责人", re.I)
@@ -115,7 +115,8 @@ def is_offcycle(title):
     than summer, a length, a start month or the words off-cycle."""
     t = " ".join(title.split())
     return bool((INTERN.search(t) or OFF_TITLE.search(t)) and OFFCYCLE.search(t) and not OFF_NEVER.search(t)
-                and not EXCLUDE.search(t) and not THEME_EXCLUDE.search(t) and not is_summer(t))
+                and not EXCLUDE.search(t) and not THEME_EXCLUDE.search(t) and not is_summer(t)
+                and not re.search(r"assurance|bookkeep|wind farm|plant intern", t, re.I))
 
 
 def is_asia_extra(title):
@@ -305,7 +306,7 @@ def job(title, url, jid=None, loc="", posted=None):
 # that cost 117 of 136 boards, all on the wd1, wd3 and wd5 clusters. Requests are now paced per
 # cluster, slowed further after any 429, retried, and stopped at a time budget. A board keeps
 # whatever its earlier searches returned.
-WD_BUDGET_SECONDS = 420
+WD_BUDGET_SECONDS = 240
 _wd_start = time.time()
 _wd_locks = {}
 _wd_state = {}
@@ -319,10 +320,11 @@ def _wd_cluster(host):
 
 def wd_post(host, api, body):
     """One request at a time per Workday cluster with a short gap, a longer gap after each refusal,
-    and a time budget for the run. Three settings were tried on Dec 15, 2026: this one read 38 of
-    142 boards, stopping a cluster for a minute after four refusals read 21, and one request a
-    second with long waits read 10. Workday limits the shared addresses GitHub runs from, so a run
-    never reads every board. The firm order is shuffled so the boards left out change from run to
+    and a time budget for the run. Four runs on Dec 15, 2026 read 38, 21, 10 and 12 of about 142
+    boards under three different settings, against 19 before any pacing, so the number depends
+    mostly on how Workday is treating the shared address GitHub happens to run from. A run never
+    reads every board. Reading them all would take a run from another address, such as a
+    self-hosted runner. The firm order is shuffled so the boards left out change from run to
     run, and open_now.md carries a board's recent postings over while it cannot be read."""
     cluster = _wd_cluster(host)
     with _wd_guard:
