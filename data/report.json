@@ -86,7 +86,7 @@
     "key": "abrdn.wd3.myworkdayjobs.com|abrdn|abrdn",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abrdn.wd3.myworkdayjobs.com/wday/cxs/abrdn/abrdn/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -176,6 +176,23 @@
   "sample_matches": []
  },
  {
+  "firm": "AES",
+  "id": "aes",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "aes.wd1.myworkdayjobs.com|aes|AES_US",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "AEW Capital Management",
   "id": "aew-capital-management",
   "readable": true,
@@ -249,6 +266,40 @@
   "sample_matches": []
  },
  {
+  "firm": "AIA",
+  "id": "aia",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "aia.wd3.myworkdayjobs.com|aia|external",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Airwallex",
+  "id": "airwallex",
+  "readable": true,
+  "postings_read": 529,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "ashby",
+    "key": "airwallex",
+    "ok": true,
+    "count": 529,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Akuna Capital",
   "id": "akuna-capital",
   "readable": true,
@@ -277,6 +328,23 @@
     "key": "https://recruiting.paylocity.com/recruiting/jobs/All/9f437a2f-00c6-4f8f-9de5-748de7e5ab6d/Aldrich---Campus-Recruiting",
     "ok": true,
     "count": 0,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Aligned Data Centers",
+  "id": "aligned-data-centers",
+  "readable": true,
+  "postings_read": 94,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "aligneddc.wd12.myworkdayjobs.com|aligneddc|aligneddc",
+    "ok": true,
+    "count": 94,
     "error": ""
    }
   ],
@@ -319,23 +387,23 @@
  {
   "firm": "AllianceBernstein",
   "id": "alliancebernstein",
-  "readable": true,
-  "postings_read": 48,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "abglobal.wd1.myworkdayjobs.com|abglobal|alliancebernsteincareers",
-    "ok": true,
-    "count": 48,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "abglobal.wd1.myworkdayjobs.com|abglobal|abcampuscareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -440,6 +508,23 @@
   "sample_matches": []
  },
  {
+  "firm": "Amber Group",
+  "id": "amber-group",
+  "readable": true,
+  "postings_read": 3,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "ambergroup",
+    "ok": true,
+    "count": 3,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "American Express",
   "id": "american-express",
   "readable": true,
@@ -451,6 +536,23 @@
     "key": "egug.fa.us2.oraclecloud.com|CX_1",
     "ok": true,
     "count": 235,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Animoca Brands",
+  "id": "animoca-brands",
+  "readable": true,
+  "postings_read": 12,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "animocabrands",
+    "ok": true,
+    "count": 12,
     "error": ""
    }
   ],
@@ -500,16 +602,16 @@
  {
   "firm": "Apollo Global Management",
   "id": "apollo-global-management",
-  "readable": true,
-  "postings_read": 47,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "athene.wd5.myworkdayjobs.com|athene|Apollo_Careers",
-    "ok": true,
-    "count": 47,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -556,6 +658,23 @@
   "sample_matches": [
    "Apple Summer Camp"
   ]
+ },
+ {
+  "firm": "Applied Digital",
+  "id": "applied-digital",
+  "readable": true,
+  "postings_read": 38,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.applieddigital.com/careers",
+    "ok": true,
+    "count": 38,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
  },
  {
   "firm": "AQ Technology Partners",
@@ -609,6 +728,23 @@
   "sample_matches": []
  },
  {
+  "firm": "ArcLight Capital Partners",
+  "id": "arclight-capital",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.arclight.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://arclight.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Ardea Partners",
   "id": "ardea-partners",
   "readable": true,
@@ -628,34 +764,49 @@
  {
   "firm": "Ardian",
   "id": "ardian",
-  "readable": true,
-  "postings_read": 35,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "ardian.wd103.myworkdayjobs.com|ardian|ArdianCareers",
-    "ok": true,
-    "count": 35,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
    }
   ],
-  "sample_matches": [
-   "Corporate Finance Intern - January 2027 | NYC"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Ares Management",
   "id": "ares-management",
-  "readable": true,
-  "postings_read": 6,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "aresmgmt.wd1.myworkdayjobs.com|aresmgmt|External",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Arevon Energy",
+  "id": "arevon",
+  "readable": true,
+  "postings_read": 136,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://arevonenergy.com/careers/",
     "ok": true,
-    "count": 6,
+    "count": 136,
     "error": ""
    }
   ],
@@ -698,19 +849,42 @@
  {
   "firm": "Arrowstreet Capital",
   "id": "arrowstreet-capital",
-  "readable": true,
-  "postings_read": 4,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
-    "ok": true,
-    "count": 4,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
+ },
+ {
+  "firm": "Asian Infrastructure Investment Bank",
+  "id": "aiib",
+  "readable": true,
+  "postings_read": 116,
+  "matches": 5,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://jobs.aiib.org/",
+    "ok": true,
+    "count": 116,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "Graduate Program",
+   "Global Internship Program",
+   "Young Talent Programs Graduate Program Legal Associate Program Global Internship Program",
+   "Graduate Program",
+   "Global Internship Program"
+  ]
  },
  {
   "firm": "ATKG",
@@ -771,6 +945,23 @@
   "sample_matches": []
  },
  {
+  "firm": "Avangrid",
+  "id": "avangrid",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.avangrid.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "ReadTimeout: HTTPSConnectionPool(host='www.avangrid.com', port=443): Read timed out. (read timeout=25)"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Bain & Company",
   "id": "bain-company",
   "readable": false,
@@ -804,16 +995,16 @@
  {
   "firm": "Bain Capital",
   "id": "bain-capital",
-  "readable": true,
-  "postings_read": 20,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "baincapital.wd1.myworkdayjobs.com|baincapital|External_Public",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -822,14 +1013,14 @@
   "firm": "Baird",
   "id": "baird",
   "readable": true,
-  "postings_read": 84,
+  "postings_read": 64,
   "matches": 7,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|baird|Careers",
     "ok": true,
-    "count": 84,
+    "count": 64,
     "error": ""
    }
   ],
@@ -844,16 +1035,16 @@
  {
   "firm": "Baker Tilly",
   "id": "baker-tilly",
-  "readable": true,
-  "postings_read": 20,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "bakertilly.wd5.myworkdayjobs.com|bakertilly|BTCareers",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -914,7 +1105,7 @@
     "key": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -922,21 +1113,19 @@
  {
   "firm": "Barings",
   "id": "barings",
-  "readable": true,
-  "postings_read": 22,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "barings.wd1.myworkdayjobs.com|barings|Barings",
-    "ok": true,
-    "count": 22,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "Private Equity Solutions Summer Internship"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Bates White",
@@ -1012,7 +1201,7 @@
   "id": "bdo-global",
   "readable": true,
   "postings_read": 340,
-  "matches": 15,
+  "matches": 13,
   "sources": [
    {
     "kind": "oracle",
@@ -1130,7 +1319,7 @@
     "key": "thinkbrg.wd5.myworkdayjobs.com|thinkbrg|BRG_External_Career_Site",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1165,6 +1354,40 @@
     "ok": false,
     "count": 0,
     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.bgm.co.uk/careers/overview"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Binance",
+  "id": "binance",
+  "readable": true,
+  "postings_read": 4,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "binance",
+    "ok": true,
+    "count": 4,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Black & Veatch",
+  "id": "black-veatch",
+  "readable": true,
+  "postings_read": 64,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.bv.com/en-US/careers",
+    "ok": true,
+    "count": 64,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -1210,29 +1433,26 @@
  {
   "firm": "Blackstone",
   "id": "blackstone",
-  "readable": true,
-  "postings_read": 40,
-  "matches": 2,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "blackstone.wd1.myworkdayjobs.com|blackstone|Blackstone_Careers",
-    "ok": true,
-    "count": 27,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "blackstone.wd1.myworkdayjobs.com|blackstone|Blackstone_Campus_Careers",
-    "ok": true,
-    "count": 13,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate",
-   "2027 Corporate Affairs Summer Analyst"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Blue Owl Capital",
@@ -1246,7 +1466,7 @@
     "key": "blueowl.wd1.myworkdayjobs.com|blueowl|blueowl",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1263,21 +1483,21 @@
     "key": "bmo.wd3.myworkdayjobs.com|bmo|External",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "bmo.wd3.myworkdayjobs.com|bmo|Campus",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/Campus/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "bmo.wd3.myworkdayjobs.com|bmo|Privileged",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/Privileged/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1362,14 +1582,14 @@
     "key": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpPrivateExternalCareersSite",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpPrivateExternalCareersSite/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1386,6 +1606,23 @@
     "key": "bracebridgecapital",
     "ok": true,
     "count": 1,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Breakthrough Energy",
+  "id": "breakthrough-energy",
+  "readable": true,
+  "postings_read": 13,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.breakthroughenergy.org/careers",
+    "ok": true,
+    "count": 13,
     "error": ""
    }
   ],
@@ -1418,16 +1655,16 @@
  {
   "firm": "BRG",
   "id": "brg",
-  "readable": true,
-  "postings_read": 25,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "thinkbrg.wd5.myworkdayjobs.com|thinkbrg|BRG_External_Career_Site",
-    "ok": true,
-    "count": 25,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1517,16 +1754,33 @@
  {
   "firm": "Brio Real Estate",
   "id": "brio-real-estate",
-  "readable": true,
-  "postings_read": 5,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "revantage.wd1.myworkdayjobs.com|revantage|Brio_Real_Estate",
-    "ok": true,
-    "count": 5,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Brookfield",
+  "id": "brookfield",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1631,6 +1885,23 @@
   "sample_matches": []
  },
  {
+  "firm": "Burns & McDonnell",
+  "id": "burns-mcdonnell",
+  "readable": true,
+  "postings_read": 98,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.burnsmcd.com/careers",
+    "ok": true,
+    "count": 98,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Caldwell Bray Securities",
   "id": "caldwell-bray-securities",
   "readable": false,
@@ -1704,7 +1975,7 @@
     "key": "capgroup.wd1.myworkdayjobs.com|capgroup|capitalgroupcareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capitalgroupcareers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -1713,14 +1984,14 @@
   "firm": "Capital One",
   "id": "capital-one",
   "readable": true,
-  "postings_read": 122,
+  "postings_read": 103,
   "matches": 3,
   "sources": [
    {
     "kind": "workday",
     "key": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
     "ok": true,
-    "count": 122,
+    "count": 103,
     "error": ""
    }
   ],
@@ -1768,14 +2039,14 @@
   "firm": "Capstone Partners",
   "id": "capstone-partners",
   "readable": true,
-  "postings_read": 155,
+  "postings_read": 113,
   "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "huntington.wd12.myworkdayjobs.com|huntington|HNBcareers",
     "ok": true,
-    "count": 155,
+    "count": 113,
     "error": ""
    }
   ],
@@ -1878,7 +2149,7 @@
     "key": "osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://osv-cci.wd1.myworkdayjobs.com/wday/cxs/osv-cci/CCICareers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2092,7 +2363,7 @@
     "key": "cibc.wd3.myworkdayjobs.com|cibc|search",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2141,16 +2412,16 @@
  {
   "firm": "Citi",
   "id": "citi",
-  "readable": true,
-  "postings_read": 20,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "citi.wd5.myworkdayjobs.com|citi|2",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2221,6 +2492,23 @@
   "sample_matches": []
  },
  {
+  "firm": "Clearway Energy",
+  "id": "clearway-energy",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.clearwayenergy.com/careers/",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.clearwayenergy.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Cleveland Research Company",
   "id": "cleveland-research-company",
   "readable": true,
@@ -2252,20 +2540,18 @@
   "firm": "CliftonLarsonAllen",
   "id": "cliftonlarsonallen",
   "readable": true,
-  "postings_read": 10,
-  "matches": 3,
+  "postings_read": 46,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "cliftonlarsonallen.wd115.myworkdayjobs.com|cliftonlarsonallen|CLA",
     "ok": true,
-    "count": 10,
+    "count": 46,
     "error": ""
    }
   ],
   "sample_matches": [
-   "Audit Associates - Winter 2027 - Dallas, TX",
-   "Tax/Audit Associate - Winter 2027 - Minneapolis, MN",
    "Internal Operations Intern - Winter 2027 - Bethlehem, Pennsylvania"
   ]
  },
@@ -2298,7 +2584,7 @@
     "key": "cnoinc.wd5.myworkdayjobs.com|cnoinc|Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cnoinc.wd5.myworkdayjobs.com/wday/cxs/cnoinc/Careers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2331,37 +2617,54 @@
   "firm": "CohnReznick",
   "id": "cohnreznick",
   "readable": true,
-  "postings_read": 52,
-  "matches": 19,
+  "postings_read": 50,
+  "matches": 18,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 52,
+    "count": 50,
     "error": ""
    }
   ],
   "sample_matches": [
-   "Private Client Services (PCS) Winter 2028 Internship \u2013 Hartford, CT",
    "People Strategy & Transformation Summer 2027 Internship \u2013 Parsippany, NJ or Charlotte, NC",
    "Back-End Developer Summer 2027 Internship \u2013 Boca Raton, Jupiter, Miami, or Sunrise, FL",
    "Front-End Developer Summer 2027 Internship \u2013 Austin or Dallas, TX",
-   "Strategic AI Summer 2027 Internship \u2013 Los Angeles or San Diego, CA"
+   "Strategic AI Summer 2027 Internship \u2013 Los Angeles or San Diego, CA",
+   "Events Project Management Summer 2027 Internship \u2013 Parsippany or New York City"
   ]
  },
  {
   "firm": "Columbia Threadneedle Investments",
   "id": "columbia-threadneedle-investments",
-  "readable": true,
-  "postings_read": 3,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "ameriprise.wd5.myworkdayjobs.com|ameriprise|Ameriprise",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Compass Datacenters",
+  "id": "compass-datacenters",
+  "readable": true,
+  "postings_read": 11,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "breezy",
+    "key": "compass-datacenters.breezy.hr",
     "ok": true,
-    "count": 3,
+    "count": 11,
     "error": ""
    }
   ],
@@ -2385,6 +2688,74 @@
   "sample_matches": []
  },
  {
+  "firm": "Constellation Energy",
+  "id": "constellation-energy",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.constellationenergy.com/careers.html",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.constellationenergy.com/careers.html"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Copenhagen Infrastructure Partners",
+  "id": "copenhagen-infrastructure-partners",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://cip.com/careers/",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://cip.com/careers/"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Core Scientific",
+  "id": "core-scientific",
+  "readable": true,
+  "postings_read": 225,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://corescientific.com/careers/",
+    "ok": true,
+    "count": 225,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "CoreWeave",
+  "id": "coreweave",
+  "readable": true,
+  "postings_read": 328,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "coreweave",
+    "ok": true,
+    "count": 328,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Corient",
   "id": "corient",
   "readable": false,
@@ -2396,7 +2767,7 @@
     "key": "ci.wd3.myworkdayjobs.com|ci|CORIENT_EXTERNAL_CAREER-SITE",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CORIENT_EXTERNAL_CAREER-SITE/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2404,8 +2775,8 @@
  {
   "firm": "Cornerstone Research",
   "id": "cornerstone-research",
-  "readable": true,
-  "postings_read": 8,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
@@ -2418,9 +2789,9 @@
    {
     "kind": "workday",
     "key": "cornerstone.wd501.myworkdayjobs.com|cornerstone|CornerstoneResearch_Careers",
-    "ok": true,
-    "count": 8,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone/CornerstoneResearch_Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -2429,14 +2800,105 @@
   "firm": "Crowe",
   "id": "crowe",
   "readable": true,
-  "postings_read": 81,
+  "postings_read": 80,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "crowe.wd12.myworkdayjobs.com|crowe|External_Careers",
     "ok": true,
-    "count": 81,
+    "count": 80,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Crusoe",
+  "id": "crusoe",
+  "readable": true,
+  "postings_read": 258,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "ashby",
+    "key": "Crusoe",
+    "ok": true,
+    "count": 258,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Crypto.com",
+  "id": "crypto-com",
+  "readable": true,
+  "postings_read": 100,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "crypto",
+    "ok": true,
+    "count": 100,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Cushman & Wakefield",
+  "id": "cushman-wakefield",
+  "readable": true,
+  "postings_read": 318,
+  "matches": 6,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.cushmanwakefield.com/en/careers",
+    "ok": true,
+    "count": 318,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "North America Outlook 2027",
+   "European Outlook 2027",
+   "Asia Pacific Outlook 2027",
+   "North America Outlook 2027",
+   "European Outlook 2027"
+  ]
+ },
+ {
+  "firm": "Cypress Creek Renewables",
+  "id": "cypress-creek-renewables",
+  "readable": true,
+  "postings_read": 196,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "http://cypresscreekenergy.com/careers/",
+    "ok": true,
+    "count": 196,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "CyrusOne",
+  "id": "cyrusone",
+  "readable": true,
+  "postings_read": 228,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.cyrusone.com/company/careers",
+    "ok": true,
+    "count": 228,
     "error": ""
    }
   ],
@@ -2556,6 +3018,13 @@
     "ok": true,
     "count": 175,
     "error": ""
+   },
+   {
+    "kind": "workday",
+    "key": "db.wd3.myworkdayjobs.com|db|DBWebsite",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs"
    }
   ],
   "sample_matches": [
@@ -2563,6 +3032,47 @@
    "Complete your studies between 1st January 2026 and 31st July 2027.",
    "Be able to start full time work in July 2027, subject to local working legislation and visa requirements."
   ]
+ },
+ {
+  "firm": "Digital Realty",
+  "id": "digital-realty",
+  "readable": true,
+  "postings_read": 404,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "oracle",
+    "key": "hdep.fa.us2.oraclecloud.com|CX",
+    "ok": true,
+    "count": 202,
+    "error": ""
+   },
+   {
+    "kind": "oracle",
+    "key": "hdep.fa.us2.oraclecloud.com|CX_2003",
+    "ok": true,
+    "count": 202,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "DigitalBridge",
+  "id": "digitalbridge",
+  "readable": true,
+  "postings_read": 6,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "digitalbridge",
+    "ok": true,
+    "count": 6,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
  },
  {
   "firm": "DJJ",
@@ -2600,7 +3110,7 @@
     "key": "dodgeandcox.wd5.myworkdayjobs.com|dodgeandcox|Dodgecox",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dodgeandcox.wd5.myworkdayjobs.com/wday/cxs/dodgeandcox/Dodgecox/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2666,6 +3176,23 @@
   ]
  },
  {
+  "firm": "E3 (Energy + Environmental Economics)",
+  "id": "e3-energy-environmental-economics",
+  "readable": true,
+  "postings_read": 4,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "ethree",
+    "ok": true,
+    "count": 4,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Eastdil Secured",
   "id": "eastdil-secured",
   "readable": true,
@@ -2685,6 +3212,23 @@
   ]
  },
  {
+  "firm": "EdgeCore Digital Infrastructure",
+  "id": "edgecore",
+  "readable": true,
+  "postings_read": 59,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://edgecore.com/company/careers",
+    "ok": true,
+    "count": 59,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Elixirr",
   "id": "elixirr",
   "readable": true,
@@ -2696,6 +3240,40 @@
     "key": "elixirr",
     "ok": true,
     "count": 17,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Energy Capital Partners",
+  "id": "energy-capital-partners",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.ecpgp.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.ecpgp.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Energy Impact Partners",
+  "id": "energy-impact-partners",
+  "readable": true,
+  "postings_read": 30,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.energyimpactpartners.com/join-the-team/",
+    "ok": true,
+    "count": 30,
     "error": ""
    }
   ],
@@ -2750,6 +3328,57 @@
   "sample_matches": []
  },
  {
+  "firm": "Enverus",
+  "id": "enverus",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.enverus.com/careers/",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.enverus.com/careers/"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "EQT",
+  "id": "eqt",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://eqtgroup.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://eqtgroup.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Equinix",
+  "id": "equinix",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "equinix.wd1.myworkdayjobs.com|equinix|External",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Equinor",
   "id": "equinor",
   "readable": false,
@@ -2761,7 +3390,7 @@
     "key": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://equinor.wd3.myworkdayjobs.com/wday/cxs/equinor/EQNR/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -2849,6 +3478,23 @@
   "sample_matches": []
  },
  {
+  "firm": "ExodusPoint Capital",
+  "id": "exoduspoint",
+  "readable": true,
+  "postings_read": 4,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "exoduspoint",
+    "ok": true,
+    "count": 4,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "ExxonMobil",
   "id": "exxonmobil",
   "readable": true,
@@ -2913,6 +3559,23 @@
   ]
  },
  {
+  "firm": "Fervo Energy",
+  "id": "fervo-energy",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://fervoenergy.com/careers/",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 520 Server Error: <none> for url: https://fervoenergy.com/careers/"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Fidelity International",
   "id": "fidelity-international",
   "readable": true,
@@ -2938,14 +3601,14 @@
   "firm": "Fidelity Investments",
   "id": "fidelity",
   "readable": true,
-  "postings_read": 122,
+  "postings_read": 117,
   "matches": 3,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|fmr|FidelityCareers",
     "ok": true,
-    "count": 122,
+    "count": 117,
     "error": ""
    }
   ],
@@ -2958,22 +3621,19 @@
  {
   "firm": "Fifth Third Bank",
   "id": "fifth-third-bank",
-  "readable": true,
-  "postings_read": 2,
-  "matches": 2,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "fifththird.wd5.myworkdayjobs.com|fifththird|53careers",
-    "ok": true,
-    "count": 2,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "IT Leadership Program - 2027",
-   "Fraud Analyst I - 2027 (Cincinnati, OH)"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Five Rings",
@@ -3139,14 +3799,14 @@
   "firm": "FTI Consulting",
   "id": "fti-consulting",
   "readable": true,
-  "postings_read": 110,
+  "postings_read": 104,
   "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "fticonsulting.wd108.myworkdayjobs.com|fticonsulting|FTIConsultingCareers",
     "ok": true,
-    "count": 110,
+    "count": 104,
     "error": ""
    }
   ],
@@ -3258,6 +3918,23 @@
     "key": "gacampus",
     "ok": true,
     "count": 5,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Generate Capital",
+  "id": "generate-capital",
+  "readable": true,
+  "postings_read": 71,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://generatecapital.com/careers/",
+    "ok": true,
+    "count": 71,
     "error": ""
    }
   ],
@@ -3394,6 +4071,23 @@
   ]
  },
  {
+  "firm": "Google",
+  "id": "google",
+  "readable": true,
+  "postings_read": 33,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.google.com/about/careers/applications/",
+    "ok": true,
+    "count": 33,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Graham Capital Management",
   "id": "graham-capital-management",
   "readable": true,
@@ -3456,44 +4150,59 @@
   "sample_matches": []
  },
  {
+  "firm": "Greenbacker",
+  "id": "greenbacker",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://greenbacker.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://greenbacker.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Greenhill",
   "id": "greenhill",
-  "readable": true,
-  "postings_read": 19,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "mizuho.wd1.myworkdayjobs.com|mizuho|mizuho_confidential",
-    "ok": true,
-    "count": 19,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuho_confidential/jobs"
    }
   ],
-  "sample_matches": [
-   "2027 M&A Analyst - New York"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Greystar",
   "id": "greystar",
-  "readable": true,
-  "postings_read": 40,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "greystar.wd1.myworkdayjobs.com|greystar|External",
-    "ok": true,
-    "count": 40,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "greystar.wd1.myworkdayjobs.com|greystar|Campus",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -3569,37 +4278,37 @@
  {
   "firm": "Guggenheim Partners",
   "id": "guggenheim-partners",
-  "readable": true,
-  "postings_read": 1,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Careers",
-    "ok": true,
-    "count": 1,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Careers_Campus",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "guggenheiminvestment.wd5.myworkdayjobs.com|guggenheiminvestment|External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Partners",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -3607,21 +4316,19 @@
  {
   "firm": "Guidehouse",
   "id": "guidehouse",
-  "readable": true,
-  "postings_read": 2,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "guidehouse.wd1.myworkdayjobs.com|guidehouse|External",
-    "ok": true,
-    "count": 2,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "Consultant - Energy Providers - Campus 2027"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Gunvor",
@@ -3635,7 +4342,7 @@
     "key": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gunvor.wd3.myworkdayjobs.com/wday/cxs/gunvor/Gunvor_Careers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -3669,16 +4376,16 @@
  {
   "firm": "HarbourVest",
   "id": "harbourvest",
-  "readable": true,
-  "postings_read": 23,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "harbourvest.wd5.myworkdayjobs.com|harbourvest|HVP",
-    "ok": true,
-    "count": 23,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -3733,6 +4440,25 @@
    }
   ],
   "sample_matches": []
+ },
+ {
+  "firm": "HASI (Hannon Armstrong)",
+  "id": "hasi",
+  "readable": true,
+  "postings_read": 8,
+  "matches": 1,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "hasi",
+    "ok": true,
+    "count": 8,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "Investment Analyst/Associate - Sustainable Energy (Land)"
+  ]
  },
  {
   "firm": "Headlands Technologies",
@@ -3795,39 +4521,33 @@
  {
   "firm": "Houlihan Lokey",
   "id": "houlihan-lokey",
-  "readable": true,
-  "postings_read": 20,
-  "matches": 5,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "hl.wd1.myworkdayjobs.com|hl|Campus",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs"
    },
    {
     "kind": "workday",
     "key": "hl.wd1.myworkdayjobs.com|hl|Lateral",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "hl.wd1.myworkdayjobs.com|hl|Corporate",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "2027 Financial Analyst (Class of 2027), Portfolio Valuation and Fund Advisory Services - New York (English and Japanese Fluency Required)",
-   "Off-Cycle Internship - Corporate Finance",
-   "Summer 2027 Financial Analyst (Class of 2028), Portfolio Valuation and Fund Advisory Services - San Francisco",
-   "2027 Investment Banking Summer Financial Analyst (Class of 2028) \u2013 Atlanta Business Services",
-   "2027 Financial Analyst, Corporate Valuation Advisory Services, Complex Securities - Multiple Locations"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Howden",
@@ -3841,7 +4561,7 @@
     "key": "hyperiongrp.wd3.myworkdayjobs.com|hyperiongrp|hyperion_external",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hyperiongrp.wd3.myworkdayjobs.com/wday/cxs/hyperiongrp/hyperion_external/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -3885,6 +4605,25 @@
   "sample_matches": []
  },
  {
+  "firm": "Huatai International",
+  "id": "huatai-international",
+  "readable": true,
+  "postings_read": 65,
+  "matches": 1,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "htsc.wd102.myworkdayjobs.com|htsc|Huatai_Careers",
+    "ok": true,
+    "count": 65,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "Equity Derivatives - Quantitative Strategy Researcher - Intern"
+  ]
+ },
+ {
   "firm": "Hudson River Trading",
   "id": "hudson-river-trading",
   "readable": true,
@@ -3905,14 +4644,14 @@
   "firm": "Huntington National Bank",
   "id": "huntington-national-bank",
   "readable": true,
-  "postings_read": 155,
+  "postings_read": 113,
   "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "huntington.wd12.myworkdayjobs.com|huntington|HNBcareers",
     "ok": true,
-    "count": 155,
+    "count": 113,
     "error": ""
    }
   ],
@@ -3933,7 +4672,41 @@
     "key": "huron.wd1.myworkdayjobs.com|huron|huroncareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://huron.wd1.myworkdayjobs.com/wday/cxs/huron/huroncareers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "I Squared Capital",
+  "id": "i-squared-capital",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://isquaredcapital.com/careers/",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://isquaredcapital.com/careers/"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "ICF",
+  "id": "icf",
+  "readable": true,
+  "postings_read": 54,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://careers.icf.com/us/en",
+    "ok": true,
+    "count": 54,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -3987,7 +4760,7 @@
     "key": "ing.wd3.myworkdayjobs.com|ing|ICSGBLCOR",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -4034,6 +4807,54 @@
   "sample_matches": []
  },
  {
+  "firm": "Intersect Power",
+  "id": "intersect-power",
+  "readable": true,
+  "postings_read": 30,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "lever",
+    "key": "intersect",
+    "ok": true,
+    "count": 30,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Invenergy",
+  "id": "invenergy",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergycareers",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   },
+   {
+    "kind": "workday",
+    "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergyllc",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   },
+   {
+    "kind": "workday",
+    "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergyservices",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Invesco",
   "id": "invesco",
   "readable": false,
@@ -4045,7 +4866,24 @@
     "key": "invesco.wd1.myworkdayjobs.com|invesco|IVZ",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "IREN",
+  "id": "iren",
+  "readable": true,
+  "postings_read": 171,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://iren.com/company/careers",
+    "ok": true,
+    "count": 171,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -4186,7 +5024,7 @@
     "key": "jll.wd1.myworkdayjobs.com|jll|jllcareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -4270,7 +5108,7 @@
   "firm": "Kearney",
   "id": "kearney",
   "readable": true,
-  "postings_read": 437,
+  "postings_read": 436,
   "matches": 0,
   "sources": [
    {
@@ -4284,7 +5122,7 @@
     "kind": "site",
     "key": "https://www.kearney.com/careers",
     "ok": true,
-    "count": 434,
+    "count": 433,
     "error": ""
    }
   ],
@@ -4293,16 +5131,16 @@
  {
   "firm": "KeyBank",
   "id": "key-bank",
-  "readable": true,
-  "postings_read": 20,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -4389,7 +5227,7 @@
   "id": "kpmg",
   "readable": true,
   "postings_read": 416,
-  "matches": 3,
+  "matches": 2,
   "sources": [
    {
     "kind": "site",
@@ -4408,7 +5246,6 @@
   ],
   "sample_matches": [
    "Summer 2027",
-   "Winter 2027",
    "Summer 2028"
   ]
  },
@@ -4471,6 +5308,23 @@
    "U.S. Consultant \u2013 Organization & Performance, Operating Model & Organizational Excellence 2026/2027",
    "U.S. Associate Consultant - Organization & Performance, Operating Model & Organizational Excellence 2026/2027"
   ]
+ },
+ {
+  "firm": "Lambda",
+  "id": "lambda",
+  "readable": true,
+  "postings_read": 112,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "ashby",
+    "key": "lambda",
+    "ok": true,
+    "count": 112,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
  },
  {
   "firm": "Lazard",
@@ -4542,7 +5396,7 @@
     "key": "leerink.wd5.myworkdayjobs.com|leerink|leerinkpartners",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leerink.wd5.myworkdayjobs.com/wday/cxs/leerink/leerinkpartners/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -4646,6 +5500,23 @@
     "key": "longridge",
     "ok": true,
     "count": 0,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Longroad Energy",
+  "id": "longroad-energy",
+  "readable": true,
+  "postings_read": 91,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.longroadenergy.com/about-us/careers/",
+    "ok": true,
+    "count": 91,
     "error": ""
    }
   ],
@@ -4760,23 +5631,23 @@
  {
   "firm": "M&T Bank",
   "id": "m-t-bank",
-  "readable": true,
-  "postings_read": 40,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
-    "ok": true,
-    "count": 40,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "mtb.wd5.myworkdayjobs.com|mtb|Campus",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -4828,6 +5699,23 @@
     "ok": true,
     "count": 0,
     "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Manulife",
+  "id": "manulife",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "manulife.wd3.myworkdayjobs.com|manulife|MFCJH_Jobs",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -4983,6 +5871,40 @@
   "sample_matches": []
  },
  {
+  "firm": "Meta",
+  "id": "meta",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.metacareers.com",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.metacareers.com/"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Microsoft",
+  "id": "microsoft",
+  "readable": true,
+  "postings_read": 11,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://careers.microsoft.com/v2/global/en/home.html",
+    "ok": true,
+    "count": 11,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Millennium Management",
   "id": "millennium-management",
   "readable": true,
@@ -5028,7 +5950,7 @@
     "key": "mizuho.wd1.myworkdayjobs.com|mizuho|mizuho_confidential",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuho_confidential/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5036,8 +5958,8 @@
  {
   "firm": "MMB+CO",
   "id": "mmb-co",
-  "readable": true,
-  "postings_read": 102,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
@@ -5050,9 +5972,9 @@
    {
     "kind": "site",
     "key": "https://www.mmbaccounting.com/current-open-job-positions",
-    "ok": true,
-    "count": 102,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.mmbaccounting.com/current-open-job-positions"
    }
   ],
   "sample_matches": []
@@ -5083,7 +6005,7 @@
     "key": "moelis.wd1.myworkdayjobs.com|moelis|Experienced-Hires",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": [
@@ -5178,21 +6100,19 @@
  {
   "firm": "Morningstar",
   "id": "morningstar",
-  "readable": true,
-  "postings_read": 4,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "morningstar.wd5.myworkdayjobs.com|morningstar|morningstar",
-    "ok": true,
-    "count": 4,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "Morningstar Internship Program \u2013 Sales Intern 2027"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "MTS Partners",
@@ -5214,8 +6134,8 @@
  {
   "firm": "MUFG",
   "id": "mufg",
-  "readable": true,
-  "postings_read": 9,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
@@ -5223,14 +6143,14 @@
     "key": "mufgub.wd3.myworkdayjobs.com|mufgub|MUFG-Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "mufgub.wd3.myworkdayjobs.com|mufgub|MUFG-EarlyCareers",
-    "ok": true,
-    "count": 9,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5271,7 +6191,7 @@
     "key": "nationwide.wd1.myworkdayjobs.com|nationwide|Nationwide_Career",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5312,6 +6232,23 @@
     "key": "https://navalnuclearlab.energy.gov/careers",
     "ok": true,
     "count": 106,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Nebius",
+  "id": "nebius",
+  "readable": true,
+  "postings_read": 794,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://careers.nebius.com",
+    "ok": true,
+    "count": 794,
     "error": ""
    }
   ],
@@ -5359,6 +6296,40 @@
     "ok": false,
     "count": 0,
     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nb.com/who-we-are/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Newmark",
+  "id": "newmark",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.nmrk.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nmrk.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "NextEra Energy",
+  "id": "nextera-energy",
+  "readable": true,
+  "postings_read": 99,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://jobs.nexteraenergy.com",
+    "ok": true,
+    "count": 99,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -5470,7 +6441,7 @@
     "key": "northwesternmutual.wd5.myworkdayjobs.com|northwesternmutual|CORPORATE-CAREERS",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://northwesternmutual.wd5.myworkdayjobs.com/wday/cxs/northwesternmutual/CORPORATE-CAREERS/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5488,6 +6459,23 @@
     "ok": true,
     "count": 49,
     "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "NVIDIA",
+  "id": "nvidia",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5512,22 +6500,19 @@
  {
   "firm": "Oaktree Capital Management",
   "id": "oaktree-capital-management",
-  "readable": true,
-  "postings_read": 2,
-  "matches": 2,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "oaktree.wd1.myworkdayjobs.com|oaktree|Oaktree",
-    "ok": true,
-    "count": 2,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": [
-   "2027 Summer Internships: Investment",
-   "2027 Summer Internships: Enterprise Solutions"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "OC&C",
@@ -5555,6 +6540,23 @@
     "key": "https://www.occstrategy.com/en/careers/careers-at-occ/",
     "ok": true,
     "count": 157,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "OKX",
+  "id": "okx",
+  "readable": true,
+  "postings_read": 408,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "okx",
+    "ok": true,
+    "count": 408,
     "error": ""
    }
   ],
@@ -5591,14 +6593,14 @@
     "key": "mmc.wd1.myworkdayjobs.com|mmc|MMC",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "mmc.wd1.myworkdayjobs.com|mmc|careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5615,7 +6617,7 @@
     "key": "omers.wd3.myworkdayjobs.com|omers|OMERS_External",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/OMERS_External/jobs"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5657,17 +6659,33 @@
     "ok": true,
     "count": 138,
     "error": ""
-   },
-   {
-    "kind": "greenhouse",
-    "key": "optiverapac",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/optiverapac/jobs"
    }
   ],
   "sample_matches": [
    "QuantFocus: Performance Research (2027)"
+  ]
+ },
+ {
+  "firm": "Oracle",
+  "id": "oracle",
+  "readable": true,
+  "postings_read": 316,
+  "matches": 5,
+  "sources": [
+   {
+    "kind": "oracle",
+    "key": "eeho.fa.us2.oraclecloud.com|CX_45001",
+    "ok": true,
+    "count": 316,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "Cloud LAUNCH Solution Engineer (COSE) - Nashville, TN - Summer 2027",
+   "February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
+   "OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville, TN - Summer 2027",
+   "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
+   "Oracle Cloud Sales Development Representative - March 2027"
   ]
  },
  {
@@ -5699,7 +6717,7 @@
     "key": "otppb.wd3.myworkdayjobs.com|otppb|OntarioTeachers_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5716,7 +6734,7 @@
     "key": "omers.wd3.myworkdayjobs.com|omers|OMERS_External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5773,6 +6791,26 @@
   "sample_matches": []
  },
  {
+  "firm": "Pattern Energy",
+  "id": "pattern-energy",
+  "readable": true,
+  "postings_read": 25,
+  "matches": 2,
+  "sources": [
+   {
+    "kind": "icims",
+    "key": "careers-patternenergy.icims.com",
+    "ok": true,
+    "count": 25,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "Analyst, Project Finance - Solect Energy",
+   "Energy Risk Analyst"
+  ]
+ },
+ {
   "firm": "PEAK6",
   "id": "peak6",
   "readable": false,
@@ -5784,14 +6822,14 @@
     "key": "peak6group.wd1.myworkdayjobs.com|peak6group|PEAK6",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5861,7 +6899,7 @@
     "key": "pru.wd5.myworkdayjobs.com|pru|Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -5869,16 +6907,16 @@
  {
   "firm": "Phillips Edison & Company",
   "id": "phillips-edison-company",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 5,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "phillipsedison.wd503.myworkdayjobs.com|phillipsedison|PECO",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 5,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -5895,7 +6933,7 @@
     "key": "pimco.wd1.myworkdayjobs.com|pimco|pimco-careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5922,19 +6960,25 @@
  {
   "firm": "Piper Sandler",
   "id": "piper-sandler",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 53,
+  "matches": 12,
   "sources": [
    {
     "kind": "workday",
     "key": "pipersandler.wd501.myworkdayjobs.com|pipersandler|Piper_Sandler_Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 53,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Atlanta, GA",
+   "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Minneapolis, MN",
+   "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Chicago, IL",
+   "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 San Francisco, CA",
+   "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Tysons Corner, VA"
+  ]
  },
  {
   "firm": "PJT Partners",
@@ -5948,14 +6992,14 @@
     "key": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Students",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5972,7 +7016,7 @@
     "key": "plantemoran.wd1.myworkdayjobs.com|plantemoran|pmexternalcareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -5989,7 +7033,7 @@
     "key": "pnc.wd5.myworkdayjobs.com|pnc|External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6040,7 +7084,7 @@
     "key": "roberthalf.wd1.myworkdayjobs.com|roberthalf|ProtivitiNA",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6087,6 +7131,23 @@
   "sample_matches": []
  },
  {
+  "firm": "Prudential plc",
+  "id": "prudential-plc",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "prudential.wd3.myworkdayjobs.com|prudential|prudential",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prudential.wd3.myworkdayjobs.com/wday/cxs/prudential/prudential/jobs"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "PSG Equity",
   "id": "psg-equity",
   "readable": false,
@@ -6098,7 +7159,7 @@
     "key": "psgequity.wd5.myworkdayjobs.com|psgequity|PSG_External_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6115,7 +7176,7 @@
     "key": "investpsp.wd3.myworkdayjobs.com|investpsp|psp_careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6166,7 +7227,7 @@
     "key": "pwc.wd3.myworkdayjobs.com|pwc|US_Entry_Level_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6206,6 +7267,23 @@
   "sample_matches": []
  },
  {
+  "firm": "QTS Data Centers",
+  "id": "qts-data-centers",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "qtsdatacenters.wd5.myworkdayjobs.com|qtsdatacenters|qts",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Quantbot Technologies",
   "id": "quantbot-technologies",
   "readable": true,
@@ -6217,6 +7295,23 @@
     "key": "quantbot-technologies",
     "ok": true,
     "count": 2,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Quinbrook Infrastructure Partners",
+  "id": "quinbrook",
+  "readable": true,
+  "postings_read": 64,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.quinbrook.com/careers/",
+    "ok": true,
+    "count": 64,
     "error": ""
    }
   ],
@@ -6275,14 +7370,14 @@
     "key": "raymondjames.wd1.myworkdayjobs.com|raymondjames|RaymondJamesCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "raymondjames.wd1.myworkdayjobs.com|raymondjames|RaymondJamesEarlyCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6299,7 +7394,7 @@
     "key": "rbc.wd3.myworkdayjobs.com|rbc|RBCEARLYTALENT1",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6350,7 +7445,7 @@
     "key": "regions.wd5.myworkdayjobs.com|regions|Regions_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6375,6 +7470,23 @@
     "ok": true,
     "count": 103,
     "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "RMI (Rocky Mountain Institute)",
+  "id": "rmi",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "rockymountain.wd1.myworkdayjobs.com|rockymountain|RMI",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6465,7 +7577,7 @@
     "key": "rsm.wd1.myworkdayjobs.com|rsm|RSMCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6474,15 +7586,15 @@
   "firm": "RWE",
   "id": "rwe",
   "readable": true,
-  "postings_read": 281,
-  "matches": 0,
+  "postings_read": 717,
+  "matches": 15,
   "sources": [
    {
     "kind": "site",
     "key": "https://jobs.rwe.com/RWE/search/",
-    "ok": false,
-    "count": 0,
-    "error": "ReadTimeout: HTTPSConnectionPool(host='jobs.rwe.com', port=443): Read timed out. (read timeout=25)"
+    "ok": true,
+    "count": 436,
+    "error": ""
    },
    {
     "kind": "site",
@@ -6492,7 +7604,13 @@
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Operations Wind Engineering Intern, Summer 2027",
+   "Roscoe Wind Farm Internship, Spring 2027",
+   "Technology & Innovation Intern, Summer 2027",
+   "Preconstruction Intern, Summer 2027",
+   "AI Engineer Intern, Summer 2027"
+  ]
  },
  {
   "firm": "Rystad Energy",
@@ -6540,7 +7658,7 @@
     "key": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6574,6 +7692,23 @@
     "key": "schneiderdowns",
     "ok": true,
     "count": 17,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Schonfeld",
+  "id": "schonfeld",
+  "readable": true,
+  "postings_read": 63,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "schonfeld",
+    "ok": true,
+    "count": 63,
     "error": ""
    }
   ],
@@ -6616,21 +7751,41 @@
   ]
  },
  {
+  "firm": "ScottMadden",
+  "id": "scottmadden",
+  "readable": true,
+  "postings_read": 203,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.scottmadden.com/careers/",
+    "ok": true,
+    "count": 203,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Sculptor Capital Management",
   "id": "sculptor-capital-management",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 3,
+  "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "sculptor.wd12.myworkdayjobs.com|sculptor|Sculptor_External_Career_Site",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 3,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Real Estate Intern, Acquisitions\u2013 Summer 2028",
+   "Real Estate Intern, Asset Management\u2013 Summer 2028"
+  ]
  },
  {
   "firm": "Sensiba",
@@ -6678,7 +7833,24 @@
     "key": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Silicon Ranch",
+  "id": "silicon-ranch",
+  "readable": true,
+  "postings_read": 17,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "siliconranch",
+    "ok": true,
+    "count": 17,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -6743,7 +7915,7 @@
     "key": "sixthstreet.wd1.myworkdayjobs.com|sixthstreet|sixthstreetcareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6805,26 +7977,28 @@
  {
   "firm": "SOLIC Capital Advisors",
   "id": "solic-capital-advisors",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 2,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "gordonbrothers.wd1.myworkdayjobs.com|gordonbrothers|Solic_career_pathway",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|gordonbrothers|Solic_career_pathway",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 2,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "SOLIC 2028 Summer Internship"
+  ]
  },
  {
   "firm": "Solomon Partners",
@@ -6858,7 +8032,7 @@
     "key": "southstatebank.wd5.myworkdayjobs.com|southstatebank|External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -6893,6 +8067,23 @@
     "ok": true,
     "count": 86,
     "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "STACK Infrastructure",
+  "id": "stack-infrastructure",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.stackinfra.com/careers/",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.stackinfra.com/careers/"
    }
   ],
   "sample_matches": []
@@ -6983,7 +8174,7 @@
     "key": "statestreet.wd1.myworkdayjobs.com|statestreet|Global",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7084,6 +8275,23 @@
   ]
  },
  {
+  "firm": "Stonepeak",
+  "id": "stonepeak",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://stonepeak.com/careers",
+    "ok": false,
+    "count": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://stonepeak.com/careers"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "Stout",
   "id": "stout",
   "readable": false,
@@ -7095,21 +8303,21 @@
     "key": "stout.wd5.myworkdayjobs.com|stout|Stout-Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "stout.wd5.myworkdayjobs.com|stout|Stout-Student-Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "stout.wd5.myworkdayjobs.com|stout|Stout-Experienced-Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7264,6 +8472,23 @@
   "sample_matches": []
  },
  {
+  "firm": "Switch",
+  "id": "switch",
+  "readable": true,
+  "postings_read": 82,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "greenhouse",
+    "key": "switch-data-centers",
+    "ok": true,
+    "count": 82,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
   "firm": "T. Rowe Price",
   "id": "t-rowe-price",
   "readable": false,
@@ -7275,14 +8500,14 @@
     "key": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    },
    {
     "kind": "workday",
     "key": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePriceInternational",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7335,7 +8560,7 @@
     "key": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7369,26 +8594,29 @@
  {
   "firm": "Texas Capital Bank",
   "id": "texas-capital-bank",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 63,
+  "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "texascapitalbank.wd12.myworkdayjobs.com|texascapitalbank|Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 61,
+    "error": ""
    },
    {
     "kind": "workday",
     "key": "texascapitalbank.wd12.myworkdayjobs.com|texascapitalbank|College_Career",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 2,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 Technology Intern",
+   "Energy Corporate Banking - Associate (Upstream-E&P)"
+  ]
  },
  {
   "firm": "The Brattle Group",
@@ -7472,7 +8700,7 @@
     "key": "tiaa.wd1.myworkdayjobs.com|tiaa|Search",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7559,7 +8787,7 @@
     "key": "truist.wd1.myworkdayjobs.com|truist|Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7634,7 +8862,7 @@
     "key": "usbank.wd1.myworkdayjobs.com|usbank|US_Bank_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7675,7 +8903,7 @@
     "key": "uline.wd1.myworkdayjobs.com|uline|Uline_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7743,7 +8971,24 @@
     "key": "vanguard.wd5.myworkdayjobs.com|vanguard|vanguard_external",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Vantage Data Centers",
+  "id": "vantage-data-centers",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "vantagedc.wd1.myworkdayjobs.com|vantagedc|Vantage",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -7849,6 +9094,23 @@
    "2027 Private Equity Associate, Austin",
    "2027 Private Equity Associate, Chicago"
   ]
+ },
+ {
+  "firm": "Vistra",
+  "id": "vistra",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "vst.wd5.myworkdayjobs.com|vst|vistra_careers",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
  },
  {
   "firm": "Voloridge Investment Management",
@@ -8006,28 +9268,50 @@
   "sample_matches": []
  },
  {
-  "firm": "Wells Fargo",
-  "id": "wells-fargo",
+  "firm": "Wellington Management",
+  "id": "wellington-management",
   "readable": false,
   "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
-    "key": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
+    "key": "wellington.wd5.myworkdayjobs.com|wellington|External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Wells Fargo",
+  "id": "wells-fargo",
+  "readable": true,
+  "postings_read": 144,
+  "matches": 4,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
+    "ok": true,
+    "count": 144,
+    "error": ""
    },
    {
     "kind": "workday",
     "key": "wf.wd1.myworkdayjobs.com|wf|wellsfargojobs",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 Commercial Banking Early Career Development Program",
+   "2028 Investment Banking Summer Internship \u2013 Early Careers",
+   "2028 Investment Banking Summer Internship \u2013 Early Careers (California)",
+   "2028 Investment Banking Summer Internship \u2013 Early Careers (Chicago/DC)"
+  ]
  },
  {
   "firm": "Wesleyan University",
@@ -8041,7 +9325,7 @@
     "key": "wesleyan.wd5.myworkdayjobs.com|wesleyan|careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "RuntimeError: workday cluster is refusing requests, waiting it out"
    }
   ],
   "sample_matches": []
@@ -8109,19 +9393,41 @@
  {
   "firm": "Withum",
   "id": "withum",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 12,
+  "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "withum.wd108.myworkdayjobs.com|withum|CR_Career_Site",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 12,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 Investment Banking Summer Analyst",
+   "Project Management Innovation Summer Internship 2027"
+  ]
+ },
+ {
+  "firm": "Wood Mackenzie",
+  "id": "wood-mackenzie",
+  "readable": true,
+  "postings_read": 514,
+  "matches": 1,
+  "sources": [
+   {
+    "kind": "site",
+    "key": "https://www.woodmac.com/careers/overview/",
+    "ok": true,
+    "count": 514,
+    "error": ""
+   }
+  ],
+  "sample_matches": [
+   "Featured event North American Power & Renewables Forum 2027 April 28-29, 2027, Omni Interlocken Hotel, Denver, CO Find out more"
+  ]
  },
  {
   "firm": "Xantium",
@@ -8204,1345 +9510,6 @@
     "ok": true,
     "count": 73,
     "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Stonepeak",
-  "id": "stonepeak",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://stonepeak.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://stonepeak.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "DigitalBridge",
-  "id": "digitalbridge",
-  "readable": true,
-  "postings_read": 6,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "digitalbridge",
-    "ok": true,
-    "count": 6,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Brookfield",
-  "id": "brookfield",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "I Squared Capital",
-  "id": "i-squared-capital",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://isquaredcapital.com/careers/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://isquaredcapital.com/careers/"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Copenhagen Infrastructure Partners",
-  "id": "copenhagen-infrastructure-partners",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://cip.com/careers/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://cip.com/careers/"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Energy Capital Partners",
-  "id": "energy-capital-partners",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.ecpgp.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.ecpgp.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "ArcLight Capital Partners",
-  "id": "arclight-capital",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.arclight.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://arclight.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Quinbrook Infrastructure Partners",
-  "id": "quinbrook",
-  "readable": true,
-  "postings_read": 64,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.quinbrook.com/careers/",
-    "ok": true,
-    "count": 64,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Generate Capital",
-  "id": "generate-capital",
-  "readable": true,
-  "postings_read": 71,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://generatecapital.com/careers/",
-    "ok": true,
-    "count": 71,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "HASI (Hannon Armstrong)",
-  "id": "hasi",
-  "readable": true,
-  "postings_read": 8,
-  "matches": 1,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "hasi",
-    "ok": true,
-    "count": 8,
-    "error": ""
-   }
-  ],
-  "sample_matches": [
-   "Investment Analyst/Associate - Sustainable Energy (Land)"
-  ]
- },
- {
-  "firm": "EQT",
-  "id": "eqt",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://eqtgroup.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://eqtgroup.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Greenbacker",
-  "id": "greenbacker",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://greenbacker.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://greenbacker.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Energy Impact Partners",
-  "id": "energy-impact-partners",
-  "readable": true,
-  "postings_read": 30,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.energyimpactpartners.com/join-the-team/",
-    "ok": true,
-    "count": 30,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Breakthrough Energy",
-  "id": "breakthrough-energy",
-  "readable": true,
-  "postings_read": 13,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.breakthroughenergy.org/careers",
-    "ok": true,
-    "count": 13,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Newmark",
-  "id": "newmark",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.nmrk.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nmrk.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Cushman & Wakefield",
-  "id": "cushman-wakefield",
-  "readable": true,
-  "postings_read": 318,
-  "matches": 6,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.cushmanwakefield.com/en/careers",
-    "ok": true,
-    "count": 318,
-    "error": ""
-   }
-  ],
-  "sample_matches": [
-   "North America Outlook 2027",
-   "European Outlook 2027",
-   "Asia Pacific Outlook 2027",
-   "North America Outlook 2027",
-   "European Outlook 2027"
-  ]
- },
- {
-  "firm": "Wood Mackenzie",
-  "id": "wood-mackenzie",
-  "readable": true,
-  "postings_read": 514,
-  "matches": 1,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.woodmac.com/careers/overview/",
-    "ok": true,
-    "count": 514,
-    "error": ""
-   }
-  ],
-  "sample_matches": [
-   "Featured event North American Power & Renewables Forum 2027 April 28-29, 2027, Omni Interlocken Hotel, Denver, CO Find out more"
-  ]
- },
- {
-  "firm": "Enverus",
-  "id": "enverus",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.enverus.com/careers/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.enverus.com/careers/"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "ICF",
-  "id": "icf",
-  "readable": true,
-  "postings_read": 54,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://careers.icf.com/us/en",
-    "ok": true,
-    "count": 54,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Black & Veatch",
-  "id": "black-veatch",
-  "readable": true,
-  "postings_read": 64,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.bv.com/en-US/careers",
-    "ok": true,
-    "count": 64,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Burns & McDonnell",
-  "id": "burns-mcdonnell",
-  "readable": true,
-  "postings_read": 98,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.burnsmcd.com/careers",
-    "ok": true,
-    "count": 98,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "ScottMadden",
-  "id": "scottmadden",
-  "readable": true,
-  "postings_read": 203,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.scottmadden.com/careers/",
-    "ok": true,
-    "count": 203,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "E3 (Energy + Environmental Economics)",
-  "id": "e3-energy-environmental-economics",
-  "readable": true,
-  "postings_read": 4,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "ethree",
-    "ok": true,
-    "count": 4,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "RMI (Rocky Mountain Institute)",
-  "id": "rmi",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "rockymountain.wd1.myworkdayjobs.com|rockymountain|RMI",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Digital Realty",
-  "id": "digital-realty",
-  "readable": true,
-  "postings_read": 404,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "oracle",
-    "key": "hdep.fa.us2.oraclecloud.com|CX",
-    "ok": true,
-    "count": 202,
-    "error": ""
-   },
-   {
-    "kind": "oracle",
-    "key": "hdep.fa.us2.oraclecloud.com|CX_2003",
-    "ok": true,
-    "count": 202,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Equinix",
-  "id": "equinix",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "equinix.wd1.myworkdayjobs.com|equinix|External",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "QTS Data Centers",
-  "id": "qts-data-centers",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "qtsdatacenters.wd5.myworkdayjobs.com|qtsdatacenters|qts",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Vantage Data Centers",
-  "id": "vantage-data-centers",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "vantagedc.wd1.myworkdayjobs.com|vantagedc|Vantage",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Aligned Data Centers",
-  "id": "aligned-data-centers",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "aligneddc.wd12.myworkdayjobs.com|aligneddc|aligneddc",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "STACK Infrastructure",
-  "id": "stack-infrastructure",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.stackinfra.com/careers/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.stackinfra.com/careers/"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "CyrusOne",
-  "id": "cyrusone",
-  "readable": true,
-  "postings_read": 228,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.cyrusone.com/company/careers",
-    "ok": true,
-    "count": 228,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "EdgeCore Digital Infrastructure",
-  "id": "edgecore",
-  "readable": true,
-  "postings_read": 59,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://edgecore.com/company/careers",
-    "ok": true,
-    "count": 59,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Compass Datacenters",
-  "id": "compass-datacenters",
-  "readable": true,
-  "postings_read": 11,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "breezy",
-    "key": "compass-datacenters.breezy.hr",
-    "ok": true,
-    "count": 11,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Switch",
-  "id": "switch",
-  "readable": true,
-  "postings_read": 82,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "switch-data-centers",
-    "ok": true,
-    "count": 82,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "CoreWeave",
-  "id": "coreweave",
-  "readable": true,
-  "postings_read": 328,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "coreweave",
-    "ok": true,
-    "count": 328,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Crusoe",
-  "id": "crusoe",
-  "readable": true,
-  "postings_read": 258,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "ashby",
-    "key": "Crusoe",
-    "ok": true,
-    "count": 258,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Lambda",
-  "id": "lambda",
-  "readable": true,
-  "postings_read": 112,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "ashby",
-    "key": "lambda",
-    "ok": true,
-    "count": 112,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Applied Digital",
-  "id": "applied-digital",
-  "readable": true,
-  "postings_read": 38,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.applieddigital.com/careers",
-    "ok": true,
-    "count": 38,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Core Scientific",
-  "id": "core-scientific",
-  "readable": true,
-  "postings_read": 225,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://corescientific.com/careers/",
-    "ok": true,
-    "count": 225,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Nebius",
-  "id": "nebius",
-  "readable": true,
-  "postings_read": 794,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://careers.nebius.com",
-    "ok": true,
-    "count": 794,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "IREN",
-  "id": "iren",
-  "readable": true,
-  "postings_read": 171,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://iren.com/company/careers",
-    "ok": true,
-    "count": 171,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "NextEra Energy",
-  "id": "nextera-energy",
-  "readable": true,
-  "postings_read": 99,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://jobs.nexteraenergy.com",
-    "ok": true,
-    "count": 99,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Invenergy",
-  "id": "invenergy",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergycareers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   },
-   {
-    "kind": "workday",
-    "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergyllc",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   },
-   {
-    "kind": "workday",
-    "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergyservices",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Intersect Power",
-  "id": "intersect-power",
-  "readable": true,
-  "postings_read": 30,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "intersect",
-    "ok": true,
-    "count": 30,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "AES",
-  "id": "aes",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "aes.wd1.myworkdayjobs.com|aes|AES_US",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Constellation Energy",
-  "id": "constellation-energy",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.constellationenergy.com/careers.html",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.constellationenergy.com/careers.html"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Vistra",
-  "id": "vistra",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "vst.wd5.myworkdayjobs.com|vst|vistra_careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Pattern Energy",
-  "id": "pattern-energy",
-  "readable": true,
-  "postings_read": 25,
-  "matches": 2,
-  "sources": [
-   {
-    "kind": "icims",
-    "key": "careers-patternenergy.icims.com",
-    "ok": true,
-    "count": 25,
-    "error": ""
-   }
-  ],
-  "sample_matches": [
-   "Analyst, Project Finance - Solect Energy",
-   "Energy Risk Analyst"
-  ]
- },
- {
-  "firm": "Clearway Energy",
-  "id": "clearway-energy",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.clearwayenergy.com/careers/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.clearwayenergy.com/careers"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Avangrid",
-  "id": "avangrid",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.avangrid.com/careers",
-    "ok": false,
-    "count": 0,
-    "error": "ReadTimeout: HTTPSConnectionPool(host='www.avangrid.com', port=443): Read timed out. (read timeout=25)"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Arevon Energy",
-  "id": "arevon",
-  "readable": true,
-  "postings_read": 136,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://arevonenergy.com/careers/",
-    "ok": true,
-    "count": 136,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Longroad Energy",
-  "id": "longroad-energy",
-  "readable": true,
-  "postings_read": 91,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.longroadenergy.com/about-us/careers/",
-    "ok": true,
-    "count": 91,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Silicon Ranch",
-  "id": "silicon-ranch",
-  "readable": true,
-  "postings_read": 17,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "siliconranch",
-    "ok": true,
-    "count": 17,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Cypress Creek Renewables",
-  "id": "cypress-creek-renewables",
-  "readable": true,
-  "postings_read": 196,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "http://cypresscreekenergy.com/careers/",
-    "ok": true,
-    "count": 196,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Fervo Energy",
-  "id": "fervo-energy",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://fervoenergy.com/careers/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 520 Server Error: <none> for url: https://fervoenergy.com/careers/"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "NVIDIA",
-  "id": "nvidia",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Microsoft",
-  "id": "microsoft",
-  "readable": true,
-  "postings_read": 11,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://careers.microsoft.com/v2/global/en/home.html",
-    "ok": true,
-    "count": 11,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Google",
-  "id": "google",
-  "readable": true,
-  "postings_read": 33,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.google.com/about/careers/applications/",
-    "ok": true,
-    "count": 33,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Meta",
-  "id": "meta",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "site",
-    "key": "https://www.metacareers.com",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.metacareers.com/"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Oracle",
-  "id": "oracle",
-  "readable": true,
-  "postings_read": 316,
-  "matches": 18,
-  "sources": [
-   {
-    "kind": "oracle",
-    "key": "eeho.fa.us2.oraclecloud.com|CX_45001",
-    "ok": true,
-    "count": 316,
-    "error": ""
-   }
-  ],
-  "sample_matches": [
-   "Research Assistant - PFE 2027",
-   "Research Assistant - PFE 2027",
-   "Research Assistant - PFE 2027",
-   "Research Assistant - PFE 2027",
-   "Research Assistant - PFE 2027"
-  ]
- },
- {
-  "firm": "OKX",
-  "id": "okx",
-  "readable": true,
-  "postings_read": 408,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "okx",
-    "ok": true,
-    "count": 408,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Crypto.com",
-  "id": "crypto-com",
-  "readable": true,
-  "postings_read": 100,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "crypto",
-    "ok": true,
-    "count": 100,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Binance",
-  "id": "binance",
-  "readable": true,
-  "postings_read": 4,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "binance",
-    "ok": true,
-    "count": 4,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Animoca Brands",
-  "id": "animoca-brands",
-  "readable": true,
-  "postings_read": 12,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "animocabrands",
-    "ok": true,
-    "count": 12,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "HashKey Group",
-  "id": "hashkey",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "hashkey",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/hashkey?mode=json"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "OSL",
-  "id": "osl",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "osl",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/osl/jobs"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Airwallex",
-  "id": "airwallex",
-  "readable": true,
-  "postings_read": 529,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "airwallex",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/airwallex?mode=json"
-   },
-   {
-    "kind": "ashby",
-    "key": "airwallex",
-    "ok": true,
-    "count": 529,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Amber Group",
-  "id": "amber-group",
-  "readable": true,
-  "postings_read": 3,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "ambergroup",
-    "ok": true,
-    "count": 3,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Matrixport",
-  "id": "matrixport",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "lever",
-    "key": "matrixport",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/matrixport?mode=json"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Circle",
-  "id": "circle",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "greenhouse",
-    "key": "circle",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/circle/jobs"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "AIA",
-  "id": "aia",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "aia.wd3.myworkdayjobs.com|aia|external",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Manulife",
-  "id": "manulife",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "manulife.wd3.myworkdayjobs.com|manulife|MFCJH_Jobs",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Prudential plc",
-  "id": "prudential-plc",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "prudential.wd3.myworkdayjobs.com|prudential|prudential",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Hong Kong Exchanges and Clearing",
-  "id": "hkex",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "hkex.wd3.myworkdayjobs.com|hkex|HKEX_Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "Schroders",
-  "id": "schroders",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "schroders.wd3.myworkdayjobs.com|schroders|external",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
-   }
-  ],
-  "sample_matches": []
- },
- {
-  "firm": "FWD Group",
-  "id": "fwd",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "fwd.wd3.myworkdayjobs.com|fwd|FWD",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
