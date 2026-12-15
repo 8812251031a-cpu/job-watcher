@@ -178,16 +178,16 @@
  {
   "firm": "AES",
   "id": "aes",
-  "readable": true,
-  "postings_read": 20,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "aes.wd1.myworkdayjobs.com|aes|AES_US",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -773,7 +773,7 @@
     "key": "ardian.wd103.myworkdayjobs.com|ardian|ArdianCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
    }
   ],
   "sample_matches": []
@@ -790,7 +790,7 @@
     "key": "aresmgmt.wd1.myworkdayjobs.com|aresmgmt|External",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aresmgmt.wd1.myworkdayjobs.com/wday/cxs/aresmgmt/External/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -858,7 +858,7 @@
     "key": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -1006,19 +1006,25 @@
  {
   "firm": "Baird",
   "id": "baird",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 61,
+  "matches": 7,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|baird|Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 61,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Internship - Operations Risk & Regulatory (Year-Round)",
+   "Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028)",
+   "Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028)",
+   "Internship - Investment Banking Analyst, Real Estate (Summer 2028)",
+   "Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)"
+  ]
  },
  {
   "firm": "Baker Tilly",
@@ -1093,7 +1099,7 @@
     "key": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -1101,16 +1107,16 @@
  {
   "firm": "Barings",
   "id": "barings",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 2,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "barings.wd1.myworkdayjobs.com|barings|Barings",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 2,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -1275,19 +1281,25 @@
  {
   "firm": "Bennett Thrasher",
   "id": "bennett-thrasher",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 45,
+  "matches": 6,
   "sources": [
    {
     "kind": "ukg",
     "key": "btcpa.rec.pro.ukg.net|BEN1022BTLL|702a70c1-c1f7-4971-8626-bb99571a35a2",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://btcpa.rec.pro.ukg.net/BEN1022BTLL/JobBoard/702a70c1-c1f7-4971-8626-bb99571a35a2/JobBoardView/LoadSearchResults"
+    "ok": true,
+    "count": 45,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Tax Intern - Summer 2028",
+   "Audit Intern - Summer 2028",
+   "Audit Intern - Summer 2028",
+   "Tax Intern - Summer 2028",
+   "Audit Intern - Summer 2028"
+  ]
  },
  {
   "firm": "Berkeley Research Group",
@@ -1301,7 +1313,7 @@
     "key": "thinkbrg.wd5.myworkdayjobs.com|thinkbrg|BRG_External_Career_Site",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs"
    }
   ],
   "sample_matches": []
@@ -1753,16 +1765,16 @@
  {
   "firm": "Brookfield",
   "id": "brookfield",
-  "readable": true,
-  "postings_read": 2,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
-    "ok": true,
-    "count": 2,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -1965,19 +1977,23 @@
  {
   "firm": "Capital One",
   "id": "capital-one",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 73,
+  "matches": 3,
   "sources": [
    {
     "kind": "workday",
     "key": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 73,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028",
+   "Current Master's - Data Science Internship - Summer 2027",
+   "Sr. Associate- Students and Grads Analyst Program - Talent Development"
+  ]
  },
  {
   "firm": "Capital Southwest",
@@ -2149,19 +2165,22 @@
  {
   "firm": "CBRE",
   "id": "cbre",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 379,
+  "matches": 2,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.cbre.co.uk/careers/students-and-graduates",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cbre.co.uk/careers/students-and-graduates"
+    "ok": true,
+    "count": 379,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Energy and Sustainability Graduate",
+   "Summer Real Estate Internship"
+  ]
  },
  {
   "firm": "Ccaventus",
@@ -2335,7 +2354,7 @@
     "key": "cibc.wd3.myworkdayjobs.com|cibc|search",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs"
    }
   ],
   "sample_matches": []
@@ -2456,9 +2475,9 @@
    {
     "kind": "site",
     "key": "https://www.classvipartners.com/careers",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    }
   ],
   "sample_matches": []
@@ -2554,7 +2573,7 @@
     "key": "cnoinc.wd5.myworkdayjobs.com|cnoinc|Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cnoinc.wd5.myworkdayjobs.com/wday/cxs/cnoinc/Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -2618,7 +2637,7 @@
     "key": "ameriprise.wd5.myworkdayjobs.com|ameriprise|Ameriprise",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/Ameriprise/jobs"
    }
   ],
   "sample_matches": []
@@ -2737,7 +2756,7 @@
     "key": "ci.wd3.myworkdayjobs.com|ci|CORIENT_EXTERNAL_CAREER-SITE",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CORIENT_EXTERNAL_CAREER-SITE/jobs"
    }
   ],
   "sample_matches": []
@@ -2769,16 +2788,16 @@
  {
   "firm": "Crowe",
   "id": "crowe",
-  "readable": true,
-  "postings_read": 63,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "crowe.wd12.myworkdayjobs.com|crowe|External_Careers",
-    "ok": true,
-    "count": 63,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -2994,7 +3013,7 @@
     "key": "db.wd3.myworkdayjobs.com|db|DBWebsite",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs"
    }
   ],
   "sample_matches": [
@@ -3259,16 +3278,16 @@
    {
     "kind": "site",
     "key": "https://ensispartners.com/careers/",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    },
    {
     "kind": "site",
     "key": "https://ensispartners.com/",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    }
   ],
   "sample_matches": []
@@ -3538,9 +3557,9 @@
    {
     "kind": "site",
     "key": "https://fervoenergy.com/careers/",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "HTTPError: 520 Server Error: <none> for url: https://fervoenergy.com/careers/"
    }
   ],
   "sample_matches": []
@@ -3570,23 +3589,19 @@
  {
   "firm": "Fidelity Investments",
   "id": "fidelity",
-  "readable": true,
-  "postings_read": 79,
-  "matches": 3,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|fmr|FidelityCareers",
-    "ok": true,
-    "count": 79,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
-  "sample_matches": [
-   "April 2027 - Leap Systems Analyst",
-   "April 2027 - Leap Software Engineer",
-   "Sustainability Analyst"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Fifth Third Bank",
@@ -3768,21 +3783,36 @@
  {
   "firm": "FTI Consulting",
   "id": "fti-consulting",
-  "readable": true,
-  "postings_read": 82,
-  "matches": 1,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "fticonsulting.wd108.myworkdayjobs.com|fticonsulting|FTIConsultingCareers",
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Futu (moomoo)",
+  "id": "futu",
+  "readable": true,
+  "postings_read": 10,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workable",
+    "key": "moomoo",
     "ok": true,
-    "count": 82,
+    "count": 10,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "Intern, Legal & Compliance Technology"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "G2 Capital Advisors",
@@ -4025,7 +4055,7 @@
   "id": "goldman-sachs",
   "readable": true,
   "postings_read": 260,
-  "matches": 37,
+  "matches": 35,
   "sources": [
    {
     "kind": "goldman",
@@ -4151,7 +4181,7 @@
     "key": "mizuho.wd1.myworkdayjobs.com|mizuho|mizuho_confidential",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuho_confidential/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4251,30 +4281,30 @@
  {
   "firm": "Guggenheim Partners",
   "id": "guggenheim-partners",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 3,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Careers/jobs"
    },
    {
     "kind": "workday",
     "key": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Careers_Campus",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 3,
+    "error": ""
    },
    {
     "kind": "workday",
     "key": "guggenheiminvestment.wd5.myworkdayjobs.com|guggenheiminvestment|External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://guggenheiminvestment.wd5.myworkdayjobs.com/wday/cxs/guggenheiminvestment/External/jobs"
    },
    {
     "kind": "workday",
@@ -4284,7 +4314,9 @@
     "error": "RuntimeError: workday time budget used up"
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 Guggenheim Securities Investment Banking Analyst \u2013 New York Financial Sponsors Advisory (\u201cFSA\u201d)"
+  ]
  },
  {
   "firm": "Guidehouse",
@@ -4315,7 +4347,7 @@
     "key": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gunvor.wd3.myworkdayjobs.com/wday/cxs/gunvor/Gunvor_Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4358,7 +4390,7 @@
     "key": "harbourvest.wd5.myworkdayjobs.com|harbourvest|HVP",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://harbourvest.wd5.myworkdayjobs.com/wday/cxs/harbourvest/HVP/jobs"
    }
   ],
   "sample_matches": []
@@ -4392,7 +4424,7 @@
     "key": "pnc.wd5.myworkdayjobs.com|pnc|HarrisWilliams",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/HarrisWilliams/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4503,7 +4535,7 @@
     "key": "hkex.wd3.myworkdayjobs.com|hkex|HKEXCareerPage",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hkex.wd3.myworkdayjobs.com/wday/cxs/hkex/HKEXCareerPage/jobs"
    }
   ],
   "sample_matches": []
@@ -4597,19 +4629,21 @@
  {
   "firm": "Huatai International",
   "id": "huatai-international",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 57,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "htsc.wd102.myworkdayjobs.com|htsc|Huatai_Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 57,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Equity Derivatives - Quantitative Strategy Researcher - Intern"
+  ]
  },
  {
   "firm": "Hudson River Trading",
@@ -4672,9 +4706,9 @@
    {
     "kind": "site",
     "key": "https://isquaredcapital.com/careers/",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://isquaredcapital.com/careers/"
    }
   ],
   "sample_matches": []
@@ -4842,19 +4876,22 @@
  {
   "firm": "Invesco",
   "id": "invesco",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 4,
+  "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "invesco.wd1.myworkdayjobs.com|invesco|IVZ",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 4,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Management Associate 2027, China MBA Program (INVESCO GREAT WALL FUND MANAGEMENT Co., LTD.)",
+   "2027 Summer Internship Program"
+  ]
  },
  {
   "firm": "IREN",
@@ -5125,7 +5162,7 @@
     "key": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://keybank.wd5.myworkdayjobs.com/wday/cxs/keybank/External_Career_Site/jobs"
    }
   ],
   "sample_matches": []
@@ -5211,14 +5248,14 @@
   "firm": "KPMG",
   "id": "kpmg",
   "readable": true,
-  "postings_read": 173,
-  "matches": 0,
+  "postings_read": 416,
+  "matches": 2,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.kpmguscareers.com/job-search/",
     "ok": true,
-    "count": 0,
+    "count": 243,
     "error": ""
    },
    {
@@ -5229,7 +5266,10 @@
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Summer 2027",
+   "Summer 2028"
+  ]
  },
  {
   "firm": "KWC CPAs",
@@ -5622,7 +5662,7 @@
     "key": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mtb.wd5.myworkdayjobs.com/wday/cxs/mtb/MTB/jobs"
    },
    {
     "kind": "workday",
@@ -5940,8 +5980,8 @@
  {
   "firm": "MMB+CO",
   "id": "mmb-co",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 102,
   "matches": 0,
   "sources": [
    {
@@ -5954,9 +5994,9 @@
    {
     "kind": "site",
     "key": "https://www.mmbaccounting.com/current-open-job-positions",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.mmbaccounting.com/current-open-job-positions"
+    "ok": true,
+    "count": 102,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -6091,7 +6131,7 @@
     "key": "morningstar.wd5.myworkdayjobs.com|morningstar|morningstar",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs"
    }
   ],
   "sample_matches": []
@@ -6388,15 +6428,15 @@
  {
   "firm": "Northborne Partners",
   "id": "northborne-partners",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 84,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://northborne.com/",
     "ok": true,
-    "count": 0,
+    "count": 84,
     "error": ""
    }
   ],
@@ -6457,7 +6497,7 @@
     "key": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
    }
   ],
   "sample_matches": []
@@ -6531,14 +6571,14 @@
   "firm": "OKX",
   "id": "okx",
   "readable": true,
-  "postings_read": 408,
+  "postings_read": 409,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "okx",
     "ok": true,
-    "count": 408,
+    "count": 409,
     "error": ""
    }
   ],
@@ -6575,7 +6615,7 @@
     "key": "mmc.wd1.myworkdayjobs.com|mmc|MMC",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs"
    },
    {
     "kind": "workday",
@@ -6599,7 +6639,7 @@
     "key": "omers.wd3.myworkdayjobs.com|omers|OMERS_External",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/OMERS_External/jobs"
    }
   ],
   "sample_matches": []
@@ -6699,7 +6739,7 @@
     "key": "otppb.wd3.myworkdayjobs.com|otppb|OntarioTeachers_Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://otppb.wd3.myworkdayjobs.com/wday/cxs/otppb/OntarioTeachers_Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -6881,7 +6921,7 @@
     "key": "pru.wd5.myworkdayjobs.com|pru|Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -6975,7 +7015,7 @@
     "key": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Students",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Students/jobs"
    }
   ],
   "sample_matches": []
@@ -6992,7 +7032,7 @@
     "key": "plantemoran.wd1.myworkdayjobs.com|plantemoran|pmexternalcareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://plantemoran.wd1.myworkdayjobs.com/wday/cxs/plantemoran/pmexternalcareers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -7060,7 +7100,7 @@
     "key": "roberthalf.wd1.myworkdayjobs.com|roberthalf|ProtivitiNA",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roberthalf.wd1.myworkdayjobs.com/wday/cxs/roberthalf/ProtivitiNA/jobs"
    }
   ],
   "sample_matches": []
@@ -7099,9 +7139,9 @@
    {
     "kind": "site",
     "key": "https://proximagroup.com/careers",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    }
   ],
   "sample_matches": []
@@ -7118,7 +7158,7 @@
     "key": "prudential.wd3.myworkdayjobs.com|prudential|prudential",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prudential.wd3.myworkdayjobs.com/wday/cxs/prudential/prudential/jobs"
    }
   ],
   "sample_matches": []
@@ -7254,7 +7294,7 @@
     "key": "qtsdatacenters.wd5.myworkdayjobs.com|qtsdatacenters|qts",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qtsdatacenters.wd5.myworkdayjobs.com/wday/cxs/qtsdatacenters/qts/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -7462,7 +7502,7 @@
     "key": "rockymountain.wd1.myworkdayjobs.com|rockymountain|RMI",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockymountain.wd1.myworkdayjobs.com/wday/cxs/rockymountain/RMI/jobs"
    }
   ],
   "sample_matches": []
@@ -7634,7 +7674,7 @@
     "key": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs"
    }
   ],
   "sample_matches": []
@@ -7729,15 +7769,15 @@
  {
   "firm": "ScottMadden",
   "id": "scottmadden",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 203,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.scottmadden.com/careers/",
     "ok": true,
-    "count": 0,
+    "count": 203,
     "error": ""
    }
   ],
@@ -7746,19 +7786,22 @@
  {
   "firm": "Sculptor Capital Management",
   "id": "sculptor-capital-management",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 3,
+  "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "sculptor.wd12.myworkdayjobs.com|sculptor|Sculptor_External_Career_Site",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 3,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Real Estate Intern, Acquisitions\u2013 Summer 2028",
+   "Real Estate Intern, Asset Management\u2013 Summer 2028"
+  ]
  },
  {
   "firm": "Sensiba",
@@ -7950,26 +7993,28 @@
  {
   "firm": "SOLIC Capital Advisors",
   "id": "solic-capital-advisors",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 2,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "gordonbrothers.wd1.myworkdayjobs.com|gordonbrothers|Solic_career_pathway",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gordonbrothers.wd1.myworkdayjobs.com/wday/cxs/gordonbrothers/Solic_career_pathway/jobs"
    },
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|gordonbrothers|Solic_career_pathway",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 2,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "SOLIC 2028 Summer Internship"
+  ]
  },
  {
   "firm": "Solomon Partners",
@@ -8003,7 +8048,7 @@
     "key": "southstatebank.wd5.myworkdayjobs.com|southstatebank|External",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://southstatebank.wd5.myworkdayjobs.com/wday/cxs/southstatebank/External/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -8011,16 +8056,16 @@
  {
   "firm": "Sower Investment Partners",
   "id": "sower-investment-partners",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 117,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://sower.com/",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://sower.com/"
+    "ok": true,
+    "count": 117,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -8471,7 +8516,7 @@
     "key": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/TRowePrice/jobs"
    },
    {
     "kind": "workday",
@@ -8531,7 +8576,7 @@
     "key": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -8662,19 +8707,21 @@
  {
   "firm": "TIAA",
   "id": "tiaa",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 20,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "tiaa.wd1.myworkdayjobs.com|tiaa|Search",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 Early Talent Internship: Actuarial Services"
+  ]
  },
  {
   "firm": "Tidal Partners",
@@ -8790,16 +8837,16 @@
    {
     "kind": "site",
     "key": "https://turnriver.com/careers/openings/",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "HTTPError: 520 Server Error: <none> for url: https://turnriver.com/careers/openings/"
    },
    {
     "kind": "site",
     "key": "https://turnriver.com/careers",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": ""
+    "error": "HTTPError: 520 Server Error: <none> for url: https://turnriver.com/careers"
    }
   ],
   "sample_matches": []
@@ -8833,7 +8880,7 @@
     "key": "usbank.wd1.myworkdayjobs.com|usbank|US_Bank_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -8874,7 +8921,7 @@
     "key": "uline.wd1.myworkdayjobs.com|uline|Uline_Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uline.wd1.myworkdayjobs.com/wday/cxs/uline/Uline_Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -8899,15 +8946,15 @@
  {
   "firm": "University Partners",
   "id": "university-partners",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 40,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.universitypartners.com/careers",
     "ok": true,
-    "count": 0,
+    "count": 40,
     "error": ""
    }
   ],
@@ -8933,16 +8980,16 @@
  {
   "firm": "Vanguard",
   "id": "vanguard",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 20,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "vanguard.wd5.myworkdayjobs.com|vanguard|vanguard_external",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -9087,8 +9134,8 @@
   "firm": "Voloridge Investment Management",
   "id": "voloridge-investment-management",
   "readable": true,
-  "postings_read": 6,
-  "matches": 0,
+  "postings_read": 75,
+  "matches": 3,
   "sources": [
    {
     "kind": "site",
@@ -9101,11 +9148,15 @@
     "kind": "site",
     "key": "https://www.voloridge.com/join-our-team",
     "ok": true,
-    "count": 0,
+    "count": 69,
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Quantitative Research Fellowship 2027",
+   "Quantitative Research Intern 2027",
+   "Quantitative Trading Intern 2027"
+  ]
  },
  {
   "firm": "Walleye Capital",
@@ -9254,45 +9305,40 @@
  {
   "firm": "Wells Fargo",
   "id": "wells-fargo",
-  "readable": true,
-  "postings_read": 123,
-  "matches": 4,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
-    "ok": true,
-    "count": 123,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    },
    {
     "kind": "workday",
     "key": "wf.wd1.myworkdayjobs.com|wf|wellsfargojobs",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/wellsfargojobs/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
-  "sample_matches": [
-   "2027 Commercial Banking Early Career Development Program",
-   "2028 Investment Banking Summer Internship \u2013 Early Careers",
-   "2028 Investment Banking Summer Internship \u2013 Early Careers (California)",
-   "2028 Investment Banking Summer Internship \u2013 Early Careers (Chicago/DC)"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Wesleyan University",
   "id": "wesleyan-university",
-  "readable": true,
-  "postings_read": 3,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "wesleyan.wd5.myworkdayjobs.com|wesleyan|careers",
-    "ok": true,
-    "count": 3,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -9360,22 +9406,19 @@
  {
   "firm": "Withum",
   "id": "withum",
-  "readable": true,
-  "postings_read": 12,
-  "matches": 2,
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "withum.wd108.myworkdayjobs.com|withum|CR_Career_Site",
-    "ok": true,
-    "count": 12,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
-  "sample_matches": [
-   "2027 Investment Banking Summer Analyst",
-   "Project Management Innovation Summer Internship 2027"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Wood Mackenzie",
