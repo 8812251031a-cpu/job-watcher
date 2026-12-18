@@ -1,4 +1,4 @@
-# Open right now: 268 postings at 83 firms
+# Open right now: 272 postings at 81 firms
 
 Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), off-cycle and seasonal internships (tagged off-cycle), plus early-career analyst and associate roles in AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong (postings with no location listed are included), posted in the last 14 days. Postings in Hong Kong and mainland China are tagged with the place, and there graduate, trainee and campus schemes and internships with no season in the title count too. Postings with no posting date count from the day the watcher first saw them. Insight weeks, MBA and first-year programs and senior roles are left out. Refreshed on every check.
 
@@ -12,13 +12,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Ardian
 - [Corporate Finance Intern - January 2027 | NYC](https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/New-York/Corporate-Finance-Intern_JR1002367) · posted Dec 10 · off-cycle
 
-## Asian Infrastructure Investment Bank
-- [Global Internship Program](https://jobs.aiib.org/) · first seen Dec 15
-- [Graduate Program](https://jobs.aiib.org/) · first seen Dec 15
-- [Global Internship Program](https://jobs.aiib.org/go/Global-Internship-Program/9829601/) · first seen Dec 15
-- [Graduate Program](https://jobs.aiib.org/go/Graduate-Program/9829501/) · first seen Dec 15
-- [Young Talent Programs Graduate Program Legal Associate Program Global Internship Program](https://jobs.aiib.org/) · first seen Dec 15
-
 ## Baird
 - [Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028)](https://wd1.myworkdaysite.com/en-US/Careers/job/NY-New-York/Internship---Investment-Banking-Analyst--Debt-Advisory--New-York-and-Chicago--Summer-2028-_R20261397-1) · posted Dec 10 · summer
 - [Internship - Operations Risk & Regulatory (Year-Round)](https://wd1.myworkdaysite.com/en-US/Careers/job/WI-Milwaukee/Internship---Operations-Risk---Regulatory--Year-Round-_R20261387-2) · posted Dec 9 · off-cycle
@@ -27,9 +20,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Bank of America
 - [Global Technology Software Engineer Summer 2027 Analyst - Chester](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14819-Global-Technology-Software-Engineer-Summer-2027-Analyst-Chester/en-GB) · first seen Dec 10 · summer
 - [Global Technology Technology Infrastructure Summer 2027 Analyst - Chester](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14582-Global-Technology-Technology-Infrastructure-Summer-2027-Analyst-Chester/en-GB) · first seen Dec 10 · summer
-
-## Barings
-- [Private Equity Solutions Summer Internship](https://barings.wd1.myworkdayjobs.com/en-US/Barings/job/Charlotte--NC-United-States/Private-Equity-Solutions-Summer-Internship_JR_006689) · first seen Dec 15 · summer
 
 ## BDO Global
 - [Tax Intern, Business Incentives Group - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15083) · posted Dec 17 · summer
@@ -58,15 +48,15 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625) · first seen Dec 15 · AI/energy infra
 
 ## BMO Capital Markets
-- [Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer 2028 - New York](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Corporate-Banking-US-Diversified-Corporate---Leveraged-Banking-Analyst-Summer-2028---New-York_R260033616) · posted Dec 7 · summer
-- [Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-US-Diversified-Corporate---Leveraged-Banking-Analyst-Summer-2028---Chicago_R260033612) · posted Dec 7 · summer
-- [Corporate Banking Treasury & Payment Solutions Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-Treasury---Payment-Solutions-Analyst-Summer-2028---Chicago_R260033609) · posted Dec 7 · summer
+- [Corporate Banking Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-Analyst-Summer-2028---Chicago_R260033640) · posted Dec 7 · summer
 - [Corporate Banking Global Trade Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-Global-Trade-Analyst-Summer-2028---Chicago_R260033604) · posted Dec 7 · summer
+- [Corporate Banking Treasury & Payment Solutions Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-Treasury---Payment-Solutions-Analyst-Summer-2028---Chicago_R260033609) · posted Dec 7 · summer
+- [Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-US-Diversified-Corporate---Leveraged-Banking-Analyst-Summer-2028---Chicago_R260033612) · posted Dec 7 · summer
+- [Global Markets Corporate Banking Summer Analyst 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Global-Markets-Corporate-Banking-Summer-Analyst-2028---Chicago_R260033626) · posted Dec 7 · summer
 - [Corporate Banking Analyst Summer 2028 - Houston](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Houston-TX-USA/Corporate-Banking-Analyst-Summer-2028---Houston_R260033662) · posted Dec 7 · summer
 - [Corporate Banking Analyst Summer 2028 - New York](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Corporate-Banking-Analyst-Summer-2028---New-York_R260033649) · posted Dec 7 · summer
-- [Corporate Banking Analyst Summer 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Corporate-Banking-Analyst-Summer-2028---Chicago_R260033640) · posted Dec 7 · summer
+- [Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer 2028 - New York](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Corporate-Banking-US-Diversified-Corporate---Leveraged-Banking-Analyst-Summer-2028---New-York_R260033616) · posted Dec 7 · summer
 - [Global Markets Corporate Banking Summer 2028 - New York](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Global-Markets-Corporate-Banking-Summer-2028---New-York_R260033631) · posted Dec 7 · summer
-- [Global Markets Corporate Banking Summer Analyst 2028 - Chicago](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/Global-Markets-Corporate-Banking-Summer-Analyst-2028---Chicago_R260033626) · posted Dec 7 · summer
 
 ## Cantor Fitzgerald
 - [FMX – 2027 Summer Internship](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628) · posted Dec 11 · summer
@@ -76,14 +66,13 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1) · posted Dec 7 · summer
 
 ## Capstone Partners
-- [July 2027 Corporate Banking Analyst- Institutional Government & Nonprofit (IGNP)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 17
+- [July 2027 Corporate Banking Analyst](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 15
 
 ## Citizens Financial Group
 - [Wealth Infrastructure Specialist – Business Analyst](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50680) · posted Dec 17 · AI/energy infra
 
 ## CliftonLarsonAllen
-- [Internal Operations Intern - Winter 2027 - Bethlehem, Pennsylvania](https://cliftonlarsonallen.wd115.myworkdayjobs.com/en-US/CLA/job/Bethlehem-PA/Internal-Operations-Intern---Winter-2027---Bethlehem--Pennsylvania_R17938) · posted Dec 15 · off-cycle
-- [Audit Associates - Winter 2027 - Dallas, TX](https://cliftonlarsonallen.wd115.myworkdayjobs.com/en-US/CLA/job/Dallas-TX/Tax-and-Audit-Associate---Spring-2027---Dallas--TX_R15096-1) · posted Dec 9
+- [Internal Operations Intern - Winter 2027 - Bethlehem, Pennsylvania](https://cliftonlarsonallen.wd115.myworkdayjobs.com/en-US/CLA/job/Bethlehem-PA/Internal-Operations-Intern---Winter-2027---Bethlehem--Pennsylvania_R17938) · posted Dec 14 · off-cycle
 
 ## Cohen & Company
 - [Assurance Intern, Summer 2028](https://cohenco.wd108.myworkdayjobs.com/en-US/CC/job/Youngstown-OH/Assurance-Intern--Summer-2028_JR100290-1) · posted Dec 16 · summer
@@ -103,15 +92,16 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Marketing Operations Summer 2027 Internship – Holmdel, Parsippany, or New York City](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10383-Marketing-Operations-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB) · first seen Dec 12 · summer
 - [Marketing Graphic Design Summer 2027 Internship – Holmdel, Parsippany, or New York City](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10384-Marketing-Graphic-Design-Summer-2027-Internship-Holmdel-Parsippany-or-New-York-City/en-GB) · first seen Dec 12 · summer
 
+## Columbia Threadneedle Investments
+- [Forecasting and Capacity Planning Analyst II](https://ameriprise.wd5.myworkdayjobs.com/en-US/Ameriprise/job/Minneapolis-Minnesota/Forecasting-and-Capacity-Planning-Analyst-II_R26_4565) · posted Dec 16 · AI/energy infra
+- [Equity Analyst, Industrials & Utilities](https://ameriprise.wd5.myworkdayjobs.com/en-US/Ameriprise/job/Minneapolis-Minnesota/Equity-Analyst--Industrials---Utilities_R26_3103-1) · posted Dec 16 · AI/energy infra
+
 ## Cushman & Wakefield
 - [North America Outlook 2027](https://www.cushmanwakefield.com/en/insights/north-america-outlook) · first seen Dec 4
 - [North America Outlook 2027](https://www.cushmanwakefield.com/en/careers) · first seen Dec 4
 
 ## D.A. Davidson
 - [Class of 2027 - Financial Sponsors Group, Investment Banking - Analyst](https://jobs.lever.co/dadavidson/89ddfc99-42b8-4ecc-86e3-4eb55620c148) · posted Dec 9
-
-## Deloitte
-- [Project - Analyst, AI Tool Adoption Strategy, Growth, and Transformation](https://apply.deloitte.com/en_US/careers/JobDetail/Project-Analyst-AI-Tool-Adoption-Strategy-Growth-and-Transformation/378947) · first seen Dec 17 · AI/energy infra
 
 ## Deutsche Bank
 - [Corporate Bank - Coverage Local Intern - Tianjin](https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Tianjin-Exchange-Tower-2/Corporate-Bank---Coverage-Local-Intern---Tianjin_R0460084) · posted Dec 17 · off-cycle · China
@@ -143,9 +133,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Intern, Legal & Compliance Technology](https://fticonsulting.wd108.myworkdayjobs.com/en-US/FTIConsultingCareers/job/Shanghai-Hubin-Rd/Intern--Legal---Compliance-Technology_JR261372) · posted Dec 15 · off-cycle · China
 
 ## Goldman Sachs
+- [2027 | Americas | Returnship Program | Dallas | Compliance | Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191689) · first seen Dec 17 · summer
 - [2027, Americas, Returnship Program, Dallas, Operations, Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191693) · first seen Dec 17 · summer
 - [2027, Americas, Returnship Program, Dallas, Asset & Wealth Management, Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191691) · first seen Dec 17 · summer
-- [2027, Americas, Returnship Program, Dallas, Compliance, Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191689) · first seen Dec 17 · summer
 - [2027 | Americas | New York City Area | Asset and Wealth Management Quantitative Strats | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/171550) · first seen Dec 16 · summer
 - [2027 | Americas | Dallas Metro Area | Asset and Wealth Management Quantitative Strats | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/171532) · first seen Dec 16 · summer
 - [2027 | Americas | Dallas Metro Area | Investment Banking Quantitative Strats | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/171548) · first seen Dec 16 · summer
@@ -183,27 +173,24 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Guggenheim Partners
 - [2027 Guggenheim Securities Investment Banking Analyst – New York Financial Sponsors Advisory (“FSA”)](https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2027-Guggenheim-Securities-Investment-Banking-Analyst---New-York-Financial-Sponsors-Advisory---FSA--_15015) · posted Dec 15
 
-## Guidehouse
-- [Consultant - Energy Providers - Campus 2027](https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/US---CA-San-Francisco/Consultant---Energy-Providers---Campus-2027_47526-1) · posted Dec 15
-
 ## Houlihan Lokey
-- [2027 Financial Analyst (Class of 2027), Portfolio Valuation and Fund Advisory Services - New York (English and Japanese Fluency Required)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/XMLNAME-2027-Financial-Analyst--Class-of-2027---Portfolio-Valuation-and-Fund-Advisory-Services---New-York--English-and-Japanese-Fluency-Required-_R3848) · posted Dec 15
-- [Off-Cycle Internship - Corporate Finance](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Hong-Kong-China/Off-Cycle-Internship---Corporate-Finance_R3842) · posted Dec 13 · off-cycle · Hong Kong
-- [2027 Investment Banking Summer Financial Analyst (Class of 2028) – Atlanta Business Services](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Atlanta-GA-USA/XMLNAME-2027-Investment-Banking-Summer-Financial-Analyst--Class-of-2028----Atlanta-Business-Services_R2863) · posted Dec 11 · summer
-- [Summer 2027 Financial Analyst (Class of 2028), Portfolio Valuation and Fund Advisory Services - San Francisco](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/San-Francisco-CA-USA/Summer-2027-Financial-Analyst--Class-of-2028---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R2915) · posted Dec 11 · summer
+- [2027 Financial Analyst (Class of 2027), Portfolio Valuation and Fund Advisory Services - New York (English and Japanese Fluency Required)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/XMLNAME-2027-Financial-Analyst--Class-of-2027---Portfolio-Valuation-and-Fund-Advisory-Services---New-York--English-and-Japanese-Fluency-Required-_R3848) · posted Dec 14
+- [Off-Cycle Internship - Corporate Finance](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Hong-Kong-China/Off-Cycle-Internship---Corporate-Finance_R3842) · posted Dec 12 · off-cycle · Hong Kong
+- [Summer 2027 Financial Analyst (Class of 2028), Portfolio Valuation and Fund Advisory Services - San Francisco](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/San-Francisco-CA-USA/Summer-2027-Financial-Analyst--Class-of-2028---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R2915) · posted Dec 10 · summer
+- [2027 Investment Banking Summer Financial Analyst (Class of 2028) – Atlanta Business Services](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Atlanta-GA-USA/XMLNAME-2027-Investment-Banking-Summer-Financial-Analyst--Class-of-2028----Atlanta-Business-Services_R2863) · posted Dec 10 · summer
 
 ## HSBC
 - [HSBC Student Work Placement 2027 (opens in new window)](https://apply.careers.hsbc.com/emergingtalent/job/Central-HSBC-Student-Work-Placement-2027-Hong/1380281757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent) · first seen Dec 17
 - [HSBC Student Work Placement 2027 (opens in new window)](https://www.hsbc.com/careers/students-and-graduates/find-a-programme) · first seen Dec 17
 
 ## Huntington National Bank
-- [July 2027 Corporate Banking Analyst- Institutional Government & Nonprofit (IGNP)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 17
+- [July 2027 Corporate Banking Analyst](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 16
+
+## Huron
+- [Pharmacy Consulting Associate Intern 2027](https://huron.wd1.myworkdayjobs.com/en-US/huroncareers/job/Chicago---550-Van-Buren/Pharmacy-Consulting-Associate-Intern-2027_JR-0017495) · posted Dec 17 · summer
 
 ## ICF
 - [2027 Summer Intern, Landscape Designer (CA - Remote)](https://careers.icf.com/us/en/job/R2604127) · posted Dec 16 · summer
-
-## Invesco
-- [Management Associate 2027, China MBA Program (INVESCO GREAT WALL FUND MANAGEMENT Co., LTD.)](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Shenzhen-Guangdong/Management-Associate-2027--China-MBA-Program--INVESCO-GREAT-WALL-FUND-MANAGEMENT-Co--LTD-_R-16326-1) · posted Dec 11 · China
 
 ## J.P. Morgan
 - [Wholesale Payments Operations - Applied AI ML Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801495) · posted Dec 15 · AI/energy infra
@@ -218,21 +205,24 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Human Resources Summer Analyst Program – Jersey City, Compensation and Benefits](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1961-2027-Human-Resources-Summer-Analyst-Program-Jersey-City-Compensation-and-Benefits/en-GB) · first seen Dec 8 · summer
 
 ## JLL
-- [Quantity Surveying Graduate - Birmingham (September 2027 Start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Birmingham-GBR/Quantity-Surveying-Graduate---Birmingham--September-2027-Start-_REQ551874) · posted Dec 15
-- [Commercial Surveying Graduate - Cardiff (September 2027 start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Cardiff-GBR/Commercial-Surveying-Graduate---Cardiff--September-2027-start-_REQ527310) · posted Dec 15
-- [Hotels and Hospitality Summer 2027 Internship - Miami, FL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Miami-FL/Hotels-and-Hospitality-Summer-2027-Internship---Miami--FL_REQ542763) · posted Dec 14 · summer
-- [Reliability Facility Summer 2027 Internship - St. Louis, MO](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chesterfield-MO/Reliability-Facility-Summer-2027-Internship---St-Louis--MO_REQ553351) · posted Dec 11 · summer
-- [Mechanical Engineer, Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/Mechanical-Engineer--Summer-2027-Internship----New-York--NY_REQ551311) · posted Dec 9 · summer
-- [Project & Development Services Summer 2027 Internship - Jacksonville, FL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Jacksonville-FL/Project---Development-Services-Summer-2027-Internship---Jacksonville--FL_REQ549789) · posted Dec 9 · summer
-- [PDS Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/PDS-Summer-2027-Internship---New-York--NY_REQ549768) · posted Dec 9 · summer
-- [PDS Summer 2027 Internship - New Jersey, NJ](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/JERSEY-CITY-NJ/PDS-Summer-2027-Internship---New-Jersey--NJ_REQ549749) · posted Dec 9 · summer
-- [PDS Summer 2027 Internship - Lincoln, NE](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/PDS-Summer-2027-Internship---Lincoln--NE_REQ549760) · posted Dec 9 · summer
-- [PDS Summer 2027 Internship - Hartford, CT](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Hartford-CT/PDS-Summer-2027-Internship---Hartford--CT_REQ549743) · posted Dec 9 · summer
-- [PDS Summer 2027 Internship - Washington, DC](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Washington-DC/PDS-Summer-2027-Internship---Washington--DC_REQ549781-1) · posted Dec 8 · summer
-- [PDS Summer 2027 Internship - Boston, MA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Boston-MA/PDS-Summer-2027-Internship---Boston--MA_REQ549786) · posted Dec 7 · summer
-- [Leasing Summer 2027 Internship - Pittsburgh, PA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Pittsburgh-PA/Leasing-Summer-2027-Internship---Pittsburgh--PA_REQ539926) · posted Dec 4 · summer
-- [Valuations Advisory Summer 2027 Internship - Houston, TX](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Houston-TX/Valuations-Advisory-Summer-2027-Internship---Houston--TX_REQ530565) · posted Dec 4 · summer
-- [Data Analytics Summer 2027 Internship - Atlanta, GA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) · posted Dec 4 · summer
+- [Quantity Surveying Graduate - Birmingham (September 2027 Start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Birmingham-GBR/Quantity-Surveying-Graduate---Birmingham--September-2027-Start-_REQ551874) · posted Dec 16
+- [Commercial Surveying Graduate - Cardiff (September 2027 start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Cardiff-GBR/Commercial-Surveying-Graduate---Cardiff--September-2027-start-_REQ527310) · posted Dec 16
+- [Hotels and Hospitality Summer 2027 Internship - Miami, FL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Miami-FL/Hotels-and-Hospitality-Summer-2027-Internship---Miami--FL_REQ542763) · posted Dec 15 · summer
+- [Reliability Facility Summer 2027 Internship - St. Louis, MO](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chesterfield-MO/Reliability-Facility-Summer-2027-Internship---St-Louis--MO_REQ553351) · posted Dec 12 · summer
+- [PDS Summer 2027 Internship - Hartford, CT](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Hartford-CT/PDS-Summer-2027-Internship---Hartford--CT_REQ549743) · posted Dec 10 · summer
+- [PDS Summer 2027 Internship - New Jersey, NJ](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/JERSEY-CITY-NJ/PDS-Summer-2027-Internship---New-Jersey--NJ_REQ549749) · posted Dec 10 · summer
+- [Project & Development Services Summer 2027 Internship - Jacksonville, FL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Jacksonville-FL/Project---Development-Services-Summer-2027-Internship---Jacksonville--FL_REQ549789) · posted Dec 10 · summer
+- [Mechanical Engineer, Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/Mechanical-Engineer--Summer-2027-Internship----New-York--NY_REQ551311) · posted Dec 10 · summer
+- [PDS Summer 2027 Internship - Lincoln, NE](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/PDS-Summer-2027-Internship---Lincoln--NE_REQ549760) · posted Dec 10 · summer
+- [PDS Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/PDS-Summer-2027-Internship---New-York--NY_REQ549768) · posted Dec 10 · summer
+- [PDS Summer 2027 Internship - Washington, DC](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Washington-DC/PDS-Summer-2027-Internship---Washington--DC_REQ549781-1) · posted Dec 9 · summer
+- [PDS Summer 2027 Internship - Boston, MA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Boston-MA/PDS-Summer-2027-Internship---Boston--MA_REQ549786) · posted Dec 8 · summer
+- [Data Analytics Summer 2027 Internship - Atlanta, GA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) · posted Dec 5 · summer
+- [Valuations Advisory Summer 2027 Internship - Houston, TX](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Houston-TX/Valuations-Advisory-Summer-2027-Internship---Houston--TX_REQ530565) · posted Dec 5 · summer
+- [Leasing Summer 2027 Internship - Pittsburgh, PA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Pittsburgh-PA/Leasing-Summer-2027-Internship---Pittsburgh--PA_REQ539926) · posted Dec 5 · summer
+
+## KeyBank
+- [2027 Commercial Bank Rotational Analyst Program – Product, Risk & Operations Track](https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Cleveland-OH/XMLNAME-2027-Commercial-Bank-Rotational-Analyst-Program---Product--Risk---Operations-Track_R-41401) · posted Dec 18
 
 ## Kline Hill Partners
 - [Spring 2027 Intern](https://klinehill.bamboohr.com/careers/129) · first seen Dec 15 · off-cycle
@@ -253,11 +243,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Moelis & Co
 - [2027 Analyst, Investment Banking - Private Capital Advisory GP-led New York](https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/389-2027-Analyst-Investment-Banking-Private-Capital-Advisory-GP-led-New-York/en-GB) · first seen Dec 12
 - [2028 Summer Analyst, Investment Banking - Shareholder Advisory (Los Angeles)](https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/522-2028-Summer-Analyst-Investment-Banking-Shareholder-Advisory-Los-Angeles/en-GB) · first seen Dec 8 · summer
-
-## Moody's
-- [Data Services & Economics Summer Intern](https://careers.moodys.com/en/job/new-york/data-services-and-economics-summer-intern/49841/104728046720) · first seen Dec 17 · summer
-- [Data Services & Economics Summer Intern New York, United States Save for later](https://careers.moodys.com/en/search-jobs) · first seen Dec 17 · summer
-- [Data Services & Economics Summer Intern](https://careers.moodys.com/en/search-jobs) · first seen Dec 17 · summer
 
 ## Morgan Stanley
 - [2027 Investment Banking Full Time Analyst Program (Hong Kong)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21286-2027-Investment-Banking-Full-Time-Analyst-Program-Hong-Kong/en-GB) · first seen Dec 18 · Hong Kong
@@ -280,6 +265,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Summer 2027 E-Risk Cyber Underwriting Intern](https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777) · first seen Dec 15 · summer
 
 ## NERA
+- [Investment Sales Intern (6-Month Full Time Internship)](https://careers.marsh.com/global/en/job/R_376583) · posted Dec 18 · off-cycle · Hong Kong
 - [Dallas Sales Intern - Summer 2027](https://careers.marsh.com/global/en/job/R_375748) · posted Dec 14 · summer
 - [Houston Sales Intern - Summer 2027](https://careers.marsh.com/global/en/job/R_375749) · posted Dec 14 · summer
 - [Marsh Re: Risk Analyst - Atlanta - College Program 2027](https://careers.marsh.com/global/en/job/R_375706) · posted Dec 10
@@ -288,11 +274,11 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Health and Benefits Summer Intern- Louisville KY- College Program 2027](https://careers.marsh.com/global/en/job/R_372414) · posted Dec 7 · summer
 
 ## NVIDIA
-- [Arch Intern, CPU - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Arch-Intern--CPU---2027_JR2031028) · posted Dec 9 · summer · China
 - [DLA Arch Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/DLA-Arch-Intern---2027_JR2031037) · posted Dec 9 · summer · China
-- [Design Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Design-Verification-Intern---2027_JR2031097) · posted Dec 9 · summer · China
-- [Display Arch Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Display-Arch-Intern---2027_JR2031046) · posted Dec 9 · summer · China
+- [Arch Intern, CPU - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Arch-Intern--CPU---2027_JR2031028) · posted Dec 9 · summer · China
 - [PVA Arch Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/PVA-Arch-Intern---2027_JR2031080) · posted Dec 9 · summer · China
+- [Display Arch Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Display-Arch-Intern---2027_JR2031046) · posted Dec 9 · summer · China
+- [Design Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Design-Verification-Intern---2027_JR2031097) · posted Dec 9 · summer · China
 
 ## Old Mission
 - [ETF Sales Trader - 2027 Graduate Program (August Start)](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d) · posted Dec 7
@@ -301,11 +287,11 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Risk Summer Intern - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Atlanta---Lenox/Risk-Summer-Intern---College-Program-2027_R_368045-1) · posted Dec 18 · summer
 - [Marsh People and Investments- Investment Analyst- College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Boston---High-St/Marsh-People-and-Investments--Investment-Analyst--College-Program-2027_R_372875-1) · posted Dec 17
 - [Oliver Wyman Full-Time Consultant 2027 – US](https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/New-York---1166/Oliver-Wyman-Full-Time-Consultant-2027---US_R_353997-1) · posted Dec 16
-- [Dallas Sales Intern - Summer 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Dallas---13155-Noel/Dallas-Sales-Intern---Summer-2027_R_375748) · posted Dec 15 · summer
-- [Houston Sales Intern - Summer 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Houston---2929-Allen/Houston-Sales-Intern---Summer-2027_R_375749) · posted Dec 15 · summer
-- [Marsh Re: Risk Analyst - Atlanta - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Atlanta---Lenox/Marsh-Re--Risk-Analyst---Atlanta---College-Program-2027_R_375706) · posted Dec 11
-- [Pharmacy Financial Summer Intern - Chicago - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Chicago---155-Wacker/Pharmacy-Financial-Summer-Intern---Chicago---College-Program-2027_R_375267) · posted Dec 8 · summer
-- [Pharmacy Strategy Summer Intern - Chicago - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Chicago---155-Wacker/Pharmacy-Strategy-Summer-Intern---Chicago---College-Program-2027_R_375268) · posted Dec 8 · summer
+- [Houston Sales Intern - Summer 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Houston---2929-Allen/Houston-Sales-Intern---Summer-2027_R_375749) · posted Dec 14 · summer
+- [Dallas Sales Intern - Summer 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Dallas---13155-Noel/Dallas-Sales-Intern---Summer-2027_R_375748) · posted Dec 14 · summer
+- [Marsh Re: Risk Analyst - Atlanta - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Atlanta---Lenox/Marsh-Re--Risk-Analyst---Atlanta---College-Program-2027_R_375706) · posted Dec 10
+- [Pharmacy Financial Summer Intern - Chicago - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Chicago---155-Wacker/Pharmacy-Financial-Summer-Intern---Chicago---College-Program-2027_R_375267) · posted Dec 7 · summer
+- [Pharmacy Strategy Summer Intern - Chicago - College Program 2027](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Chicago---155-Wacker/Pharmacy-Strategy-Summer-Intern---Chicago---College-Program-2027_R_375268) · posted Dec 7 · summer
 
 ## Optiver
 - [QuantFocus: Performance Research (2027)](https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002) · posted Dec 4
@@ -344,7 +330,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Assurance Associate - Fall 2027](https://rsm.wd1.myworkdayjobs.com/en-US/RSMCareers/job/Jacksonville/Assurance-Associate---Fall-2027_JR118367) · posted Dec 10
 
 ## RWE
-- [Roscoe Wind Farm Internship, Spring 2027](https://jobs.rwe.com/RWE/job/Roscoe-Roscoe-Wind-Farm-Internship%2C-Spring-2027-TX-79545/1464811833/) · first seen Dec 15
 - [Operations Wind Engineering Intern, Summer 2027](https://jobs.rwe.com/RWE/job/Austin-Operations-Wind-Engineering-Intern%2C-Summer-2027-TX-78702/1464790033/) · first seen Dec 10 · summer
 - [US Power Market Modelling Analyst](https://jobs.rwe.com/RWE/job/Austin-US-Power-Market-Modelling-Analyst-TX-78701/1464827633/) · first seen Dec 10 · AI/energy infra
 
@@ -359,6 +344,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) · posted Dec 17 · summer
 
 ## Scotiabank
+- [Bilingual (Mandarin/Cantonese/English) Customer Care Advisor - February 2027](https://jobs.scotiabank.com/job/Scarborough-Bilingual-%28MandarinCantoneseEnglish%29-Customer-Care-Advisor-February-2027-ON/609116817/) · posted Dec 18
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607980617/) · posted Dec 18 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/609098617/) · posted Dec 17 · summer
 - [Summer Student](https://jobs.scotiabank.com/job/Summer-Student/609103417/) · posted Dec 17 · summer
@@ -380,11 +366,22 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [SOLIC 2028 Summer Internship](https://wd1.myworkdaysite.com/en-US/Solic_career_pathway/job/Chicago-IL/SOLIC-2028-Summer-Internship_R-100919) · posted Dec 9 · summer
 
 ## State Street
+- [State Street Product Team - Data Intelligence - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) · posted Dec 17 · summer
+- [Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) · posted Dec 17 · summer
+- [Full Stack Development Intern, Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) · posted Dec 17 · summer
 - [State Street Alpha - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/State-Street-Alpha---Summer-Internship-2027_R-802438) · posted Dec 16 · summer
+- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) · posted Dec 16 · summer
+- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238) · posted Dec 16 · summer
 - [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) · posted Dec 16 · summer
-- [State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324) · posted Dec 15 · summer
-- [State Street Enterprise Risk Management - Strategic Risk - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Strategic-Risk---Summer-Internship-2027_R-802124) · posted Dec 10 · summer
-- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) · posted Dec 8 · summer
+- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) · posted Dec 16 · summer
+- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) · posted Dec 16 · summer
+- [AI Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) · posted Dec 16 · summer
+- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) · posted Dec 16 · summer
+- [UX/UI Design Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/UX-UI-Design-Intern---Full-time-Internship--Jan---June-2027-_R-801275-1) · posted Dec 16 · summer
+- [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091) · posted Dec 16 · summer
+- [Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) · posted Dec 16 · summer
+- [Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) · posted Dec 16 · summer
+- [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) · posted Dec 7 · summer
 
 ## Susquehanna International Group
 - [Associate Linux/Windows Engineer - New Grad](https://careers-sig.icims.com/jobs/15677/associate-linux-windows-engineer---new-grad/job?in_iframe=1) · first seen Dec 10
@@ -394,6 +391,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 
 ## The Brattle Group
 - [Summer Energy Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764505005) · posted Dec 14 · summer
+
+## TIAA
+- [2027 Early Talent Internship: Actuarial Services](https://tiaa.wd1.myworkdayjobs.com/en-US/Search/job/New-York-NY---730-Third-Avenue/XMLNAME-2027-Early-Talent-Internship--Actuarial-Services_R260900220) · posted Dec 8 · summer
 
 ## Tidal Partners
 - [2028 Summer Analyst](https://tidalpartners.breezy.hr/p/38e815b1f710-2028-summer-analyst) · posted Dec 9 · summer
@@ -405,27 +405,27 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [BTIG: Research, Research Associate, Associate (Energy & Infrastructure)](https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/New-York-NY/BTIG--Research--Research-Associate--Associate--Energy---Infrastructure-_2026-0038180) · posted Dec 14 · AI/energy infra
 
 ## Uline
-- [Customer Service Internship - Year-Round](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Kenosha-WI/Customer-Service-Internship---Year-Round_R268645) · posted Dec 14 · off-cycle
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Allentown-PA/Outside-Sales-Internship---Summer-2027_R268387) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Chicago-IL/Outside-Sales-Internship---Summer-2027_R268643) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Columbus-OH/Outside-Sales-Internship---Summer-2027_R268640) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Fort-Lauderdale-FL/Outside-Sales-Internship---Summer-2027_R268515) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Fremont-CA/Outside-Sales-Internship---Summer-2027_R268488) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Hudson-WI/Outside-Sales-Internship---Summer-2027_R268376) · posted Dec 11 · summer
-- [Warehouse Management Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Kenosha-WI/Warehouse-Management-Internship---Summer-2027_R268641) · posted Dec 11 · summer
-- [Warehouse Management Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Lacey-WA/Warehouse-Management-Internship---Summer-2027_R268758) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Milwaukee-WI/Outside-Sales-Internship---Summer-2027_R268639) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/New-York-City-New-York/Outside-Sales-Internship---Summer-2027_R268386) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Novi-MI/Outside-Sales-Internship---Summer-2027_R268644) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Omaha-NE/Outside-Sales-Internship---Summer-2027_R268375) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Ontario-CA/Outside-Sales-Internship---Summer-2027_R268489) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Orlando-FL/Outside-Sales-Internship---Summer-2027_R268516) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Philadelphia-PA/Outside-Sales-Internship---Summer-2027_R268389) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Phoenix-AZ/Outside-Sales-Internship---Summer-2027_R268490) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pittsburgh-PA/Outside-Sales-Internship---Summer-2027_R268385) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Portland-OR/Outside-Sales-Internship---Summer-2027_R268759) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Seattle-WA/Outside-Sales-Internship---Summer-2027_R268760) · posted Dec 11 · summer
-- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Youngstown-OH/Outside-Sales-Internship---Summer-2027_R268384) · posted Dec 11 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Portland-OR/Outside-Sales-Internship---Summer-2027_R268759) · posted Dec 16 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Seattle-WA/Outside-Sales-Internship---Summer-2027_R268760) · posted Dec 16 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Chicago-IL/Outside-Sales-Internship---Summer-2027_R268643) · posted Dec 10 · summer
+- [Warehouse Management Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Lacey-WA/Warehouse-Management-Internship---Summer-2027_R268758) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Omaha-NE/Outside-Sales-Internship---Summer-2027_R268375) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Hudson-WI/Outside-Sales-Internship---Summer-2027_R268376) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Youngstown-OH/Outside-Sales-Internship---Summer-2027_R268384) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pittsburgh-PA/Outside-Sales-Internship---Summer-2027_R268385) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/New-York-City-New-York/Outside-Sales-Internship---Summer-2027_R268386) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Allentown-PA/Outside-Sales-Internship---Summer-2027_R268387) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Philadelphia-PA/Outside-Sales-Internship---Summer-2027_R268389) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Fremont-CA/Outside-Sales-Internship---Summer-2027_R268488) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Ontario-CA/Outside-Sales-Internship---Summer-2027_R268489) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Phoenix-AZ/Outside-Sales-Internship---Summer-2027_R268490) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Fort-Lauderdale-FL/Outside-Sales-Internship---Summer-2027_R268515) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Orlando-FL/Outside-Sales-Internship---Summer-2027_R268516) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Milwaukee-WI/Outside-Sales-Internship---Summer-2027_R268639) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Columbus-OH/Outside-Sales-Internship---Summer-2027_R268640) · posted Dec 10 · summer
+- [Outside Sales Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Novi-MI/Outside-Sales-Internship---Summer-2027_R268644) · posted Dec 10 · summer
+- [Warehouse Management Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Kenosha-WI/Warehouse-Management-Internship---Summer-2027_R268641) · posted Dec 10 · summer
+- [Digital Marketing Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Paid-Search-Internship---Summer-2027_R268243) · posted Dec 10 · summer
 
 ## Wells Fargo
 - [2027 Commercial Banking Early Career Development Program](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/IRVING-TX/XMLNAME-2027-Commercial-Banking-Early-Career-Development-Program_R-572756) · posted Dec 12
@@ -436,57 +436,51 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Withum
 - [2027 Investment Banking Summer Analyst](https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Los-Angeles/Investment-Banking-Summer-Internship_JR-100738) · posted Dec 10 · summer
 
-## Check these yourself: 193 firms the watcher can't read
+## Check these yourself: 174 firms the watcher can't read
 
 Their job sites didn't return postings on this check, so new roles there won't trigger an alert. Visit them directly.
 
 - **Abdiel Capital** · [careers site](https://abdielcapital.com/careers/) · job-site link is broken or moved
 - **Aberdeen Group** · [careers site](https://www.aberdeenplc.com/en-gb/careers/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Abrams Bison Investments** · [careers site](https://www.linkedin.com/company/abrams-bison-investments) · no job site in the config
-- **Advantage Capital** · [careers site](http://www.advantagecap.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **AES** · [careers site](https://www.aes.com/careers) · site blocks automated checks
+- **AES** · [careers site](https://www.aes.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Affinius Capital** · [careers site](https://affiniuscapital.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **AIA** · [careers site](https://aia.wd3.myworkdayjobs.com/external) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Aldrich** · [careers site](https://aldrichadvisors.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Aligned Data Centers** · [careers site](https://aligneddc.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **AllianceBernstein** · [careers site](https://www.alliancebernstein.com/corporate/en/careers/students.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Alvarez & Marsal** · [careers site](https://careers.alvarezandmarsal.com/) · site blocks automated checks
+- **American Express** · [careers site](https://www.americanexpress.com/en-us/careers/student-programs/uk/) · site timed out
 - **Apollo Global Management** · [careers site](https://www.apollo.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **ArcLight Capital Partners** · [careers site](https://www.arclight.com/careers) · job-site link is broken or moved
 - **Ardian** · [careers site](https://careers.ardian.com/en-GB) · site blocks automated checks
 - **Ares Management** · [careers site](https://www.ares.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Arevon Energy** · [careers site](https://arevonenergy.com/careers/) · site timed out
 - **Armanino** · [careers site](https://www.armanino.com/careers/) · site blocks automated checks
 - **Arrowstreet Capital** · [careers site](https://www.arrowstreetcapital.com/student-careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Asian Infrastructure Investment Bank** · [careers site](https://www.aiib.org/en/opportunities/career/job-vacancies/internship/index.html) · site timed out
 - **Avangrid** · [careers site](https://www.avangrid.com/careers) · site timed out
 - **Bain & Company** · [careers site](https://www.bain.com/careers/work-with-us/students/) · site blocks automated checks
 - **Bain Capital** · [careers site](https://www.baincapital.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Baird** · [careers site](https://bairdcareers.com/campus/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Baker Tilly** · [careers site](https://bakertilly.wd5.myworkdayjobs.com/BTCareers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Barclays** · [careers site](https://search.jobs.barclays/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Barings** · [careers site](https://www.barings.com/en-gb/guest/about/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Berkeley Research Group** · [careers site](https://www.thinkbrg.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Bessemer Venture Partners** · [careers site](https://www.bvp.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **BGM** · [careers site](https://www.bgm.co.uk/careers/overview) · job-site link is broken or moved
 - **Blackstone** · [careers site](https://www.blackstone.com/careers/students/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Blue Owl Capital** · [careers site](https://www.blueowl.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **bp** · [careers site](https://careers.bp.com/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Blue Owl Capital** · [careers site](https://www.blueowl.com/careers) · site blocks automated checks
+- **BMO Capital Markets** · [careers site](https://jobs.bmo.com/ca/en/campus) · no postings found (the page may load jobs in a way the watcher can't read)
 - **BRG** · [careers site](https://www.thinkbrg.com/careers/global-careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Bridgepoint Investment Banking** · [careers site](https://www.bridgepointgroup.com/about-us/joining-the-team) · site blocks automated checks
-- **Brio Real Estate** · [careers site](https://www.briore.com/careers) · site blocks automated checks
+- **Brio Real Estate** · [careers site](https://www.briore.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Brookfield** · [careers site](https://www.brookfield.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **BST** · [careers site](https://www.bstco.com/your-bst-career) · no postings found (the page may load jobs in a way the watcher can't read)
 - **BTG Pactual** · [careers site](https://btgpactual.eu/en/careers) · site blocks automated checks
 - **Caldwell Bray Securities** · no link in the config · no job site in the config
 - **Campbell Lutyens** · [careers site](https://www.campbell-lutyens.com/careers/graduate-programme/) · site couldn't be reached securely
 - **Capital Group** · [careers site](https://www.capitalgroup.com/corporate/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Capital One** · [careers site](https://www.capitalonecareers.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Capstone Partners** · [careers site](https://www.capstonepartners.com/about/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Carr, Riggs & Ingram** · [careers site](https://www.criadv.com/careers) · site blocks automated checks
 - **Cascadia Capital** · [careers site](https://www.cascadiacapital.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Castleton Commodities International** · [careers site](https://www.cci.com/careers/students/) · job system refused the request
-- **CBRE** · [careers site](https://www.cbre.co.uk/careers/students-and-graduates) · site blocks automated checks
-- **Ccaventus** · [careers site](https://www.arenaco.com/) · site blocks automated checks
-- **CCK Strategies** · [careers site](https://cckcpa.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Castleton Commodities International** · [careers site](https://www.cci.com/careers/students/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **CF Private Equity** · [careers site](https://www.cfprivateequity.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Chartwell Financial Advisory** · [careers site](https://chartwellfa.com/about/careers/open-positions) · job-site link is broken or moved
 - **Chimera Securities** · [careers site](https://www.chimerasecurities.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -496,17 +490,17 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Citi** · [careers site](https://careers.citigroup.com/students-and-graduates/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Citrin Cooperman** · [careers site](https://www.citrincooperman.com/Join-Us) · site blocks automated checks
 - **Clearway Energy** · [careers site](https://www.clearwayenergy.com/careers/) · job-site link is broken or moved
-- **CliftonLarsonAllen** · [careers site](https://www.claconnect.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **CNO Financial Group** · [careers site](https://careers.cnoinc.com/career-areas) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Columbia Threadneedle Investments** · [careers site](https://www.columbiathreadneedle.co.uk/en/intm/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Cohen & Company** · [careers site](https://www.cohenco.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Connor Group** · [careers site](https://www.connorgp.com/career/students-and-interns) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Constellation Energy** · [careers site](https://www.constellationenergy.com/careers.html) · job-site link is broken or moved
 - **Copenhagen Infrastructure Partners** · [careers site](https://cip.com/careers/) · job-site link is broken or moved
 - **Corient** · [careers site](https://corient.com/us/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Cornerstone Research** · [careers site](https://www.cornerstone.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Crowe** · [careers site](https://www.crowe.com/uk/careers/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Dodge & Cox** · [careers site](https://www.dodgeandcox.com/individual-investor/us/en/careers/overview.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Energy Capital Partners** · [careers site](https://www.ecpgp.com/careers) · site blocks automated checks
-- **Ensis Partners** · [careers site](https://ensispartners.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Ensis Partners** · [careers site](https://ensispartners.com/) · site couldn't be reached securely
 - **Enterprise Mobility** · [careers site](https://www.enterprisemobility.com/en/careers.html) · site blocks automated checks
 - **Enverus** · [careers site](https://www.enverus.com/careers/) · site blocks automated checks
 - **EQT** · [careers site](https://eqtgroup.com/careers) · job-site link is broken or moved
@@ -522,34 +516,29 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Geffen Mesher** · [careers site](https://gmco.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Global Atlantic** · [careers site](https://www.globalatlantic.com/careers) · job-site link is broken or moved
 - **Greenbacker** · [careers site](https://greenbacker.com/careers) · job-site link is broken or moved
-- **Greenhill** · [careers site](https://greenhill.freshminds.co.uk/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Greenhill** · [careers site](https://greenhill.freshminds.co.uk/) · site blocks automated checks
 - **Greystar** · [careers site](https://jobs.greystar.com/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Greystone** · [careers site](https://www.greystone.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **GTCR** · [careers site](https://www.gtcr.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **GTS** · [careers site](https://gtsx.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Guggenheim Partners** · [careers site](https://www.guggenheimpartners.com/firm/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Guidehouse** · [careers site](https://guidehouse.com/careers/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Gunvor** · [careers site](https://gunvorgroup.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Halvorsen Capital Partners** · no link in the config · no job site in the config
 - **Hamilton Lane** · [careers site](https://www.hamiltonlane.com/en-us/careers/entry-level-programs) · job-site link is broken or moved
 - **HarbourVest** · [careers site](https://www.harbourvest.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Harris Williams** · [careers site](https://www.harriswilliams.com/careers) · site blocks automated checks
+- **Harris Williams** · [careers site](https://www.harriswilliams.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Hong Kong Exchanges and Clearing** · [careers site](https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Houlihan Lokey** · [careers site](https://hl.com/about-us/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Howden** · [careers site](https://www.howdengroup.com/uk-en/culture-and-careers) · site blocks automated checks
+- **Howden** · [careers site](https://www.howdengroup.com/uk-en/culture-and-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Huatai International** · [careers site](https://htsc.wd102.myworkdayjobs.com/Huatai_Careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Huron** · [careers site](https://www.huronconsultinggroup.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **I Squared Capital** · [careers site](https://isquaredcapital.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **ING** · [careers site](https://careers.ing.com/en/global/careers.htm) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Huntington National Bank** · [careers site](https://www.huntington.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **I Squared Capital** · [careers site](https://isquaredcapital.com/careers/) · job-site link is broken or moved
 - **Insight Partners** · [careers site](https://www.insightpartners.com/join-our-team/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Invenergy** · [careers site](https://invenergy.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Invesco** · [careers site](https://careers.invesco.com/emea/) · site blocks automated checks
 - **J.P. Morgan** · [careers site](https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates) · no postings found (the page may load jobs in a way the watcher can't read)
-- **KeyBank** · [careers site](https://www.key.com/about/careers/students-graduates.html) · no postings found (the page may load jobs in a way the watcher can't read)
+- **JLL** · [careers site](https://www.jll.com/en-uk/careers/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Leerink Partners** · [careers site](https://www.leerink.com/firm/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Lloyds Banking Group** · [careers site](https://www.lloydsbankinggrouptalent.com/early-careers-hub/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Long Ridge** · [careers site](https://long-ridge.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Lord Abbett** · [careers site](https://www.lordabbett.com/en-us/financial-advisor/about-us/careers/early-careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **M&T Bank** · [careers site](https://www.mtb.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **M31 Capital** · [careers site](https://m31.capital/academy) · job-site link is broken or moved
 - **Macquarie Group** · [careers site](https://www.macquarie.com/de/en/careers/graduates-and-interns.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Manulife** · [careers site](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -563,54 +552,48 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Natixis** · [careers site](https://recrutement.natixis.com/en) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Neuberger Berman** · [careers site](https://www.nb.com/who-we-are/careers) · site blocks automated checks
 - **Newmark** · [careers site](https://www.nmrk.com/careers) · site blocks automated checks
-- **Northborne Partners** · [careers site](https://northborne.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Northgate Advisory Group** · no link in the config · no job site in the config
-- **NVIDIA** · [careers site](https://www.nvidia.com/en-us/about-nvidia/careers/) · site blocks automated checks
 - **Oak Hill Advisors** · [careers site](https://careers-oakhilladvisors.icims.com/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Oaktree Capital Management** · [careers site](https://www.oaktreecapital.com/careers) · site blocks automated checks
-- **Oliver Wyman** · [careers site](https://www.oliverwyman.com/uk-ireland/careers/recruiting-events-uk-and-ireland.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **OTPP** · [careers site](https://www.otpp.com/en-ca/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Oaktree Capital Management** · [careers site](https://www.oaktreecapital.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **OMERS** · [careers site](https://www.omers.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **OTPP** · [careers site](https://www.otpp.com/en-ca/careers/) · site blocks automated checks
+- **Oxford Properties Group** · [careers site](https://www.oxfordproperties.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Pattern Energy** · [careers site](https://patternenergy.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PEAK6** · [careers site](https://www.peak6.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Performance Trust Capital Partners** · [careers site](https://www.performancetrust.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Perkins & Co** · [careers site](https://perkinsaccounting.com/careers) · site blocks automated checks
+- **Perkins & Co** · [careers site](https://perkinsaccounting.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PGIM** · [careers site](https://www.pgim.com/gb/en/institutional/about/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Phillips Edison & Company** · [careers site](https://peco-uk.com/pages/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **PIMCO** · [careers site](https://www.pimco.co.uk/en-gb/our-firm/careers/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Pinion** · [careers site](https://careers.pinionglobal.com/campus) · site timed out
 - **Piper Sandler** · [careers site](https://www.pipersandler.com/careers/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PJT Partners** · [careers site](https://pjtpartners.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PMCF Investment Banking** · [careers site](https://pmcf.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **PNC** · [careers site](https://careers.pnc.com/global/en/students) · site blocks automated checks
+- **PNC** · [careers site](https://careers.pnc.com/global/en/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Protiviti** · [careers site](https://www.protiviti.com/uk-en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **PSG Equity** · [careers site](https://careers.psgequity.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Prudential plc** · [careers site](https://prudential.wd3.myworkdayjobs.com/prudential) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PSP Investments** · [careers site](https://www.investpsp.com/en/work/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **PSRS/PEERS** · [careers site](https://www.psrs-peers.org/About-Us/Careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **PwC** · [careers site](https://www.pwc.co.uk/careers/early-careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
+- **PwC** · [careers site](https://www.pwc.co.uk/careers/early-careers.html) · site blocks automated checks
 - **QTS Data Centers** · [careers site](https://qtsdatacenters.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Rabobank** · [careers site](https://www.rabobank.co.uk/about-us/careers) · site blocks automated checks
 - **Raymond James** · [careers site](https://www.raymondjames.com/careers/students-and-recent-grads) · no postings found (the page may load jobs in a way the watcher can't read)
 - **RBC Capital Markets** · [careers site](https://www.rbccm.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Regions Bank** · [careers site](https://careers.regions.com/us/en/interns-and-graduates) · no postings found (the page may load jobs in a way the watcher can't read)
-- **RMI (Rocky Mountain Institute)** · [careers site](https://rmi.org/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Rockefeller Capital Management** · [careers site](https://www.rockco.com/about-rcm/working-at-rockefeller/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **RSM US** · [careers site](https://rsmus.com/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Rystad Energy** · [careers site](https://www.rystadenergy.com/career) · site blocks automated checks
 - **Santander** · [careers site](https://www.santander.com/en/careers/where-you-want-to-create-an-impact/corporate---investment-banking) · no postings found (the page may load jobs in a way the watcher can't read)
 - **SBF Advisors** · [careers site](https://sbfadvisors.com/careers/) · site couldn't be reached securely
-- **ScottMadden** · [careers site](https://www.scottmadden.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Sculptor Capital Management** · [careers site](https://www.sculptor.com/careers/internships) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Sensiba** · [careers site](https://sensiba.com/careers/student-opportunities) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Shell** · [careers site](https://www.shell.com/careers/about-careers-at-shell/early-careers.html) · site blocks automated checks
+- **Shell** · [careers site](https://www.shell.com/careers/about-careers-at-shell/early-careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Sixth Street** · [careers site](https://sixthstreet.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **SOLIC Capital Advisors** · [careers site](https://www.soliccapital.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **SouthState Bank** · [careers site](https://careers.southstatebank.com/us/en/home) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Sower Investment Partners** · [careers site](https://sower.com/) · site blocks automated checks
 - **STACK Infrastructure** · [careers site](https://www.stackinfra.com/careers/) · job-site link is broken or moved
 - **State Farm** · [careers site](https://jobs.statefarm.com/main) · site timed out
-- **State Street** · [careers site](https://careers.statestreet.com/global/en/state-street-early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Stifel** · [careers site](https://www.stifel.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Stonepeak** · [careers site](https://stonepeak.com/careers) · job-site link is broken or moved
-- **Stout** · [careers site](https://www.stout.com/en/careers) · site blocks automated checks
+- **Stout** · [careers site](https://www.stout.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Susquehanna International Group** · [careers site](https://sig.com/careers/interns-co-ops/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **T. Rowe Price** · [careers site](https://www.troweprice.com/en/us/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **TCW** · [careers site](https://www.tcw.com/our-firm/careers/internship-recruitment) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -619,17 +602,15 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Tessaro Quant Research** · no link in the config · no job site in the config
 - **Texas Capital Bank** · [careers site](https://www.texascapitalbank.com/who-we-are/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **The Carlyle Group** · [careers site](https://www.carlyle.com/careers) · site blocks automated checks
-- **The McLean Group** · [careers site](https://mcleanllc.com/jobs) · site blocks automated checks
+- **TIAA** · [careers site](https://careers.tiaa.org/earlytalent) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Truist** · [careers site](https://careers.truist.com/us/en) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Turn/River Capital** · [careers site](https://turnriver.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Two Sigma** · [careers site](https://www.twosigma.com/careers/internships/) · job-site link is broken or moved
 - **U.S. Bank** · [careers site](https://careers.usbank.com/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Uline** · [careers site](https://www.uline.jobs/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **University Partners** · [careers site](https://www.universitypartners.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Vanguard** · [careers site](https://www.vanguardjobs.com/students-and-recent-graduates/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Vantage Data Centers** · [careers site](https://vantage-dc.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Vista Equity Partners** · [careers site](https://www.vistaequitypartners.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Vistra** · [careers site](https://www.vistracorp.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Wellington Management** · [careers site](https://wellington.wd5.myworkdayjobs.com/External) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Wells Fargo** · [careers site](https://www.wellsfargojobs.com/en/university-programs/undergraduate-programs/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Wesleyan University** · [careers site](https://www.wesleyan.edu/about/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Withum** · [careers site](https://www.withum.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
