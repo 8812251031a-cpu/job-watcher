@@ -1,1 +1,1 @@
-Last run 2026-12-20 10:06 UTC. 316/492 firms readable. 4 new matches this run. Took 411s.
+Last run 2026-12-20 15:44 UTC. 308/492 firms readable. 2 new matches this run. Took 424s.
