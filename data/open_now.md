@@ -1,4 +1,4 @@
-# Open right now: 252 postings at 55 firms
+# Open right now: 257 postings at 57 firms
 
 Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analyst programs (tagged summer), off-cycle and seasonal internships (tagged off-cycle), plus early-career analyst and associate roles in AI, data centers, power and energy transition (tagged AI/energy infra), in the US, mainland China or Hong Kong (postings with no location listed are included), posted in the last 14 days. Postings in Hong Kong and mainland China are tagged with the place, and there graduate, trainee and campus schemes and internships with no season in the title count too. Postings with no posting date count from the day the watcher first saw them. Insight weeks, MBA and first-year programs and senior roles are left out. Refreshed on every check.
 
@@ -10,7 +10,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Marketing Summer Intern](https://aresmgmt.wd1.myworkdayjobs.com/en-US/External/job/New-York-NY/XMLNAME-2027-Marketing-Summer-Intern_R8949) · first seen Dec 23 · summer
 
 ## Baker Tilly
-- [Summer 2027 Legal Intern](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Summer-2027-Legal-Intern_JR109504) · posted Dec 19 · summer
+- [Summer 2027 Legal Intern](https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/USA-IL-Chicago-800-W-Fulton/Summer-2027-Legal-Intern_JR109504) · posted Dec 18 · summer
 
 ## BDO Global
 - [Tax Associate, Transfer Pricing - Summer 2027 (Cleveland)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/13710) · posted Dec 18 · summer
@@ -23,25 +23,26 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Tax Intern, Core Tax Services - Summer 2028 (Woodbridge)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15064) · posted Dec 14 · summer
 
 ## BRG
-- [Corporate Finance, Transaction Advisory - 2027 Intern](https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Houston-TX/Corporate-Finance--Transaction-Advisory---2027-Intern_JR101316) · posted Dec 16 · summer
+- [Corporate Finance, Transaction Advisory - 2027 Intern](https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Houston-TX/Corporate-Finance--Transaction-Advisory---2027-Intern_JR101316) · posted Dec 15 · summer
 
 ## Capital One
-- [Associate- Students & Grads Analyst Program Operations](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1) · posted Dec 19
+- [Associate- Students & Grads Analyst Program Operations](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1) · posted Dec 18
 
 ## Capstone
 - [2027 - Software Engineer, Digital Transformation](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002) · posted Dec 23
 
 ## Capstone Partners
 - [2027 Finance Rotation Analyst - Commercial FP&A](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Columbus-OH/Finance-Rotation-Analyst_R0074952) · posted Dec 22
-- [July 2027 Corporate Banking Analyst- Institutional Government & Nonprofit (IGNP)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 18
+- [Customer Experience Banker- Summerville SC](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Summerville-SC/Customer-Experience-Banker--Summerville-SC_R0078789) · posted Dec 22 · summer
+- [July 2027 Corporate Banking Analyst](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 15
 
 ## Citizens Financial Group
 - [Investment Banking Associate II – Digital Infrastructure](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50705) · posted Dec 23 · AI/energy infra
 - [Wealth Infrastructure Specialist – Business Analyst](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50680) · posted Dec 17 · AI/energy infra
 
 ## Cohen & Company
-- [Assurance Intern, Summer 2028](https://cohenco.wd108.myworkdayjobs.com/en-US/CC/job/Youngstown-OH/Assurance-Intern--Summer-2028_JR100290-1) · posted Dec 17 · summer
-- [Tax Intern, Summer 2028](https://cohenco.wd108.myworkdayjobs.com/en-US/CC/job/Youngstown-OH/Tax-Intern--Summer-2028_JR100288-1) · posted Dec 17 · summer
+- [Assurance Intern, Summer 2028](https://cohenco.wd108.myworkdayjobs.com/en-US/CC/job/Youngstown-OH/Assurance-Intern--Summer-2028_JR100290-1) · posted Dec 16 · summer
+- [Tax Intern, Summer 2028](https://cohenco.wd108.myworkdayjobs.com/en-US/CC/job/Youngstown-OH/Tax-Intern--Summer-2028_JR100288-1) · posted Dec 16 · summer
 
 ## CohnReznick
 - [Legal Department Summer 2027 Internship - Parsippany, NJ](https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/10327-Legal-Department-Summer-2027-Internship-Parsippany-NJ/en-GB) · first seen Dec 17 · summer
@@ -70,6 +71,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [Associate Audit Summer 2027 | Houston](https://forvis.avature.net/campuscareers/JobDetail/Houston-Texas-United-States-Associate-Audit-Summer-2027-Houston/12564) · first seen Dec 15 · summer
 
 ## Goldman Sachs
+- [Asset & Wealth Management, Marketing, Digital Experience Designer, Associate - New York - 2027 (Associate)](https://higher.gs.com/roles/180433) · first seen Dec 27
 - [2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191829) · first seen Dec 18 · summer
 - [2027 | Americas | Returnship Program | Dallas | Asset & Wealth Management | Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191788) · first seen Dec 18 · summer
 - [2027 | Americas | Returnship Program | Dallas | Compliance | Seasonal Intern (Seasonal)](https://higher.gs.com/roles/191789) · first seen Dec 18 · summer
@@ -98,7 +100,6 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 | Americas | West Palm Beach | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/181628) · first seen Dec 15 · summer
 - [2027 | Americas | New York City Area | The Core Quantitative Strats | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/171533) · first seen Dec 15 · summer
 - [2027 | Americas | New York City Area | Engineering | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/171564) · first seen Dec 15 · summer
-- [2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship (Seasonal)](https://higher.gs.com/roles/190268) · first seen Dec 15 · off-cycle · China
 - [2027 | Americas | Wilmington | Wealth Management, Tax and Trust Services | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/155814) · first seen Dec 15 · summer
 - [2027 | Americas | Dallas Metro Area | Internal Audit, Technology Audit | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/170724) · first seen Dec 15 · summer
 - [2027 | Americas | Salt Lake City | Controllers | Summer Analyst (Summer Analyst)](https://higher.gs.com/roles/164004) · first seen Dec 15 · summer
@@ -114,6 +115,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 | Americas | New York City Area | Engineering | New Analyst (Analyst)](https://higher.gs.com/roles/171569) · first seen Dec 15
 - [2027 | Americas | Salt Lake City | Engineering | New Analyst (Analyst)](https://higher.gs.com/roles/171570) · first seen Dec 15
 - [2027 | Americas | Dallas Metro Area | Engineering | New Analyst (Analyst)](https://higher.gs.com/roles/171568) · first seen Dec 15
+- [2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship (Seasonal)](https://higher.gs.com/roles/190268) · first seen Dec 15 · off-cycle · China
 - [2027 | APEJ | Beijing | Investment Banking | Off-Cycle Internship (Seasonal)](https://higher.gs.com/roles/188852) · first seen Dec 15 · off-cycle · China
 - [2027 | APEJ | Hong Kong | Global Investment Research, Macro Research, Economics | Seasonal / Off-cycle Internship (Seasonal)](https://higher.gs.com/roles/180086) · first seen Dec 15 · off-cycle · Hong Kong
 - [2026 | APEJ | Hong Kong | Global Investment Research, Macro, Portfolio Strategy | Seasonal / Off-cycle Internship (Seasonal)](https://higher.gs.com/roles/183898) · first seen Dec 15 · off-cycle · Hong Kong
@@ -137,7 +139,7 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 
 ## Huntington National Bank
 - [2027 Finance Rotation Analyst - Commercial FP&A](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Columbus-OH/Finance-Rotation-Analyst_R0074952) · posted Dec 21
-- [July 2027 Corporate Banking Analyst](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 16
+- [July 2027 Corporate Banking Analyst- Institutional Government & Nonprofit (IGNP)](https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Cincinnati-OH/July-2027-Corporate-Banking-Analyst_R0074820) · posted Dec 17
 
 ## Huron
 - [Pharmacy Consulting Associate Intern 2027](https://huron.wd1.myworkdayjobs.com/en-US/huroncareers/job/Chicago---550-Van-Buren/Pharmacy-Consulting-Associate-Intern-2027_JR-0017495) · posted Dec 17 · summer
@@ -149,30 +151,34 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2027 Summer Internship - Renewable Development](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergyllc/job/Chicago-IL/XMLNAME-2027-Summer-Internship---Renewable-Development_R11825) · posted Dec 15 · summer
 - [2027 Summer Internship - Renewable Development](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/XMLNAME-2027-Summer-Internship---Renewable-Development_R11825-1) · posted Dec 14 · summer
 
+## ITW
+- [Strategic Market Analyst Graduate Intern - Summer 2027](https://careers.itw.com/us/en/job/JR11645) · posted Dec 21 · summer
+- [Accounting Intern - Summer of 2027](https://careers.itw.com/us/en/job/JR11718) · posted Dec 16 · summer
+
 ## J.P. Morgan
+- [Full Time Associate Banker, Ramona Branch, Ramona, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817646) · posted Dec 23
+- [Associate Banker - Media, Communications & Digital Infrastructure – Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819236) · posted Dec 23 · AI/energy infra
+- [Asset Management - Infrastructure Investments - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819333) · posted Dec 23 · AI/energy infra
 - [Data Center Operations, Technology Support, Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819730) · posted Dec 23 · AI/energy infra · China
-- [2027 Market Sales Analyst Internship – Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811687) · posted Dec 17 · summer
-- [2027 Market Risk Management Internship - Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859) · posted Dec 17 · summer
-- [2027 Corporate Tax Internship - Emerging Talent Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812023) · posted Dec 13 · summer
 
 ## Jefferies
 - [2027 Corporate Technology Summer Internship – New York and Jersey City](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1991-2027-Corporate-Technology-Summer-Internship-New-York-and-Jersey-City/en-GB) · first seen Dec 22 · summer
 - [2027 Technology Associate – New York, IB CRM & Analytics](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2071-2027-Technology-Associate-New-York-IB-CRM-Analytics/en-GB) · first seen Dec 17
 
 ## JLL
-- [Engineering Summer 2027 Internship - Brooklyn, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040) · posted Dec 25 · summer
 - [Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1) · posted Dec 25 · summer
+- [Engineering Summer 2027 Internship - Brooklyn, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040) · posted Dec 25 · summer
 - [PDS/FM Summer 2027 Internship - Charlotte, NC](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Charlotte-NC/PDS-FM-Summer-2027-Internship---Charlotte--NC_REQ556635) · posted Dec 24 · summer
-- [Building Surveying Intern - Birmingham (July 2027 Start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Birmingham-GBR/Building-Surveying-Intern---Birmingham--July-2027-Start-_REQ535027) · posted Dec 24 · summer
-- [Project Management Summer 2027 Internship - Cincinnati, OH](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Cincinnati-OH/Project-Management-Summer-2027-Internship---Cincinnati--OH_REQ556398) · posted Dec 23 · summer
-- [Project Management Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844) · posted Dec 23 · summer
-- [Project & Development Services (PDS) Intern Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Project---Development-Services--PDS--Intern--Summer-2027-Internship----Richmond--VA_REQ556400) · posted Dec 23 · summer
-- [HSSE Summer 2027 Internship - Charlotte, NC](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Charlotte-NC/HSSE-Summer-2027-Internship---Charlotte--NC_REQ556648) · posted Dec 23 · summer
-- [Retail FM Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Retail-FM-Summer-2027-Internship---Richmond--VA_REQ556405) · posted Dec 23 · summer
-- [Communications Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/Communications-Summer-2027-Internship---New-York--NY_REQ555042) · posted Dec 23 · summer
-- [Supply Chain Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Supply-Chain-Summer-2027-Internship---Richmond--VA_REQ556403) · posted Dec 22 · summer
-- [PDS Summer 2027 Internship - Stamford, CT](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Stamford-CT/PDS-Summer-2027-Internship---Hartford--CT_REQ549743) · posted Dec 22 · summer
-- [Sustainability Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Sustainability-Summer-2027-Internship---Richmond--VA_REQ556402) · posted Dec 22 · summer
+- [HSSE Summer 2027 Internship - Charlotte, NC](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Charlotte-NC/HSSE-Summer-2027-Internship---Charlotte--NC_REQ556648) · posted Dec 22 · summer
+- [Project Management Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844) · posted Dec 22 · summer
+- [Project Management Summer 2027 Internship - Cincinnati, OH](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Cincinnati-OH/Project-Management-Summer-2027-Internship---Cincinnati--OH_REQ556398) · posted Dec 22 · summer
+- [Communications Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/New-York-NY/Communications-Summer-2027-Internship---New-York--NY_REQ555042) · posted Dec 22 · summer
+- [Project & Development Services (PDS) Intern Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Project---Development-Services--PDS--Intern--Summer-2027-Internship----Richmond--VA_REQ556400) · posted Dec 22 · summer
+- [Retail FM Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Retail-FM-Summer-2027-Internship---Richmond--VA_REQ556405) · posted Dec 22 · summer
+- [Supply Chain Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Supply-Chain-Summer-2027-Internship---Richmond--VA_REQ556403) · posted Dec 21 · summer
+- [Sustainability Summer 2027 Internship - Richmond, VA](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Richmond-VA/Sustainability-Summer-2027-Internship---Richmond--VA_REQ556402) · posted Dec 21 · summer
+- [PDS Summer 2027 Internship - Stamford, CT](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Stamford-CT/PDS-Summer-2027-Internship---Hartford--CT_REQ549743) · posted Dec 21 · summer
+- [PDS Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chicago-IL/PDS-Summer-2027-Internship---Chicago--IL_REQ550058) · posted Dec 18 · summer
 - [Quantity Surveying Graduate - Birmingham (September 2027 Start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Birmingham-GBR/Quantity-Surveying-Graduate---Birmingham--September-2027-Start-_REQ551874) · posted Dec 16
 - [Commercial Surveying Graduate - Cardiff (September 2027 start)](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Cardiff-GBR/Commercial-Surveying-Graduate---Cardiff--September-2027-start-_REQ527310) · posted Dec 16
 - [Hotels and Hospitality Summer 2027 Internship - Miami, FL](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Miami-FL/Hotels-and-Hospitality-Summer-2027-Internship---Miami--FL_REQ542763) · posted Dec 15 · summer
@@ -240,6 +246,9 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## PEAK6
 - [Trading Bootcamp Micro-Internship - Summer 2027](https://peak6group.wd1.myworkdayjobs.com/en-US/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1) · posted Dec 17 · summer
 
+## PGIM
+- [PGIM - Investment Analyst Program, Portfolio Analysis Group](https://pru.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2) · posted Dec 24
+
 ## PJT Partners
 - [2028 Summer Analyst - PJT Camberview (New York)](https://pjtpartners.wd1.myworkdayjobs.com/en-US/Students/job/New-York/XMLNAME-2028-Summer-Analyst---PJT-Camberview--New-York-_R0003630) · first seen Dec 18 · summer
 - [2028 Summer Analyst – Park Hill Real Estate](https://pjtpartners.wd1.myworkdayjobs.com/en-US/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632) · first seen Dec 18 · summer
@@ -248,8 +257,8 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 - [2028 Summer Analyst - PJT Camberview (San Francisco)](https://pjtpartners.wd1.myworkdayjobs.com/en-US/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---PJT-Camberview--San-Francisco-_R0003631) · first seen Dec 18 · summer
 
 ## PMCF Investment Banking
-- [2027 Realpoint Project Analyst Intern](https://plantemoran.wd1.myworkdayjobs.com/en-US/pmexternalcareers/job/Southfield/XMLNAME-2027-Realpoint-Project-Analyst-Intern_JR-03158) · posted Dec 18 · summer
-- [2027 Audit or Tax Entry Level Staff - East Lansing & Flint Offices](https://plantemoran.wd1.myworkdayjobs.com/en-US/pmexternalcareers/job/East-Lansing/XMLNAME-2027-Audit-or-Tax-Entry-Level-Staff_JR-00429) · posted Dec 17
+- [2027 Realpoint Project Analyst Intern](https://plantemoran.wd1.myworkdayjobs.com/en-US/pmexternalcareers/job/Southfield/XMLNAME-2027-Realpoint-Project-Analyst-Intern_JR-03158) · posted Dec 17 · summer
+- [2027 Audit or Tax Entry Level Staff - East Lansing & Flint Offices](https://plantemoran.wd1.myworkdayjobs.com/en-US/pmexternalcareers/job/East-Lansing/XMLNAME-2027-Audit-or-Tax-Entry-Level-Staff_JR-00429) · posted Dec 16
 
 ## Point72
 - [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) · posted Dec 24 · off-cycle · Hong Kong
@@ -364,13 +373,14 @@ Titles with 2027 or a full-time analyst sign, summer 2027 and summer 2028 analys
 ## Wells Fargo
 - [Personal Banker Summerville Main](https://wd1.myworkdaysite.com/en-US/WellsFargoJobs/job/SUMMERVILLE-SC/Personal-Banker-Summerville-Main_R-591727) · posted Dec 25 · summer
 
-## Check these yourself: 182 firms the watcher can't read
+## Check these yourself: 184 firms the watcher can't read
 
 Their job sites didn't return postings on this check, so new roles there won't trigger an alert. Visit them directly.
 
 - **Abdiel Capital** · [careers site](https://abdielcapital.com/careers/) · job-site link is broken or moved
 - **Aberdeen Group** · [careers site](https://www.aberdeenplc.com/en-gb/careers/early-careers) · site blocks automated checks
 - **Abrams Bison Investments** · [careers site](https://www.linkedin.com/company/abrams-bison-investments) · no job site in the config
+- **AES** · [careers site](https://www.aes.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Affinius Capital** · [careers site](https://affiniuscapital.com/careers/) · site couldn't be reached securely
 - **AIA** · [careers site](https://aia.wd3.myworkdayjobs.com/external) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Aldrich** · [careers site](https://aldrichadvisors.com/) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -380,34 +390,33 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Apollo Global Management** · [careers site](https://www.apollo.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **ArcLight Capital Partners** · [careers site](https://www.arclight.com/careers) · job-site link is broken or moved
 - **Ardian** · [careers site](https://careers.ardian.com/en-GB) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Ares Management** · [careers site](https://www.ares.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Ares Management** · [careers site](https://www.ares.com/careers) · site blocks automated checks
 - **Armanino** · [careers site](https://www.armanino.com/careers/) · site blocks automated checks
 - **Arrowstreet Capital** · [careers site](https://www.arrowstreetcapital.com/student-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Avangrid** · [careers site](https://www.avangrid.com/careers) · site timed out
 - **Bain & Company** · [careers site](https://www.bain.com/careers/work-with-us/students/) · site blocks automated checks
 - **Bain Capital** · [careers site](https://www.baincapital.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Baird** · [careers site](https://bairdcareers.com/campus/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Baker Tilly** · [careers site](https://bakertilly.wd5.myworkdayjobs.com/BTCareers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Barclays** · [careers site](https://search.jobs.barclays/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Barings** · [careers site](https://www.barings.com/en-gb/guest/about/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Bennett Thrasher** · [careers site](https://www.btcpa.net/careers) · site blocks automated checks
-- **Berkeley Research Group** · [careers site](https://www.thinkbrg.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Berkeley Research Group** · [careers site](https://www.thinkbrg.com/careers/) · site blocks automated checks
 - **Bessemer Venture Partners** · [careers site](https://www.bvp.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **BGM** · [careers site](https://www.bgm.co.uk/careers/overview) · job-site link is broken or moved
 - **Blackstone** · [careers site](https://www.blackstone.com/careers/students/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Blue Owl Capital** · [careers site](https://www.blueowl.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **BMO Capital Markets** · [careers site](https://jobs.bmo.com/ca/en/campus) · no postings found (the page may load jobs in a way the watcher can't read)
-- **bp** · [careers site](https://careers.bp.com/early-careers) · site blocks automated checks
+- **bp** · [careers site](https://careers.bp.com/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **BRG** · [careers site](https://www.thinkbrg.com/careers/global-careers/) · site blocks automated checks
 - **Brio Real Estate** · [careers site](https://www.briore.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Brookfield** · [careers site](https://www.brookfield.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **BTG Pactual** · [careers site](https://btgpactual.eu/en/careers) · site blocks automated checks
 - **Caldwell Bray Securities** · no link in the config · no job site in the config
 - **Campbell Lutyens** · [careers site](https://www.campbell-lutyens.com/careers/graduate-programme/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Capital Group** · [careers site](https://www.capitalgroup.com/corporate/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Capital One** · [careers site](https://www.capitalonecareers.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Capstone Partners** · [careers site](https://www.capstonepartners.com/about/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Carr, Riggs & Ingram** · [careers site](https://www.criadv.com/careers) · site blocks automated checks
 - **Cascadia Capital** · [careers site](https://www.cascadiacapital.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Castleton Commodities International** · [careers site](https://www.cci.com/careers/students/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **CBRE** · [careers site](https://www.cbre.co.uk/careers/students-and-graduates) · site blocks automated checks
+- **Castleton Commodities International** · [careers site](https://www.cci.com/careers/students/) · site blocks automated checks
 - **CF Private Equity** · [careers site](https://www.cfprivateequity.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Chartwell Financial Advisory** · [careers site](https://chartwellfa.com/about/careers/open-positions) · job-site link is broken or moved
 - **Chimera Securities** · [careers site](https://www.chimerasecurities.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -423,11 +432,11 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Connor Group** · [careers site](https://www.connorgp.com/career/students-and-interns) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Constellation Energy** · [careers site](https://www.constellationenergy.com/careers.html) · job-site link is broken or moved
 - **Copenhagen Infrastructure Partners** · [careers site](https://cip.com/careers/) · job-site link is broken or moved
-- **Corient** · [careers site](https://corient.com/us/en/careers) · site blocks automated checks
-- **Cornerstone Research** · [careers site](https://www.cornerstone.com/careers/) · site couldn't be reached securely
-- **Dodge & Cox** · [careers site](https://www.dodgeandcox.com/individual-investor/us/en/careers/overview.html) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Corient** · [careers site](https://corient.com/us/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Crowe** · [careers site](https://www.crowe.com/uk/careers/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Dodge & Cox** · [careers site](https://www.dodgeandcox.com/individual-investor/us/en/careers/overview.html) · site blocks automated checks
 - **Energy Capital Partners** · [careers site](https://www.ecpgp.com/careers) · site blocks automated checks
-- **Ensis Partners** · [careers site](https://ensispartners.com/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Ensis Partners** · [careers site](https://ensispartners.com/) · site couldn't be reached securely
 - **Enterprise Mobility** · [careers site](https://www.enterprisemobility.com/en/careers.html) · site blocks automated checks
 - **Enverus** · [careers site](https://www.enverus.com/careers/) · site blocks automated checks
 - **EQT** · [careers site](https://eqtgroup.com/careers) · job-site link is broken or moved
@@ -436,6 +445,7 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **EY** · [careers site](https://www.ey.com/en_uk/careers/students/programmes) · job-site link is broken or moved
 - **Federated Insurance** · [careers site](https://www.federatedinsurance.com/careers) · site couldn't be reached securely
 - **Fervo Energy** · [careers site](https://fervoenergy.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Fidelity Investments** · [careers site](https://jobs.fidelity.com/en/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Fifth Third Bank** · [careers site](https://www.53.com/content/fifth-third/en/careers/early-careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **FMI Capital Advisors** · [careers site](https://fmicorp.com/careers) · job system refused the request
 - **FTI Consulting** · [careers site](https://www.fticonsulting.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -448,62 +458,63 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **GTCR** · [careers site](https://www.gtcr.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **GTS** · [careers site](https://gtsx.com/careers) · site couldn't be reached securely
 - **Guggenheim Partners** · [careers site](https://www.guggenheimpartners.com/firm/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Guidehouse** · [careers site](https://guidehouse.com/careers/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Gunvor** · [careers site](https://gunvorgroup.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Halvorsen Capital Partners** · no link in the config · no job site in the config
 - **Hamilton Lane** · [careers site](https://www.hamiltonlane.com/en-us/careers/entry-level-programs) · job-site link is broken or moved
-- **HarbourVest** · [careers site](https://www.harbourvest.com/careers/) · site blocks automated checks
+- **HarbourVest** · [careers site](https://www.harbourvest.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Harris Williams** · [careers site](https://www.harriswilliams.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Hong Kong Exchanges and Clearing** · [careers site](https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Houlihan Lokey** · [careers site](https://hl.com/about-us/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Howden** · [careers site](https://www.howdengroup.com/uk-en/culture-and-careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Huatai International** · [careers site](https://htsc.wd102.myworkdayjobs.com/Huatai_Careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Huntington National Bank** · [careers site](https://www.huntington.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Huron** · [careers site](https://www.huronconsultinggroup.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **I Squared Capital** · [careers site](https://isquaredcapital.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Huron** · [careers site](https://www.huronconsultinggroup.com/en/careers) · site blocks automated checks
+- **I Squared Capital** · [careers site](https://isquaredcapital.com/careers/) · job-site link is broken or moved
 - **ING** · [careers site](https://careers.ing.com/en/global/careers.htm) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Insight Partners** · [careers site](https://www.insightpartners.com/join-our-team/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Invenergy** · [careers site](https://invenergy.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Invesco** · [careers site](https://careers.invesco.com/emea/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **J.P. Morgan** · [careers site](https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates) · no postings found (the page may load jobs in a way the watcher can't read)
+- **JLL** · [careers site](https://www.jll.com/en-uk/careers/early-careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **KeyBank** · [careers site](https://www.key.com/about/careers/students-graduates.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Leerink Partners** · [careers site](https://www.leerink.com/firm/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Lloyds Banking Group** · [careers site](https://www.lloydsbankinggrouptalent.com/early-careers-hub/) · site couldn't be reached securely
 - **Long Ridge** · [careers site](https://long-ridge.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Lord Abbett** · [careers site](https://www.lordabbett.com/en-us/financial-advisor/about-us/careers/early-careers.html) · site couldn't be reached securely
-- **M&T Bank** · [careers site](https://www.mtb.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **M&T Bank** · [careers site](https://www.mtb.com/careers) · site blocks automated checks
 - **M31 Capital** · [careers site](https://m31.capital/academy) · job-site link is broken or moved
 - **Macquarie Group** · [careers site](https://www.macquarie.com/de/en/careers/graduates-and-interns.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Manulife** · [careers site](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Manulife** · [careers site](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs) · site blocks automated checks
 - **McKinsey & Company** · [careers site](https://www.mckinsey.com/careers/students) · site timed out
 - **Mercuria** · [careers site](https://mercuria.com/careers) · site couldn't be reached securely
 - **Meta** · [careers site](https://www.metacareers.com) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Mizuho** · [careers site](https://www.mizuhogroup.com/emea/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Morningstar** · [careers site](https://www.morningstar.com/company/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **MUFG** · [careers site](https://mufgcampus.com/our-programmes/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Nationwide Mutual Insurance Company** · [careers site](https://www.nationwide.com/personal/about-us/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Natixis** · [careers site](https://recrutement.natixis.com/en) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Neuberger Berman** · [careers site](https://www.nb.com/who-we-are/careers) · site blocks automated checks
 - **Newmark** · [careers site](https://www.nmrk.com/careers) · site blocks automated checks
-- **Northborne Partners** · [careers site](https://northborne.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Northgate Advisory Group** · no link in the config · no job site in the config
 - **Northwestern Mutual** · [careers site](https://careers.northwesternmutual.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **NVIDIA** · [careers site](https://www.nvidia.com/en-us/about-nvidia/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Oak Hill Advisors** · [careers site](https://careers-oakhilladvisors.icims.com/) · site couldn't be reached securely
 - **Oaktree Capital Management** · [careers site](https://www.oaktreecapital.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Oliver Wyman** · [careers site](https://www.oliverwyman.com/uk-ireland/careers/recruiting-events-uk-and-ireland.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **OMERS** · [careers site](https://www.omers.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **OMERS** · [careers site](https://www.omers.com/careers) · site blocks automated checks
 - **OTPP** · [careers site](https://www.otpp.com/en-ca/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Oxford Properties Group** · [careers site](https://www.oxfordproperties.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Oxford Properties Group** · [careers site](https://www.oxfordproperties.com/careers) · site blocks automated checks
 - **Pattern Energy** · [careers site](https://patternenergy.com/careers/) · site couldn't be reached securely
 - **PEAK6** · [careers site](https://www.peak6.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Performance Trust Capital Partners** · [careers site](https://www.performancetrust.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Perkins & Co** · [careers site](https://perkinsaccounting.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **PGIM** · [careers site](https://www.pgim.com/gb/en/institutional/about/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Phillips Edison & Company** · [careers site](https://peco-uk.com/pages/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PIMCO** · [careers site](https://www.pimco.co.uk/en-gb/our-firm/careers/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Pinion** · [careers site](https://careers.pinionglobal.com/campus) · site timed out
-- **Piper Sandler** · [careers site](https://www.pipersandler.com/careers/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PJT Partners** · [careers site](https://pjtpartners.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **PMCF Investment Banking** · [careers site](https://pmcf.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PNC** · [careers site](https://careers.pnc.com/global/en/students) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Protiviti** · [careers site](https://www.protiviti.com/uk-en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Prudential plc** · [careers site](https://prudential.wd3.myworkdayjobs.com/prudential) · no postings found (the page may load jobs in a way the watcher can't read)
+- **PSG Equity** · [careers site](https://careers.psgequity.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PSP Investments** · [careers site](https://www.investpsp.com/en/work/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PSRS/PEERS** · [careers site](https://www.psrs-peers.org/About-Us/Careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **PwC** · [careers site](https://www.pwc.co.uk/careers/early-careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
@@ -511,18 +522,17 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Rabobank** · [careers site](https://www.rabobank.co.uk/about-us/careers) · site blocks automated checks
 - **Raymond James** · [careers site](https://www.raymondjames.com/careers/students-and-recent-grads) · no postings found (the page may load jobs in a way the watcher can't read)
 - **RBC Capital Markets** · [careers site](https://www.rbccm.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Regions Bank** · [careers site](https://careers.regions.com/us/en/interns-and-graduates) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Regions Bank** · [careers site](https://careers.regions.com/us/en/interns-and-graduates) · site blocks automated checks
 - **RMI (Rocky Mountain Institute)** · [careers site](https://rmi.org/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Rockefeller Capital Management** · [careers site](https://www.rockco.com/about-rcm/working-at-rockefeller/) · site couldn't be reached securely
 - **Rothesay** · [careers site](https://www.rothesay.com/about-us/working-here/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **RSM US** · [careers site](https://rsmus.com/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Santander** · [careers site](https://www.santander.com/en/careers/where-you-want-to-create-an-impact/corporate---investment-banking) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Santander** · [careers site](https://www.santander.com/en/careers/where-you-want-to-create-an-impact/corporate---investment-banking) · site blocks automated checks
 - **SBF Advisors** · [careers site](https://sbfadvisors.com/careers/) · site couldn't be reached securely
-- **ScottMadden** · [careers site](https://www.scottmadden.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Sculptor Capital Management** · [careers site](https://www.sculptor.com/careers/internships) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Sensiba** · [careers site](https://sensiba.com/careers/student-opportunities) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Shell** · [careers site](https://www.shell.com/careers/about-careers-at-shell/early-careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Sixth Street** · [careers site](https://sixthstreet.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Sixth Street** · [careers site](https://sixthstreet.com/careers) · site blocks automated checks
+- **SOLIC Capital Advisors** · [careers site](https://www.soliccapital.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **SouthState Bank** · [careers site](https://careers.southstatebank.com/us/en/home) · no postings found (the page may load jobs in a way the watcher can't read)
 - **STACK Infrastructure** · [careers site](https://www.stackinfra.com/careers/) · job-site link is broken or moved
 - **State Farm** · [careers site](https://jobs.statefarm.com/main) · site timed out
@@ -531,22 +541,23 @@ Their job sites didn't return postings on this check, so new roles there won't t
 - **Stonepeak** · [careers site](https://stonepeak.com/careers) · job-site link is broken or moved
 - **Stout** · [careers site](https://www.stout.com/en/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Susquehanna International Group** · [careers site](https://sig.com/careers/interns-co-ops/) · site couldn't be reached securely
+- **T. Rowe Price** · [careers site](https://www.troweprice.com/en/us/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **TCW** · [careers site](https://www.tcw.com/our-firm/careers/internship-recruitment) · site couldn't be reached securely
 - **TD Securities** · [careers site](https://careers.td.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Temasek** · [careers site](https://www.temasek.com.sg/en/about-us/careers) · site blocks automated checks
 - **Tessaro Quant Research** · no link in the config · no job site in the config
+- **Texas Capital Bank** · [careers site](https://www.texascapitalbank.com/who-we-are/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **The Carlyle Group** · [careers site](https://www.carlyle.com/careers) · site blocks automated checks
 - **TIAA** · [careers site](https://careers.tiaa.org/earlytalent) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Truist** · [careers site](https://careers.truist.com/us/en) · site blocks automated checks
+- **Truist** · [careers site](https://careers.truist.com/us/en) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Turn/River Capital** · [careers site](https://turnriver.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Two Sigma** · [careers site](https://www.twosigma.com/careers/internships/) · job-site link is broken or moved
 - **U.S. Bank** · [careers site](https://careers.usbank.com/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Uline** · [careers site](https://www.uline.jobs/) · no postings found (the page may load jobs in a way the watcher can't read)
-- **University Partners** · [careers site](https://www.universitypartners.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
-- **Vanguard** · [careers site](https://www.vanguardjobs.com/students-and-recent-graduates/) · site blocks automated checks
-- **Vantage Data Centers** · [careers site](https://vantage-dc.com/careers/) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Vantage Data Centers** · [careers site](https://vantage-dc.com/careers/) · site blocks automated checks
 - **Vista Equity Partners** · [careers site](https://www.vistaequitypartners.com/careers/) · site couldn't be reached securely
 - **Vistra** · [careers site](https://www.vistracorp.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
+- **Wellington Management** · [careers site](https://wellington.wd5.myworkdayjobs.com/External) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Wells Fargo** · [careers site](https://www.wellsfargojobs.com/en/university-programs/undergraduate-programs/) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Wesleyan University** · [careers site](https://www.wesleyan.edu/about/careers.html) · no postings found (the page may load jobs in a way the watcher can't read)
 - **Withum** · [careers site](https://www.withum.com/careers) · no postings found (the page may load jobs in a way the watcher can't read)
