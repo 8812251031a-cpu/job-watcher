@@ -37,14 +37,14 @@
   "firm": "AArete",
   "id": "aarete",
   "readable": true,
-  "postings_read": 168,
+  "postings_read": 167,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://jobs.jobvite.com/aarete/jobs",
     "ok": true,
-    "count": 31,
+    "count": 30,
     "error": ""
    },
    {
@@ -232,14 +232,14 @@
   "firm": "Agentis Capital",
   "id": "agentis-capital",
   "readable": true,
-  "postings_read": 31,
+  "postings_read": 30,
   "matches": 0,
   "sources": [
    {
     "kind": "ashby",
     "key": "Agentis-Capital-Advisors",
     "ok": true,
-    "count": 31,
+    "count": 30,
     "error": ""
    }
   ],
@@ -249,14 +249,14 @@
   "firm": "AgWest Farm Credit",
   "id": "agwest-farm-credit",
   "readable": true,
-  "postings_read": 14,
+  "postings_read": 13,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "agwestfarmcredit",
     "ok": true,
-    "count": 14,
+    "count": 13,
     "error": ""
    }
   ],
@@ -274,7 +274,7 @@
     "key": "aia.wd3.myworkdayjobs.com|aia|external",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/external/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -283,14 +283,14 @@
   "firm": "Airwallex",
   "id": "airwallex",
   "readable": true,
-  "postings_read": 521,
+  "postings_read": 517,
   "matches": 0,
   "sources": [
    {
     "kind": "ashby",
     "key": "airwallex",
     "ok": true,
-    "count": 521,
+    "count": 517,
     "error": ""
    }
   ],
@@ -300,14 +300,14 @@
   "firm": "Akuna Capital",
   "id": "akuna-capital",
   "readable": true,
-  "postings_read": 32,
+  "postings_read": 31,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "akunacapital",
     "ok": true,
-    "count": 32,
+    "count": 31,
     "error": ""
    }
   ],
@@ -351,14 +351,14 @@
   "firm": "AlixPartners",
   "id": "alixpartners",
   "readable": true,
-  "postings_read": 150,
+  "postings_read": 148,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "alixpartners",
     "ok": true,
-    "count": 150,
+    "count": 148,
     "error": ""
    }
   ],
@@ -446,14 +446,14 @@
   "firm": "Altman Solon",
   "id": "altman-solon",
   "readable": true,
-  "postings_read": 5,
+  "postings_read": 6,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "altmansoloncampus",
     "ok": true,
-    "count": 5,
+    "count": 6,
     "error": ""
    }
   ],
@@ -528,14 +528,14 @@
   "firm": "American Express",
   "id": "american-express",
   "readable": true,
-  "postings_read": 240,
+  "postings_read": 228,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "egug.fa.us2.oraclecloud.com|CX_1",
     "ok": true,
-    "count": 240,
+    "count": 228,
     "error": ""
    }
   ],
@@ -620,14 +620,14 @@
   "firm": "Appian",
   "id": "appian",
   "readable": true,
-  "postings_read": 160,
+  "postings_read": 158,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "appian",
     "ok": true,
-    "count": 160,
+    "count": 158,
     "error": ""
    }
   ],
@@ -697,14 +697,14 @@
   "firm": "AQR Capital Management",
   "id": "aqr-capital-management",
   "readable": true,
-  "postings_read": 48,
+  "postings_read": 42,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "aqr",
     "ok": true,
-    "count": 48,
+    "count": 42,
     "error": ""
    }
   ],
@@ -714,14 +714,14 @@
   "firm": "Aquatic Capital Management",
   "id": "aquatic-capital-management",
   "readable": true,
-  "postings_read": 7,
+  "postings_read": 5,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "aquaticcapitalmanagement",
     "ok": true,
-    "count": 7,
+    "count": 5,
     "error": ""
    }
   ],
@@ -799,14 +799,14 @@
   "firm": "Arevon Energy",
   "id": "arevon",
   "readable": true,
-  "postings_read": 138,
+  "postings_read": 141,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://arevonenergy.com/careers/",
     "ok": true,
-    "count": 138,
+    "count": 141,
     "error": ""
    }
   ],
@@ -815,16 +815,16 @@
  {
   "firm": "ArkMalibu",
   "id": "arkmalibu",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 152,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://arkmalibu.com/who-we-are/careers",
-    "ok": false,
-    "count": 0,
-    "error": "ReadTimeout: HTTPSConnectionPool(host='arkmalibu.com', port=443): Read timed out. (read timeout=25)"
+    "ok": true,
+    "count": 152,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -858,7 +858,7 @@
     "key": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -1065,14 +1065,14 @@
   "firm": "Bank of America",
   "id": "bank-of-america",
   "readable": true,
-  "postings_read": 42,
+  "postings_read": 44,
   "matches": 2,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 42,
+    "count": 44,
     "error": ""
    }
   ],
@@ -1110,7 +1110,7 @@
     "key": "barings.wd1.myworkdayjobs.com|barings|Barings",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barings.wd1.myworkdayjobs.com/wday/cxs/barings/Barings/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -1188,21 +1188,21 @@
   "firm": "BDO Global",
   "id": "bdo-global",
   "readable": true,
-  "postings_read": 340,
-  "matches": 11,
+  "postings_read": 314,
+  "matches": 8,
   "sources": [
    {
     "kind": "oracle",
     "key": "ebqb.fa.us2.oraclecloud.com|CX_1001",
     "ok": true,
-    "count": 170,
+    "count": 157,
     "error": ""
    },
    {
     "kind": "oracle",
     "key": "ebqb.fa.us2.oraclecloud.com|BDOEntryLevelCareers",
     "ok": true,
-    "count": 170,
+    "count": 157,
     "error": ""
    }
   ],
@@ -1218,14 +1218,14 @@
   "firm": "Bellwether",
   "id": "bellwether",
   "readable": true,
-  "postings_read": 10,
+  "postings_read": 9,
   "matches": 0,
   "sources": [
    {
     "kind": "lever",
     "key": "bellwetheram-2",
     "ok": true,
-    "count": 10,
+    "count": 9,
     "error": ""
    }
   ],
@@ -1235,14 +1235,14 @@
   "firm": "Belvedere Trading",
   "id": "belvedere-trading",
   "readable": true,
-  "postings_read": 8,
+  "postings_read": 9,
   "matches": 0,
   "sources": [
    {
     "kind": "lever",
     "key": "belvederetrading",
     "ok": true,
-    "count": 8,
+    "count": 9,
     "error": ""
    }
   ],
@@ -1252,21 +1252,21 @@
   "firm": "Bending Spoons",
   "id": "bending-spoons",
   "readable": true,
-  "postings_read": 67,
+  "postings_read": 85,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://jobs.bendingspoons.com/positions/",
     "ok": true,
-    "count": 25,
+    "count": 41,
     "error": ""
    },
    {
     "kind": "site",
     "key": "https://bendingspoons.com/careers",
     "ok": true,
-    "count": 42,
+    "count": 44,
     "error": ""
    }
   ],
@@ -1277,7 +1277,7 @@
   "id": "bennett-thrasher",
   "readable": true,
   "postings_read": 43,
-  "matches": 5,
+  "matches": 0,
   "sources": [
    {
     "kind": "ukg",
@@ -1287,13 +1287,7 @@
     "error": ""
    }
   ],
-  "sample_matches": [
-   "Tax Intern - Summer 2028",
-   "Audit Intern - Summer 2028",
-   "Audit Intern - Summer 2028",
-   "Tax Intern - Summer 2028",
-   "Audit Intern - Summer 2028"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Berkeley Research Group",
@@ -1307,7 +1301,7 @@
     "key": "thinkbrg.wd5.myworkdayjobs.com|thinkbrg|BRG_External_Career_Site",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -1315,15 +1309,15 @@
  {
   "firm": "Bessemer Venture Partners",
   "id": "bessemer-venture-partners",
-  "readable": true,
-  "postings_read": 1,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "bvpanalyst",
     "ok": true,
-    "count": 1,
+    "count": 0,
     "error": ""
    }
   ],
@@ -1367,14 +1361,14 @@
   "firm": "Black & Veatch",
   "id": "black-veatch",
   "readable": true,
-  "postings_read": 64,
+  "postings_read": 68,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.bv.com/en-US/careers",
     "ok": true,
-    "count": 64,
+    "count": 68,
     "error": ""
    }
   ],
@@ -1431,7 +1425,7 @@
     "key": "blackstone.wd1.myworkdayjobs.com|blackstone|Blackstone_Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    },
    {
     "kind": "workday",
@@ -1455,7 +1449,7 @@
     "key": "blueowl.wd1.myworkdayjobs.com|blueowl|blueowl",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs"
    }
   ],
   "sample_matches": []
@@ -1463,16 +1457,16 @@
  {
   "firm": "BMO Capital Markets",
   "id": "bmo-capital-markets",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 20,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "bmo.wd3.myworkdayjobs.com|bmo|External",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    },
    {
     "kind": "workday",
@@ -1526,14 +1520,14 @@
   "firm": "BNY Mellon",
   "id": "bny-mellon",
   "readable": true,
-  "postings_read": 279,
+  "postings_read": 280,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "eofe.fa.us2.oraclecloud.com|BNY-Careers",
     "ok": true,
-    "count": 279,
+    "count": 280,
     "error": ""
    }
   ],
@@ -1543,14 +1537,14 @@
   "firm": "Boulay",
   "id": "boulay",
   "readable": true,
-  "postings_read": 6,
+  "postings_read": 3,
   "matches": 0,
   "sources": [
    {
     "kind": "workable",
     "key": "boulay-group",
     "ok": true,
-    "count": 6,
+    "count": 3,
     "error": ""
    }
   ],
@@ -1559,8 +1553,8 @@
  {
   "firm": "bp",
   "id": "bp",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 20,
   "matches": 0,
   "sources": [
    {
@@ -1573,9 +1567,9 @@
    {
     "kind": "workday",
     "key": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -1650,7 +1644,7 @@
     "key": "thinkbrg.wd5.myworkdayjobs.com|thinkbrg|BRG_External_Career_Site",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs"
    }
   ],
   "sample_matches": []
@@ -1676,7 +1670,7 @@
   "firm": "Bridgewater Associates",
   "id": "bridgewater-associates",
   "readable": true,
-  "postings_read": 21,
+  "postings_read": 23,
   "matches": 0,
   "sources": [
    {
@@ -1697,7 +1691,7 @@
     "kind": "greenhouse",
     "key": "bridgewater89",
     "ok": true,
-    "count": 14,
+    "count": 16,
     "error": ""
    }
   ],
@@ -1749,7 +1743,7 @@
     "key": "revantage.wd1.myworkdayjobs.com|revantage|Brio_Real_Estate",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://revantage.wd1.myworkdayjobs.com/wday/cxs/revantage/Brio_Real_Estate/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -1934,20 +1928,18 @@
   "firm": "Cantor Fitzgerald",
   "id": "cantor-fitzgerald",
   "readable": true,
-  "postings_read": 225,
-  "matches": 1,
+  "postings_read": 226,
+  "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "hdow.fa.us6.oraclecloud.com|CX_1003",
     "ok": true,
-    "count": 225,
+    "count": 226,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "FMX \u2013 2027 Summer Internship"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Capital Group",
@@ -1987,35 +1979,39 @@
   "firm": "Capital Southwest",
   "id": "capital-southwest",
   "readable": true,
-  "postings_read": 2,
-  "matches": 0,
+  "postings_read": 3,
+  "matches": 1,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "cswc",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Summer Analyst (2028) - Investment Team"
+  ]
  },
  {
   "firm": "Capstone",
   "id": "capstone",
   "readable": true,
-  "postings_read": 6,
-  "matches": 0,
+  "postings_read": 7,
+  "matches": 1,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "capstoneinvestmentadvisors",
     "ok": true,
-    "count": 6,
+    "count": 7,
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 - Software Engineer, Digital Transformation"
+  ]
  },
  {
   "firm": "Capstone Partners",
@@ -2342,7 +2338,7 @@
     "key": "cibc.wd3.myworkdayjobs.com|cibc|search",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs"
    }
   ],
   "sample_matches": []
@@ -2410,7 +2406,7 @@
   "id": "citizens-financial-group",
   "readable": true,
   "postings_read": 100,
-  "matches": 1,
+  "matches": 2,
   "sources": [
    {
     "kind": "oracle",
@@ -2421,6 +2417,7 @@
    }
   ],
   "sample_matches": [
+   "Investment Banking Associate II \u2013 Digital Infrastructure",
    "Wealth Infrastructure Specialist \u2013 Business Analyst"
   ]
  },
@@ -2571,16 +2568,16 @@
  {
   "firm": "Cohen & Company",
   "id": "cohen-company",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 27,
+  "matches": 2,
   "sources": [
    {
     "kind": "workday",
     "key": "cohenco.wd108.myworkdayjobs.com|cohenco|CC",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 27,
+    "error": ""
    },
    {
     "kind": "icims",
@@ -2590,43 +2587,46 @@
     "error": "ConnectionError: HTTPSConnectionPool(host='careers-cohenco.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&searchKeyword= (Caused by NameReso"
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Assurance Intern, Summer 2028",
+   "Tax Intern, Summer 2028"
+  ]
  },
  {
   "firm": "CohnReznick",
   "id": "cohnreznick",
   "readable": true,
-  "postings_read": 48,
-  "matches": 20,
+  "postings_read": 46,
+  "matches": 19,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://cohnreznick.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 48,
+    "count": 46,
     "error": ""
    }
   ],
   "sample_matches": [
-   "Tax Associate - Houston, TX - Class of 2027",
    "Legal Department Summer 2027 Internship - Parsippany, NJ",
    "Back-End Developer Summer 2027 Internship \u2013 Boca Raton, Jupiter, Miami, or Sunrise, FL",
    "Front-End Developer Summer 2027 Internship \u2013 Austin or Dallas, TX",
-   "People Strategy & Transformation Summer 2027 Internship \u2013 Parsippany, NJ or Charlotte, NC"
+   "People Strategy & Transformation Summer 2027 Internship \u2013 Parsippany, NJ or Charlotte, NC",
+   "Strategic AI Summer 2027 Internship \u2013 Los Angeles or San Diego, CA"
   ]
  },
  {
   "firm": "Columbia Threadneedle Investments",
   "id": "columbia-threadneedle-investments",
   "readable": true,
-  "postings_read": 3,
+  "postings_read": 1,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "ameriprise.wd5.myworkdayjobs.com|ameriprise|Ameriprise",
     "ok": true,
-    "count": 3,
+    "count": 1,
     "error": ""
    }
   ],
@@ -2721,14 +2721,14 @@
   "firm": "CoreWeave",
   "id": "coreweave",
   "readable": true,
-  "postings_read": 333,
+  "postings_read": 335,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "coreweave",
     "ok": true,
-    "count": 333,
+    "count": 335,
     "error": ""
    }
   ],
@@ -2737,16 +2737,16 @@
  {
   "firm": "Corient",
   "id": "corient",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 20,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "ci.wd3.myworkdayjobs.com|ci|CORIENT_EXTERNAL_CAREER-SITE",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -2754,8 +2754,8 @@
  {
   "firm": "Cornerstone Research",
   "id": "cornerstone-research",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 11,
   "matches": 0,
   "sources": [
    {
@@ -2768,6 +2768,23 @@
    {
     "kind": "workday",
     "key": "cornerstone.wd501.myworkdayjobs.com|cornerstone|CornerstoneResearch_Careers",
+    "ok": true,
+    "count": 11,
+    "error": ""
+   }
+  ],
+  "sample_matches": []
+ },
+ {
+  "firm": "Crowe",
+  "id": "crowe",
+  "readable": false,
+  "postings_read": 0,
+  "matches": 0,
+  "sources": [
+   {
+    "kind": "workday",
+    "key": "crowe.wd12.myworkdayjobs.com|crowe|External_Careers",
     "ok": false,
     "count": 0,
     "error": "RuntimeError: workday time budget used up"
@@ -2776,53 +2793,37 @@
   "sample_matches": []
  },
  {
-  "firm": "Crowe",
-  "id": "crowe",
-  "readable": true,
-  "postings_read": 66,
-  "matches": 0,
-  "sources": [
-   {
-    "kind": "workday",
-    "key": "crowe.wd12.myworkdayjobs.com|crowe|External_Careers",
-    "ok": true,
-    "count": 66,
-    "error": ""
-   }
-  ],
-  "sample_matches": []
- },
- {
   "firm": "Crusoe",
   "id": "crusoe",
   "readable": true,
-  "postings_read": 242,
-  "matches": 1,
+  "postings_read": 241,
+  "matches": 2,
   "sources": [
    {
     "kind": "ashby",
     "key": "Crusoe",
     "ok": true,
-    "count": 242,
+    "count": 241,
     "error": ""
    }
   ],
   "sample_matches": [
-   "Procurement / Strategic Sourcing Intern, Summer 2027"
+   "Procurement / Strategic Sourcing Intern, Summer 2027",
+   "FP&A Intern, Summer 2027"
   ]
  },
  {
   "firm": "Crypto.com",
   "id": "crypto-com",
   "readable": true,
-  "postings_read": 107,
+  "postings_read": 112,
   "matches": 0,
   "sources": [
    {
     "kind": "lever",
     "key": "crypto",
     "ok": true,
-    "count": 107,
+    "count": 112,
     "error": ""
    }
   ],
@@ -2855,14 +2856,14 @@
   "firm": "Cypress Creek Renewables",
   "id": "cypress-creek-renewables",
   "readable": true,
-  "postings_read": 196,
+  "postings_read": 192,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "http://cypresscreekenergy.com/careers/",
     "ok": true,
-    "count": 196,
+    "count": 192,
     "error": ""
    }
   ],
@@ -2889,20 +2890,18 @@
   "firm": "D.A. Davidson",
   "id": "d-a-davidson",
   "readable": true,
-  "postings_read": 43,
-  "matches": 1,
+  "postings_read": 42,
+  "matches": 0,
   "sources": [
    {
     "kind": "lever",
     "key": "dadavidson",
     "ok": true,
-    "count": 43,
+    "count": 42,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "Class of 2027 - Financial Sponsors Group, Investment Banking - Analyst"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "D.E. Shaw",
@@ -3100,14 +3099,14 @@
   "firm": "DRW",
   "id": "drw",
   "readable": true,
-  "postings_read": 143,
+  "postings_read": 137,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "drweng",
     "ok": true,
-    "count": 143,
+    "count": 137,
     "error": ""
    }
   ],
@@ -3141,20 +3140,18 @@
   "firm": "DV Trading",
   "id": "dv-trading",
   "readable": true,
-  "postings_read": 60,
-  "matches": 1,
+  "postings_read": 57,
+  "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "dvtrading",
     "ok": true,
-    "count": 60,
+    "count": 57,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "Accounting Intern - Summer 2027"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "E3 (Energy + Environmental Economics)",
@@ -3421,21 +3418,21 @@
   "firm": "Evercore",
   "id": "evercore",
   "readable": true,
-  "postings_read": 20,
+  "postings_read": 24,
   "matches": 2,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 10,
+    "count": 12,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 10,
+    "count": 12,
     "error": ""
    }
   ],
@@ -3578,14 +3575,14 @@
   "firm": "Fidelity Investments",
   "id": "fidelity",
   "readable": true,
-  "postings_read": 85,
+  "postings_read": 80,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|fmr|FidelityCareers",
     "ok": true,
-    "count": 85,
+    "count": 80,
     "error": ""
    }
   ],
@@ -3629,14 +3626,14 @@
   "firm": "Flow Traders",
   "id": "flow-traders",
   "readable": true,
-  "postings_read": 41,
+  "postings_read": 42,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "flowtraders",
     "ok": true,
-    "count": 41,
+    "count": 42,
     "error": ""
    }
   ],
@@ -3664,7 +3661,7 @@
   "id": "forvis",
   "readable": true,
   "postings_read": 12,
-  "matches": 2,
+  "matches": 1,
   "sources": [
    {
     "kind": "avature",
@@ -3682,8 +3679,7 @@
    }
   ],
   "sample_matches": [
-   "Associate Audit Summer 2027 | Houston",
-   "Intern Audit Summer 2028 | Chicago"
+   "Associate Audit Summer 2027 | Houston"
   ]
  },
  {
@@ -3691,7 +3687,7 @@
   "id": "forvis-mazars",
   "readable": true,
   "postings_read": 12,
-  "matches": 2,
+  "matches": 1,
   "sources": [
    {
     "kind": "avature",
@@ -3709,8 +3705,7 @@
    }
   ],
   "sample_matches": [
-   "Associate Audit Summer 2027 | Houston",
-   "Intern Audit Summer 2028 | Chicago"
+   "Associate Audit Summer 2027 | Houston"
   ]
  },
  {
@@ -3751,37 +3746,37 @@
   "firm": "FT Partners",
   "id": "ft-partners",
   "readable": true,
-  "postings_read": 23,
-  "matches": 1,
+  "postings_read": 24,
+  "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "financialtechnologypartners",
     "ok": true,
-    "count": 23,
+    "count": 24,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "2027 Special Executions Group Summer Analyst"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "FTI Consulting",
   "id": "fti-consulting",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 81,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "fticonsulting.wd108.myworkdayjobs.com|fticonsulting|FTIConsultingCareers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 81,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "2027 IMPACT Leadership Program"
+  ]
  },
  {
   "firm": "Futu (moomoo)",
@@ -3821,14 +3816,14 @@
   "firm": "Galaxy",
   "id": "galaxy",
   "readable": true,
-  "postings_read": 60,
+  "postings_read": 58,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "galaxydigitalservices",
     "ok": true,
-    "count": 60,
+    "count": 58,
     "error": ""
    }
   ],
@@ -3889,14 +3884,14 @@
   "firm": "General Atlantic",
   "id": "general-atlantic",
   "readable": true,
-  "postings_read": 17,
+  "postings_read": 18,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "generalatlantic",
     "ok": true,
-    "count": 12,
+    "count": 13,
     "error": ""
    },
    {
@@ -4038,23 +4033,23 @@
   "firm": "Goldman Sachs",
   "id": "goldman-sachs",
   "readable": true,
-  "postings_read": 252,
-  "matches": 48,
+  "postings_read": 253,
+  "matches": 49,
   "sources": [
    {
     "kind": "goldman",
     "key": "higher.gs.com",
     "ok": true,
-    "count": 252,
+    "count": 253,
     "error": ""
    }
   ],
   "sample_matches": [
+   "Asset & Wealth Management, Marketing, Digital Experience Designer, Associate - New York - 2027 (Associate)",
    "2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern (Seasonal)",
    "2027 | Americas | Returnship Program | Dallas | Asset & Wealth Management | Seasonal Intern (Seasonal)",
    "2027 | Americas | Returnship Program | Dallas | Compliance | Seasonal Intern (Seasonal)",
-   "2027 | Americas | Returnship Program | Dallas | Operations | Seasonal Intern (Seasonal)",
-   "2027 | Americas | Returnship Program | Salt Lake City | Operations | Seasonal Intern (Seasonal)"
+   "2027 | Americas | Returnship Program | Dallas | Operations | Seasonal Intern (Seasonal)"
   ]
  },
  {
@@ -4078,14 +4073,14 @@
   "firm": "Graham Capital Management",
   "id": "graham-capital-management",
   "readable": true,
-  "postings_read": 12,
+  "postings_read": 13,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "grahamcapitalmanagement",
     "ok": true,
-    "count": 12,
+    "count": 13,
     "error": ""
    }
   ],
@@ -4164,7 +4159,7 @@
     "key": "mizuho.wd1.myworkdayjobs.com|mizuho|mizuho_confidential",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuho_confidential/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4196,16 +4191,16 @@
  {
   "firm": "Greystone",
   "id": "greystone",
-  "readable": true,
-  "postings_read": 18,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "greyco.wd108.myworkdayjobs.com|greyco|GTI",
-    "ok": true,
-    "count": 18,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4319,16 +4314,16 @@
  {
   "firm": "Gunvor",
   "id": "gunvor",
-  "readable": true,
-  "postings_read": 1,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
-    "ok": true,
-    "count": 1,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4380,14 +4375,14 @@
   "firm": "Harris Associates",
   "id": "harris-associates",
   "readable": true,
-  "postings_read": 9,
+  "postings_read": 8,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "harrisassociates",
     "ok": true,
-    "count": 9,
+    "count": 8,
     "error": ""
    }
   ],
@@ -4414,14 +4409,14 @@
   "firm": "Harrison Street",
   "id": "harrison-street",
   "readable": true,
-  "postings_read": 9,
+  "postings_read": 10,
   "matches": 0,
   "sources": [
    {
     "kind": "lever",
     "key": "harrisonst",
     "ok": true,
-    "count": 9,
+    "count": 10,
     "error": ""
    }
   ],
@@ -4489,14 +4484,14 @@
   "firm": "Heritage Holding",
   "id": "heritage-holding",
   "readable": true,
-  "postings_read": 8,
+  "postings_read": 7,
   "matches": 0,
   "sources": [
    {
     "kind": "ashby",
     "key": "heritage-holding",
     "ok": true,
-    "count": 8,
+    "count": 7,
     "error": ""
    }
   ],
@@ -4562,7 +4557,7 @@
     "key": "hyperiongrp.wd3.myworkdayjobs.com|hyperiongrp|hyperion_external",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hyperiongrp.wd3.myworkdayjobs.com/wday/cxs/hyperiongrp/hyperion_external/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4571,7 +4566,7 @@
   "firm": "HSBC",
   "id": "hsbc",
   "readable": true,
-  "postings_read": 652,
+  "postings_read": 649,
   "matches": 2,
   "sources": [
    {
@@ -4585,7 +4580,7 @@
     "kind": "site",
     "key": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
     "ok": true,
-    "count": 501,
+    "count": 498,
     "error": ""
    },
    {
@@ -4611,16 +4606,16 @@
  {
   "firm": "Huatai International",
   "id": "huatai-international",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 56,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "htsc.wd102.myworkdayjobs.com|htsc|Huatai_Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 56,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -4629,14 +4624,14 @@
   "firm": "Hudson River Trading",
   "id": "hudson-river-trading",
   "readable": true,
-  "postings_read": 80,
+  "postings_read": 76,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "wehrtyou",
     "ok": true,
-    "count": 80,
+    "count": 76,
     "error": ""
    }
   ],
@@ -4716,14 +4711,14 @@
   "firm": "IMC Trading",
   "id": "imc-trading",
   "readable": true,
-  "postings_read": 141,
+  "postings_read": 139,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "imc",
     "ok": true,
-    "count": 141,
+    "count": 139,
     "error": ""
    }
   ],
@@ -4758,7 +4753,7 @@
     "key": "ing.wd3.myworkdayjobs.com|ing|ICSGBLCOR",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -4808,14 +4803,14 @@
   "firm": "Intersect Power",
   "id": "intersect-power",
   "readable": true,
-  "postings_read": 25,
+  "postings_read": 23,
   "matches": 0,
   "sources": [
    {
     "kind": "lever",
     "key": "intersect",
     "ok": true,
-    "count": 25,
+    "count": 23,
     "error": ""
    }
   ],
@@ -4833,7 +4828,7 @@
     "key": "invenergyllc.wd1.myworkdayjobs.com|invenergyllc|invenergycareers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invenergyllc.wd1.myworkdayjobs.com/wday/cxs/invenergyllc/invenergycareers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    },
    {
     "kind": "workday",
@@ -4855,16 +4850,16 @@
  {
   "firm": "Invesco",
   "id": "invesco",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 5,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "invesco.wd1.myworkdayjobs.com|invesco|IVZ",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 5,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -4890,25 +4885,28 @@
   "firm": "ITW",
   "id": "itw",
   "readable": true,
-  "postings_read": 66,
-  "matches": 0,
+  "postings_read": 65,
+  "matches": 2,
   "sources": [
    {
     "kind": "site",
     "key": "https://careers.itw.com/us/en/",
     "ok": true,
-    "count": 66,
+    "count": 65,
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Accounting Intern - Summer of 2027",
+   "Strategic Market Analyst Graduate Intern - Summer 2027"
+  ]
  },
  {
   "firm": "J.P. Morgan",
   "id": "j-p-morgan",
   "readable": true,
   "postings_read": 724,
-  "matches": 7,
+  "matches": 3,
   "sources": [
    {
     "kind": "oracle",
@@ -4919,25 +4917,23 @@
    }
   ],
   "sample_matches": [
-   "Quantitative Trading & Research - Commodities - Energy - Associate",
+   "2028 Global Investment Banking Summer Analyst Program",
    "2027 Market Sales Analyst Internship \u2013 Emerging Talent Summer Experience Program",
-   "2027 Market Risk Management Internship - Emerging Talent Summer Experience Program",
-   "2027 Corporate Tax Internship - Emerging Talent Program",
-   "Compliance - United States - 2027 ReEntry Program"
+   "2027 Market Risk Management Internship - Emerging Talent Summer Experience Program"
   ]
  },
  {
   "firm": "Jane Street",
   "id": "jane-street",
   "readable": true,
-  "postings_read": 214,
+  "postings_read": 212,
   "matches": 31,
   "sources": [
    {
     "kind": "janestreet",
     "key": "main.json",
     "ok": true,
-    "count": 214,
+    "count": 212,
     "error": ""
    }
   ],
@@ -4953,37 +4949,37 @@
   "firm": "Jefferies",
   "id": "jefferies",
   "readable": true,
-  "postings_read": 123,
-  "matches": 13,
+  "postings_read": 111,
+  "matches": 9,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 41,
+    "count": 37,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 41,
+    "count": 37,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 41,
+    "count": 37,
     "error": ""
    }
   ],
   "sample_matches": [
-   "2027 Information Technology Summer Analyst (Infrastructure) - Hong Kong",
-   "2028 Equity Sales & Trading Summer Analyst - New York",
-   "2028 Fixed Income Sales & Trading Summer Analyst - New York",
    "2028 Equity Sales & Trading Quantitative Summer Analyst - New York",
-   "2027 Technology Summer Internship \u2013 New York and Jersey City"
+   "2027 Investment Banking Analyst - Houston, Energy Group (February Start)",
+   "2027 Tax Accounting Internship - New York",
+   "2027 Information Technology Summer Analyst (Equity Technology) - Hong Kong",
+   "2027 Technology Associate \u2013 New York, IB CRM & Analytics"
   ]
  },
  {
@@ -5069,14 +5065,14 @@
   "firm": "Jump Trading",
   "id": "jump-trading",
   "readable": true,
-  "postings_read": 57,
+  "postings_read": 56,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "jumptrading",
     "ok": true,
-    "count": 57,
+    "count": 56,
     "error": ""
    }
   ],
@@ -5129,16 +5125,16 @@
  {
   "firm": "KeyBank",
   "id": "key-bank",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 20,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -5164,18 +5160,20 @@
   "firm": "KKR",
   "id": "kkr",
   "readable": true,
-  "postings_read": 11,
-  "matches": 0,
+  "postings_read": 12,
+  "matches": 1,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "staged",
     "ok": true,
-    "count": 11,
+    "count": 12,
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Finance \u2013 2027 Off-Cycle Intern"
+  ]
  },
  {
   "firm": "Kline Hill Partners",
@@ -5224,14 +5222,14 @@
   "firm": "KPMG",
   "id": "kpmg",
   "readable": true,
-  "postings_read": 417,
-  "matches": 2,
+  "postings_read": 414,
+  "matches": 1,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.kpmguscareers.com/job-search/",
     "ok": true,
-    "count": 244,
+    "count": 241,
     "error": ""
    },
    {
@@ -5243,7 +5241,6 @@
    }
   ],
   "sample_matches": [
-   "Summer 2027",
    "Summer 2028"
   ]
  },
@@ -5251,14 +5248,14 @@
   "firm": "KWC CPAs",
   "id": "kwc-cpas",
   "readable": true,
-  "postings_read": 8,
+  "postings_read": 6,
   "matches": 0,
   "sources": [
    {
     "kind": "adp",
     "key": "990d3929-8d89-4cc3-99ed-e1fc723d527e",
     "ok": true,
-    "count": 8,
+    "count": 6,
     "error": ""
    }
   ],
@@ -5268,7 +5265,7 @@
   "firm": "L.E.K. Consulting",
   "id": "l-e-k-consulting",
   "readable": true,
-  "postings_read": 42,
+  "postings_read": 57,
   "matches": 4,
   "sources": [
    {
@@ -5282,14 +5279,14 @@
     "kind": "oleeo",
     "key": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-1/brand-2/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 14,
+    "count": 28,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/",
     "ok": true,
-    "count": 19,
+    "count": 20,
     "error": ""
    },
    {
@@ -5311,14 +5308,14 @@
   "firm": "Lambda",
   "id": "lambda",
   "readable": true,
-  "postings_read": 116,
+  "postings_read": 117,
   "matches": 0,
   "sources": [
    {
     "kind": "ashby",
     "key": "lambda",
     "ok": true,
-    "count": 116,
+    "count": 117,
     "error": ""
    }
   ],
@@ -5328,21 +5325,21 @@
   "firm": "Lazard",
   "id": "lazard",
   "readable": true,
-  "postings_read": 232,
+  "postings_read": 228,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "icbpjb.fa.ocs.oraclecloud.com|CX_1",
     "ok": true,
-    "count": 53,
+    "count": 52,
     "error": ""
    },
    {
     "kind": "oracle",
     "key": "icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
     "ok": true,
-    "count": 126,
+    "count": 124,
     "error": ""
    },
    {
@@ -5356,7 +5353,7 @@
     "kind": "oracle",
     "key": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
     "ok": true,
-    "count": 53,
+    "count": 52,
     "error": ""
    }
   ],
@@ -5366,14 +5363,14 @@
   "firm": "Lead Edge Capital",
   "id": "lead-edge-capital",
   "readable": true,
-  "postings_read": 3,
+  "postings_read": 2,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "leadedgecapitalmanagement",
     "ok": true,
-    "count": 3,
+    "count": 2,
     "error": ""
    }
   ],
@@ -5391,7 +5388,7 @@
     "key": "leerink.wd5.myworkdayjobs.com|leerink|leerinkpartners",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leerink.wd5.myworkdayjobs.com/wday/cxs/leerink/leerinkpartners/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -5417,14 +5414,14 @@
   "firm": "Lincoln International",
   "id": "lincoln-international",
   "readable": true,
-  "postings_read": 38,
+  "postings_read": 36,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "lincolninternational",
     "ok": true,
-    "count": 38,
+    "count": 36,
     "error": ""
    }
   ],
@@ -5434,14 +5431,14 @@
   "firm": "LionTree",
   "id": "liontree",
   "readable": true,
-  "postings_read": 2,
+  "postings_read": 1,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "liontree",
     "ok": true,
-    "count": 2,
+    "count": 1,
     "error": ""
    }
   ],
@@ -5468,14 +5465,14 @@
   "firm": "LLR Partners",
   "id": "llr-partners",
   "readable": true,
-  "postings_read": 8,
+  "postings_read": 7,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "llrpartnersjobs",
     "ok": true,
-    "count": 8,
+    "count": 7,
     "error": ""
    }
   ],
@@ -5502,14 +5499,14 @@
   "firm": "Longroad Energy",
   "id": "longroad-energy",
   "readable": true,
-  "postings_read": 91,
+  "postings_read": 90,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.longroadenergy.com/about-us/careers/",
     "ok": true,
-    "count": 91,
+    "count": 90,
     "error": ""
    }
   ],
@@ -5519,21 +5516,21 @@
   "firm": "Loop Capital",
   "id": "loop-capital",
   "readable": true,
-  "postings_read": 189,
+  "postings_read": 197,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.loopcapital.com/careers/professionals/",
     "ok": true,
-    "count": 88,
+    "count": 92,
     "error": ""
    },
    {
     "kind": "site",
     "key": "https://www.loopcapital.com/careers/",
     "ok": true,
-    "count": 101,
+    "count": 105,
     "error": ""
    }
   ],
@@ -5976,21 +5973,21 @@
   "firm": "Moelis & Co",
   "id": "moelis-co",
   "readable": true,
-  "postings_read": 44,
-  "matches": 10,
+  "postings_read": 48,
+  "matches": 11,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 22,
+    "count": 24,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 22,
+    "count": 24,
     "error": ""
    },
    {
@@ -5998,7 +5995,7 @@
     "key": "moelis.wd1.myworkdayjobs.com|moelis|Experienced-Hires",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs"
    }
   ],
   "sample_matches": [
@@ -6013,14 +6010,14 @@
   "firm": "Moody's",
   "id": "moody-s",
   "readable": true,
-  "postings_read": 1161,
+  "postings_read": 1159,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://careers.moodys.com/en/search-jobs",
     "ok": true,
-    "count": 1161,
+    "count": 1159,
     "error": ""
    }
   ],
@@ -6093,16 +6090,16 @@
  {
   "firm": "Morningstar",
   "id": "morningstar",
-  "readable": true,
-  "postings_read": 1,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "morningstar.wd5.myworkdayjobs.com|morningstar|morningstar",
-    "ok": true,
-    "count": 1,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -6127,16 +6124,16 @@
  {
   "firm": "MUFG",
   "id": "mufg",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 22,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "mufgub.wd3.myworkdayjobs.com|mufgub|MUFG-Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 22,
+    "error": ""
    },
    {
     "kind": "workday",
@@ -6234,14 +6231,14 @@
   "firm": "Nebius",
   "id": "nebius",
   "readable": true,
-  "postings_read": 768,
+  "postings_read": 819,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://careers.nebius.com",
     "ok": true,
-    "count": 768,
+    "count": 819,
     "error": ""
    }
   ],
@@ -6252,7 +6249,7 @@
   "id": "nera",
   "readable": true,
   "postings_read": 125,
-  "matches": 8,
+  "matches": 10,
   "sources": [
    {
     "kind": "site",
@@ -6270,11 +6267,11 @@
    }
   ],
   "sample_matches": [
-   "Dallas Sales Intern - Summer 2027",
-   "Houston Sales Intern - Summer 2027",
-   "Health and Benefits Summer Intern- Louisville KY- College Program 2027",
-   "Investment Sales Intern (6-Month Full Time Internship)",
-   "Government Health Consulting Financial Analyst - College Program 2027"
+   "2027 Marsh Risk Graduate Program",
+   "2027 Marsh Risk Graduate Program",
+   "2027 Marsh Risk Graduate Program",
+   "2027 Marsh Risk Graduate Program",
+   "Houston Sales Intern - Summer 2027"
   ]
  },
  {
@@ -6332,21 +6329,21 @@
   "firm": "Nomura",
   "id": "nomura",
   "readable": true,
-  "postings_read": 56,
+  "postings_read": 36,
   "matches": 0,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/",
     "ok": true,
-    "count": 28,
+    "count": 18,
     "error": ""
    },
    {
     "kind": "oleeo",
     "key": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 28,
+    "count": 18,
     "error": ""
    }
   ],
@@ -6543,14 +6540,14 @@
   "firm": "OKX",
   "id": "okx",
   "readable": true,
-  "postings_read": 419,
+  "postings_read": 423,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "okx",
     "ok": true,
-    "count": 419,
+    "count": 423,
     "error": ""
    }
   ],
@@ -6560,20 +6557,18 @@
   "firm": "Old Mission",
   "id": "old-mission",
   "readable": true,
-  "postings_read": 37,
-  "matches": 1,
+  "postings_read": 36,
+  "matches": 0,
   "sources": [
    {
     "kind": "ashby",
     "key": "old-mission-capital",
     "ok": true,
-    "count": 37,
+    "count": 36,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "ETF Sales Trader - 2027 Graduate Program (August Start)"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Oliver Wyman",
@@ -6644,14 +6639,14 @@
   "firm": "Optiver",
   "id": "optiver",
   "readable": true,
-  "postings_read": 130,
+  "postings_read": 131,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "optiverus",
     "ok": true,
-    "count": 130,
+    "count": 131,
     "error": ""
    }
   ],
@@ -6661,20 +6656,18 @@
   "firm": "Oracle",
   "id": "oracle",
   "readable": true,
-  "postings_read": 322,
-  "matches": 1,
+  "postings_read": 317,
+  "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "eeho.fa.us2.oraclecloud.com|CX_45001",
     "ok": true,
-    "count": 322,
+    "count": 317,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "Cloud LAUNCH Solution Engineer (COSE) - Nashville, TN - Summer 2027"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Orion Group",
@@ -6705,7 +6698,7 @@
     "key": "otppb.wd3.myworkdayjobs.com|otppb|OntarioTeachers_Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://otppb.wd3.myworkdayjobs.com/wday/cxs/otppb/OntarioTeachers_Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -6748,14 +6741,14 @@
   "firm": "Partners Group",
   "id": "partners-group",
   "readable": true,
-  "postings_read": 156,
+  "postings_read": 140,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "fa-eugx-saasfaprod1.fa.ocs.oraclecloud.com|CX_1001",
     "ok": true,
-    "count": 156,
+    "count": 140,
     "error": ""
    }
   ],
@@ -6765,14 +6758,14 @@
   "firm": "Pathstone",
   "id": "pathstone",
   "readable": true,
-  "postings_read": 32,
+  "postings_read": 34,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "pathstone",
     "ok": true,
-    "count": 32,
+    "count": 34,
     "error": ""
    }
   ],
@@ -6823,19 +6816,20 @@
   "firm": "Perella Weinberg Partners",
   "id": "perella-weinberg-partners",
   "readable": true,
-  "postings_read": 1,
-  "matches": 1,
+  "postings_read": 2,
+  "matches": 2,
   "sources": [
    {
     "kind": "oleeo",
     "key": "https://pwpcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/jobboard/vacancy/2/adv/",
     "ok": true,
-    "count": 1,
+    "count": 2,
     "error": ""
    }
   ],
   "sample_matches": [
-   "2028 US Advisory Summer Analyst \u2013 NY, CHI, FL, LA, SF"
+   "2028 US Advisory Summer Analyst \u2013 NY, CHI, FL, LA, SF",
+   "2028 Capital Markets Advisory Summer Analyst - NY"
   ]
  },
  {
@@ -6875,16 +6869,16 @@
  {
   "firm": "PGIM",
   "id": "pgim",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 2,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "pru.wd5.myworkdayjobs.com|pru|Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 2,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -7019,31 +7013,33 @@
   "firm": "Point72",
   "id": "point72",
   "readable": true,
-  "postings_read": 199,
-  "matches": 0,
+  "postings_read": 202,
+  "matches": 1,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "point72",
     "ok": true,
-    "count": 199,
+    "count": 202,
     "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Quantitative Researcher Intern"
+  ]
  },
  {
   "firm": "Prairie Capital Advisors",
   "id": "prairie-capital-advisors",
   "readable": true,
-  "postings_read": 1,
+  "postings_read": 2,
   "matches": 0,
   "sources": [
    {
     "kind": "bamboo",
     "key": "prairiecap.bamboohr.com",
     "ok": true,
-    "count": 1,
+    "count": 2,
     "error": ""
    }
   ],
@@ -7127,16 +7123,16 @@
  {
   "firm": "PSG Equity",
   "id": "psg-equity",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 1,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "psgequity.wd5.myworkdayjobs.com|psgequity|PSG_External_Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 1,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -7153,7 +7149,7 @@
     "key": "investpsp.wd3.myworkdayjobs.com|investpsp|psp_careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://investpsp.wd3.myworkdayjobs.com/wday/cxs/investpsp/psp_careers/jobs"
    }
   ],
   "sample_matches": []
@@ -7161,15 +7157,15 @@
  {
   "firm": "PSRS/PEERS",
   "id": "psrs-peers",
-  "readable": true,
-  "postings_read": 3,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "oracle",
     "key": "ejrd.fa.us6.oraclecloud.com|CX_4",
     "ok": true,
-    "count": 3,
+    "count": 0,
     "error": ""
    }
   ],
@@ -7371,7 +7367,7 @@
     "key": "rbc.wd3.myworkdayjobs.com|rbc|RBCEARLYTALENT1",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCEARLYTALENT1/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -7380,14 +7376,14 @@
   "firm": "RDV Corporation",
   "id": "rdv-corporation",
   "readable": true,
-  "postings_read": 5,
+  "postings_read": 7,
   "matches": 0,
   "sources": [
    {
     "kind": "ukg",
     "key": "recruiting.ultipro.com|RDV1000RDVC|77c03b95-8610-4af8-9b9b-1cfed32aa9ed",
     "ok": true,
-    "count": 5,
+    "count": 7,
     "error": ""
    }
   ],
@@ -7463,7 +7459,7 @@
     "key": "rockymountain.wd1.myworkdayjobs.com|rockymountain|RMI",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockymountain.wd1.myworkdayjobs.com/wday/cxs/rockymountain/RMI/jobs"
    }
   ],
   "sample_matches": []
@@ -7563,14 +7559,14 @@
   "firm": "RWE",
   "id": "rwe",
   "readable": true,
-  "postings_read": 715,
+  "postings_read": 695,
   "matches": 14,
   "sources": [
    {
     "kind": "site",
     "key": "https://jobs.rwe.com/RWE/search/",
     "ok": true,
-    "count": 440,
+    "count": 420,
     "error": ""
    },
    {
@@ -7582,25 +7578,25 @@
    }
   ],
   "sample_matches": [
-   "Operations Wind Engineering Intern, Summer 2027",
-   "Preconstruction Intern, Summer 2027",
-   "Technology & Innovation Intern, Summer 2027",
-   "Project Execution Intern, Summer 2027",
-   "AI Engineer Intern, Summer 2027"
+   "Business Development Analyst Intern, Flexible Generation, Summer 2027",
+   "Tax Intern, Summer 2027",
+   "Business Development Analyst Intern, Flexible Generation, Summer 2027",
+   "Energy Campus Development Intern, Flexible Generation, Summer 2027",
+   "Legal Intern, Summer 2027"
   ]
  },
  {
   "firm": "Rystad Energy",
   "id": "rystad-energy",
   "readable": true,
-  "postings_read": 6,
+  "postings_read": 2,
   "matches": 0,
   "sources": [
    {
     "kind": "workable",
     "key": "rystad-energy",
     "ok": true,
-    "count": 6,
+    "count": 2,
     "error": ""
    }
   ],
@@ -7661,14 +7657,14 @@
   "firm": "Schneider Downs",
   "id": "schneider-downs",
   "readable": true,
-  "postings_read": 17,
+  "postings_read": 16,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "schneiderdowns",
     "ok": true,
-    "count": 17,
+    "count": 16,
     "error": ""
    }
   ],
@@ -7678,14 +7674,14 @@
   "firm": "Schonfeld",
   "id": "schonfeld",
   "readable": true,
-  "postings_read": 63,
+  "postings_read": 60,
   "matches": 3,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "schonfeld",
     "ok": true,
-    "count": 63,
+    "count": 60,
     "error": ""
    }
   ],
@@ -7699,8 +7695,8 @@
   "firm": "Scotiabank",
   "id": "scotiabank",
   "readable": true,
-  "postings_read": 493,
-  "matches": 24,
+  "postings_read": 495,
+  "matches": 32,
   "sources": [
    {
     "kind": "site",
@@ -7713,7 +7709,7 @@
     "kind": "site",
     "key": "https://jobs.scotiabank.com/search/",
     "ok": true,
-    "count": 294,
+    "count": 296,
     "error": ""
    },
    {
@@ -7725,11 +7721,11 @@
    }
   ],
   "sample_matches": [
-   "2027 Investment Banking Summer Analyst, Power & Utilities",
+   "Summer Student",
+   "Customer Care Advisor - Investments (Client Experience Centre, February 2027)",
    "2027 Investment Banking Summer Analyst, Energy",
-   "Bilingual (Mandarin/Cantonese/English) Customer Care Advisor - February 2027",
-   "Programme Associ\u00e9(e)s - Gestion de patrimoine - Scotia Jarislowsky Fraser (Qu\u00e9bec) - Juin 2027",
-   "Wealth Management Associate Program - ScotiaMcLeod (Atlantic Canada) - June 2027"
+   "2027 Investment Banking Summer Analyst, Power & Utilities",
+   "2027 Mortgage Capital Markets Summer Analyst - Houston"
   ]
  },
  {
@@ -7812,7 +7808,7 @@
     "key": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
    }
   ],
   "sample_matches": []
@@ -7821,14 +7817,14 @@
   "firm": "Silicon Ranch",
   "id": "silicon-ranch",
   "readable": true,
-  "postings_read": 14,
+  "postings_read": 13,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "siliconranch",
     "ok": true,
-    "count": 14,
+    "count": 13,
     "error": ""
    }
   ],
@@ -7864,7 +7860,7 @@
   "firm": "Simon-Kucher",
   "id": "simon-kucher",
   "readable": true,
-  "postings_read": 349,
+  "postings_read": 345,
   "matches": 0,
   "sources": [
    {
@@ -7878,7 +7874,7 @@
     "kind": "site",
     "key": "https://www.simon-kucher.com/en/careers",
     "ok": true,
-    "count": 349,
+    "count": 345,
     "error": ""
    }
   ],
@@ -7896,7 +7892,7 @@
     "key": "sixthstreet.wd1.myworkdayjobs.com|sixthstreet|sixthstreetcareers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sixthstreet.wd1.myworkdayjobs.com/wday/cxs/sixthstreet/sixthstreetcareers/jobs"
    }
   ],
   "sample_matches": []
@@ -7924,7 +7920,7 @@
    }
   ],
   "sample_matches": [
-   "2028 Summer Intern Program \u2013 Corporate Finance Latin America Group",
+   "2028 Summer Intern Program \u2013 Global Markets Americas",
    "2028 Summer Intern Program \u2013 Coverage Banking",
    "2028 Summer Intern Program \u2013 Coverage Banking: Energy (Houston)",
    "2028 Summer Intern Program \u2013 Capital Markets Origination",
@@ -8092,14 +8088,14 @@
   "firm": "Starwood Capital Group",
   "id": "starwood-capital-group",
   "readable": true,
-  "postings_read": 132,
-  "matches": 1,
+  "postings_read": 130,
+  "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://jobs.jobvite.com/starwoodcapitalgroup/jobs",
     "ok": true,
-    "count": 12,
+    "count": 10,
     "error": ""
    },
    {
@@ -8110,9 +8106,7 @@
     "error": ""
    }
   ],
-  "sample_matches": [
-   "2027 Information Technology Summer Intern"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "State Farm",
@@ -8141,19 +8135,25 @@
  {
   "firm": "State Street",
   "id": "state-street",
-  "readable": false,
-  "postings_read": 0,
-  "matches": 0,
+  "readable": true,
+  "postings_read": 20,
+  "matches": 15,
   "sources": [
    {
     "kind": "workday",
     "key": "statestreet.wd1.myworkdayjobs.com|statestreet|Global",
-    "ok": false,
-    "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "State Street Alpha - Summer Internship 2027",
+   "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+   "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+   "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+   "Software Engineering Intern - Full-time Internship (Jan - June 2027)"
+  ]
  },
  {
   "firm": "Stellex",
@@ -8178,14 +8178,14 @@
   "firm": "Stephens",
   "id": "stephens",
   "readable": true,
-  "postings_read": 20,
+  "postings_read": 19,
   "matches": 0,
   "sources": [
    {
     "kind": "ukg",
     "key": "recruiting2.ultipro.com|STE1004|fbeef081-b55b-0ae3-a2ac-7b4fb3db6826",
     "ok": true,
-    "count": 20,
+    "count": 19,
     "error": ""
    }
   ],
@@ -8287,7 +8287,7 @@
     "key": "stout.wd5.myworkdayjobs.com|stout|Stout-Experienced-Careers",
     "ok": false,
     "count": 0,
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stout.wd5.myworkdayjobs.com/wday/cxs/stout/Stout-Experienced-Careers/jobs"
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -8381,14 +8381,14 @@
   "firm": "Susser Bank",
   "id": "susser-bank",
   "readable": true,
-  "postings_read": 15,
+  "postings_read": 14,
   "matches": 0,
   "sources": [
    {
     "kind": "ukg",
     "key": "recruiting2.ultipro.com|SUS1004SUSR|e3cec380-56d8-4be1-9958-d9c8c585755d",
     "ok": true,
-    "count": 15,
+    "count": 14,
     "error": ""
    }
   ],
@@ -8398,14 +8398,14 @@
   "firm": "Sweeney Conrad",
   "id": "sweeney-conrad",
   "readable": true,
-  "postings_read": 102,
+  "postings_read": 94,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "ascendtogether",
     "ok": true,
-    "count": 102,
+    "count": 94,
     "error": ""
    }
   ],
@@ -8415,21 +8415,21 @@
   "firm": "Swiss Re",
   "id": "swiss-re",
   "readable": true,
-  "postings_read": 812,
+  "postings_read": 806,
   "matches": 0,
   "sources": [
    {
     "kind": "site",
     "key": "https://www.swissre.com/careers/",
     "ok": true,
-    "count": 406,
+    "count": 403,
     "error": ""
    },
    {
     "kind": "site",
     "key": "https://www.swissre.com/careers.html",
     "ok": true,
-    "count": 406,
+    "count": 403,
     "error": ""
    }
   ],
@@ -8439,14 +8439,14 @@
   "firm": "Switch",
   "id": "switch",
   "readable": true,
-  "postings_read": 79,
+  "postings_read": 77,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "switch-data-centers",
     "ok": true,
-    "count": 79,
+    "count": 77,
     "error": ""
    }
   ],
@@ -8480,14 +8480,14 @@
   "firm": "Talos",
   "id": "talos",
   "readable": true,
-  "postings_read": 19,
+  "postings_read": 20,
   "matches": 0,
   "sources": [
    {
     "kind": "ashby",
     "key": "Talos-Trading",
     "ok": true,
-    "count": 19,
+    "count": 20,
     "error": ""
    }
   ],
@@ -8556,23 +8556,23 @@
  {
   "firm": "Texas Capital Bank",
   "id": "texas-capital-bank",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 47,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "texascapitalbank.wd12.myworkdayjobs.com|texascapitalbank|Careers",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 45,
+    "error": ""
    },
    {
     "kind": "workday",
     "key": "texascapitalbank.wd12.myworkdayjobs.com|texascapitalbank|College_Career",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 2,
+    "error": ""
    }
   ],
   "sample_matches": []
@@ -8659,7 +8659,7 @@
     "key": "tiaa.wd1.myworkdayjobs.com|tiaa|Search",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tiaa.wd1.myworkdayjobs.com/wday/cxs/tiaa/Search/jobs"
    }
   ],
   "sample_matches": []
@@ -8669,7 +8669,7 @@
   "id": "tidal-partners",
   "readable": true,
   "postings_read": 1,
-  "matches": 1,
+  "matches": 0,
   "sources": [
    {
     "kind": "breezy",
@@ -8679,9 +8679,7 @@
     "error": ""
    }
   ],
-  "sample_matches": [
-   "2028 Summer Analyst"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Tower Research Capital",
@@ -8746,7 +8744,7 @@
     "key": "truist.wd1.myworkdayjobs.com|truist|Careers",
     "ok": false,
     "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs"
    }
   ],
   "sample_matches": []
@@ -8921,16 +8919,16 @@
  {
   "firm": "Vanguard",
   "id": "vanguard",
-  "readable": true,
-  "postings_read": 20,
+  "readable": false,
+  "postings_read": 0,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "vanguard.wd5.myworkdayjobs.com|vanguard|vanguard_external",
-    "ok": true,
-    "count": 20,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "RuntimeError: workday time budget used up"
    }
   ],
   "sample_matches": []
@@ -8990,14 +8988,14 @@
   "firm": "Verition Fund Management",
   "id": "verition-fund-management",
   "readable": true,
-  "postings_read": 15,
+  "postings_read": 14,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "veritiongroupllc",
     "ok": true,
-    "count": 15,
+    "count": 14,
     "error": ""
    }
   ],
@@ -9007,14 +9005,14 @@
   "firm": "Virtu Financial",
   "id": "virtu-financial",
   "readable": true,
-  "postings_read": 40,
+  "postings_read": 39,
   "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "virtu",
     "ok": true,
-    "count": 40,
+    "count": 39,
     "error": ""
    }
   ],
@@ -9186,7 +9184,7 @@
   "firm": "Wedbush Securities",
   "id": "wedbush-securities",
   "readable": true,
-  "postings_read": 194,
+  "postings_read": 166,
   "matches": 0,
   "sources": [
    {
@@ -9200,7 +9198,7 @@
     "kind": "site",
     "key": "https://wedbush.com/career-opportunities/",
     "ok": true,
-    "count": 194,
+    "count": 166,
     "error": ""
    }
   ],
@@ -9246,25 +9244,27 @@
   "firm": "Wells Fargo",
   "id": "wells-fargo",
   "readable": true,
-  "postings_read": 59,
-  "matches": 0,
+  "postings_read": 148,
+  "matches": 1,
   "sources": [
    {
     "kind": "workday",
     "key": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
     "ok": true,
-    "count": 59,
+    "count": 128,
     "error": ""
    },
    {
     "kind": "workday",
     "key": "wf.wd1.myworkdayjobs.com|wf|wellsfargojobs",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 20,
+    "error": ""
    }
   ],
-  "sample_matches": []
+  "sample_matches": [
+   "Renewable Energy & Environmental Finance Analyst"
+  ]
  },
  {
   "firm": "Wesleyan University",
@@ -9287,20 +9287,18 @@
   "firm": "William Blair",
   "id": "william-blair",
   "readable": true,
-  "postings_read": 55,
-  "matches": 1,
+  "postings_read": 54,
+  "matches": 0,
   "sources": [
    {
     "kind": "greenhouse",
     "key": "williamblair",
     "ok": true,
-    "count": 55,
+    "count": 54,
     "error": ""
    }
   ],
-  "sample_matches": [
-   "Research Associate - Energy Sector"
-  ]
+  "sample_matches": []
  },
  {
   "firm": "Wintermute",
@@ -9346,16 +9344,16 @@
  {
   "firm": "Withum",
   "id": "withum",
-  "readable": false,
-  "postings_read": 0,
+  "readable": true,
+  "postings_read": 11,
   "matches": 0,
   "sources": [
    {
     "kind": "workday",
     "key": "withum.wd108.myworkdayjobs.com|withum|CR_Career_Site",
-    "ok": false,
-    "count": 0,
-    "error": "RuntimeError: workday time budget used up"
+    "ok": true,
+    "count": 11,
+    "error": ""
    }
   ],
   "sample_matches": []
